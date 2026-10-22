@@ -33,3 +33,19 @@ grep -c '—' ../cahier_de_francais.html   (must print 0)
 ## Publish
 Artifact tool: action "read" on the page URL first, then publish file_path ~/Documents/french_flashcards/cahier_de_francais.html
 with that url and label "Daily refresh DD.MM.YY". Do not pass `capabilities` (keeps db + user, so Andrea's progress stays).
+
+## Other source files
+- oral_research.md: FIDE oral exam research (situations with vocabulary and model answers, phone scripts, questions). oral_parse.py reads it; its vocabulary becomes "Oral exam words" cards.
+- letters_keys.py: KEY_FORMULAS highlighted inside the model letters, and BANK (formula bank by section, formal/informal). Add new key formulas here when a letter model changes.
+- wrap.py: wraps the built page into a full HTML document (used for the Android app and local preview).
+- ../android/build_apk.sh: builds ../android/out/cahier.apk (offline Android app). Needs JDK 17 (Homebrew openjdk@17) and the Android SDK in /opt/homebrew/share/android-commandlinetools. The signing key (android/release.keystore + keystore.pass) is local only and must never be committed or replaced, or the app can't be updated on the phone.
+
+## GitHub (private repo yepmdg/cahier-de-francais)
+Use the yepmdg login only for this repo, without switching the default gh account:
+export GH_TOKEN=$(gh auth token --user yepmdg)
+git -c user.name=yepmdg -c user.email=yepmdg@users.noreply.github.com commit -m "Daily refresh DD.MM.YY"
+git -c credential.helper= -c credential.helper='!f() { echo username=yepmdg; echo "password=$GH_TOKEN"; }; f' push origin main
+Before every push: `git grep -n -E -f src/.private_patterns HEAD` must find nothing. src/.private_patterns is a local, git-ignored list of Andrea's real phone, birth date and e-mail fragments; never copy its content into any tracked file.
+Release with the APK: cp android/out/cahier.apk android/out/cahier-YYYY.MM.DD.apk, then
+gh release create vYYYY.MM.DD android/out/cahier-YYYY.MM.DD.apk --repo yepmdg/cahier-de-francais --title "Cahier YYYY.MM.DD" --notes "..."
+(if a release for today exists, use `gh release upload vYYYY.MM.DD <apk> --clobber`).
