@@ -1,0 +1,122 @@
+# set|sentence with ___|answers separated by ;|hint
+accents|J'habite à ___, dans le quartier des Pâquis.|Genève|city
+accents|Je parle ___ et italien.|français|language
+accents|La ___ commence à 19h30.|fête|party
+accents|Le rendez-vous est le samedi 21 ___.|août|month
+accents|À ___ !|bientôt|soon
+accents|Un café, s'il vous ___.|plaît|please
+accents|Je reste ___ votre disposition.|à|preposition
+accents|Mon frère ___ 17 ans.|a|avoir
+accents|Je suis ___ content de cette invitation.|très|very
+accents|___, je ne peux pas venir.|Malheureusement|unfortunately
+accents|Je voudrais parler ___ le français.|couramment|fluently
+accents|Le dimanche, je fais du ___.|vélo|bike
+accents|Le chien est à ___ du banc.|côté|next to
+accents|J'ai des problèmes de ___.|santé|health
+accents|Dans l'attente de votre ___, ...|réponse|reply
+accents|Merci de confirmer votre ___ avant le 20 septembre.|présence|attendance
+accents|Je prends le ___ à 8 heures.|petit-déjeuner|breakfast
+accents|J'ai ___ de te voir !|hâte|can't wait
+accents|Joyeux ___ !|Noël|Christmas
+accents|Tous mes ___ de bonheur !|vœux;voeux|wishes
+accents|___ ! On se voit samedi.|Génial|great
+accents|Mes ___ sont jeunes et sympas.|collègues|colleagues
+accents|Il y a un petit ___ avec la voiture.|problème|problem
+accents|Elle semble ___.|inquiète|worried (she)
+verbs|Je ___ un café, s'il vous plaît.|prends|prendre
+verbs|Vous ___ quelque chose à boire ?|prenez|prendre
+verbs|Ils ___ le train de 8h30.|prennent|prendre
+verbs|Nous ___ le français deux fois par semaine.|apprenons|apprendre
+verbs|Je ___ rentrer avant 18 heures.|dois|devoir
+verbs|Il ___ trouver un bureau de change.|doit|devoir
+verbs|Vous ___ apporter une photo d'identité.|devez|devoir
+verbs|Tu ___ m'aider avec l'exercice ?|peux|pouvoir
+verbs|Ils ne ___ pas venir samedi.|peuvent|pouvoir
+verbs|Elle ___ apprendre l'espagnol.|veut|vouloir
+verbs|Je ___ un café, s'il vous plaît.|voudrais|vouloir, polite
+verbs|___-vous me donner une nouvelle date ?|Pourriez|pouvoir, polite, vous
+verbs|___-tu me dire où il habite ?|Pourrais|pouvoir, polite, tu
+verbs|Vous ___ où est la gare ?|savez|savoir
+verbs|Je ___ le travail à 19h15.|finis|finir
+verbs|Nous ___ à 18 heures.|finissons|finir
+verbs|___ à Genève depuis trois ans.|J'habite|je + habiter
+verbs|___ une réservation pour ce soir.|J'ai|je + avoir
+verbs|Vous ___ italien ?|êtes|être
+verbs|Mes collègues ___ en réunion.|sont|être
+verbs|Samedi, je ___ au restaurant.|vais|aller
+verbs|Ils ___ au cinéma ce soir.|vont|aller
+verbs|J'ai ___ chez Expedia de 2022 à 2026.|travaillé|travailler, past
+verbs|Elle est ___ du vélo.|tombée|tomber, past, she
+verbs|L'année dernière, je suis ___ à Shanghai.|allé|aller, past, he
+formal|___, (opening, you don't know the person)|Madame, Monsieur|formal letter
+formal|___ Madame Chen,|Bonjour|e-mail opening
+formal|J'ai bien reçu votre e-mail et je vous en ___.|remercie|thank
+formal|Je vous ___ car je n'ai pas encore reçu mon certificat de travail.|écris|write
+formal|___ de votre demande de rendez-vous, je vous propose jeudi.|Au sujet|regarding
+formal|Malheureusement, je ne peux ___ venir.|pas|negation
+formal|___-vous me proposer une autre date ?|Pourriez|could you
+formal|Vous pouvez me ___ au 079 123 45 67.|joindre|reach
+formal|Je reste à votre disposition pour toute information ___.|complémentaire|further
+formal|Veuillez trouver ___ mon CV.|ci-joint|attached
+formal|En vous remerciant par ___,|avance|in advance
+formal|Dans l'attente de votre réponse, je vous adresse mes ___ salutations.|meilleures|best
+formal|Je vous prie d'agréer, Madame, mes salutations ___.|distinguées|very formal
+formal|Genève, le 19 ___ 2026|octobre|month, small letter
+formal|___ : Certificat de travail|Objet|subject line
+formal|J'ai occupé le ___ de chef de programme.|poste|position (job)
+formal|J'ai travaillé chez Expedia du 10 août 2022 ___ 1er septembre 2026.|au|to (date)
+formal|J'ai besoin de ce certificat pour ___ mon dossier.|compléter|complete
+invite|___ Anna,|Chère|dear (woman)
+invite|___ Paul,|Cher|dear (man)
+invite|Merci ___ ton invitation !|pour|for
+invite|Je viens avec ___ !|plaisir|pleasure
+invite|Je suis désolé, ___ je ne peux pas venir.|mais|but
+invite|Qu'est-ce que je peux ___ ?|apporter|bring
+invite|Sais-tu ___ y a des personnes végétariennes ?|s'il|if there
+invite|Est-ce que ___ pose un problème si ma copine vient ?|ça|it
+invite|Pourrais-tu ___ dire où il habite ?|me|me
+invite|À quelle heure ___ commence ?|ça|it
+invite|Je suis content de cette invitation ___ je confirme ma participation.|et|and
+invite|Quand ? ___ ?|Où|where
+invite|Je serai ___ !|là|there
+invite|C'est ___ !|dommage|what a pity
+invite|Chacun ___ quelque chose à partager.|apporte|brings
+invite|___, Andrea (closing to a friend)|Bises;Grosses bises;À bientôt|kisses
+phone|Bonjour, c'est Andrea Madrigali à l'___.|appareil|on the phone
+phone|Je vous appelle parce que j'ai un ___.|empêchement|something came up
+phone|Est-ce qu'il serait possible de ___ notre rendez-vous ?|reporter;décaler;déplacer|postpone
+phone|Est-ce que jeudi à 14 heures vous ___ ?|conviendrait|would suit
+phone|Merci beaucoup pour votre ___.|compréhension|understanding
+phone|Encore toutes mes excuses pour ce ___.|désagrément|inconvenience
+phone|Entrez, je vous en ___ !|prie|please
+phone|___-vous, je vous en prie !|Asseyez|sit down
+phone|Toutes mes ___ pour ta promotion !|félicitations|congratulations
+phone|Bonne ___ ! (in the evening)|soirée|evening
+phone|___, monsieur. (a woman meets him)|Enchantée|nice to meet you
+phone|Excusez-moi, je suis ___ d'être en retard. (a woman)|désolée|sorry
+grammar|___ hôtel est petit.|Cet|this
+grammar|___ chaise est confortable.|Cette|this
+grammar|___ billets sont chers.|Ces|these
+grammar|Je voudrais ___ pain.|du|some
+grammar|Je voudrais ___ eau.|de l'|some
+grammar|Je n'ai pas ___ voiture.|de|negation
+grammar|Je voudrais un kilo ___ pommes.|de|quantity
+grammar|Quelques personnes sont malades et ___ ne peuvent plus venir.|elles|they
+grammar|Il ___ très chaud aujourd'hui.|fait|weather
+grammar|Elle est en train ___ appeler son assurance.|d'|of
+grammar|Pour ___, c'est l'automne.|moi|me
+grammar|Pourriez-vous me donner une ___ date ?|nouvelle|new
+grammar|J'habite ___ Suisse.|en|country
+grammar|J'habite ___ Genève.|à|city
+grammar|Il est allergique ___ la poussière.|à|to
+grammar|Elle porte ___ t-shirt bleu.|un|a
+grammar|Je viens ___ Italie.|d'|from
+numbers|71 (Switzerland) = ___|septante et un|in letters
+numbers|80 = ___|quatre-vingts|in letters
+numbers|90 (Switzerland) = ___|nonante|in letters
+numbers|21 = ___|vingt et un|in letters
+numbers|12 = ___|douze|in letters
+numbers|13 = ___|treize|in letters
+numbers|200 = ___|deux cents|in letters
+numbers|19h30 = ___ heures trente|dix-neuf|in letters
+numbers|le 1er septembre = le ___ septembre|premier|in letters

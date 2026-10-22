@@ -1,0 +1,418 @@
+# cat|front (prompt)|back (French)|note|you wrote
+open|Formal letter, you don't know the person|Madame, Monsieur,|Comma after it. The next line starts with a capital letter.|
+open|Formal letter to a woman you know by name|Madame,|In France "Madame," alone. In Suisse romande "Madame Blaser," is also normal.|
+open|Formal e-mail to Mrs Chen|Bonjour Madame Chen,|After the comma, start the next line with a capital: "J'ai bien reçu..."|Bonjour Madame, j'ai bien reçu (small j)
+open|Formal e-mail to a man|Bonjour Monsieur,|Or "Monsieur," alone in a letter.|
+open|Formal but warmer (you know her a bit)|Chère Madame,|Cher (m) / Chère (f). Never "Cher Madame".|
+open|Informal: to Paul / to Anna|Cher Paul, / Chère Anna,|chère takes è for a woman.|
+open|Informal: to a group of friends|Salut les amis, / Salut tout le monde, / Chers amis,||
+open|Very casual (WhatsApp, SMS)|Coucou Sarah !|Space before ! in French.|
+open|To your neighbours (FIDE grillades letter)|Chères voisines, chers voisins,||
+open|Place and date at the top of a letter|Genève, le 19 octobre 2026|"le" before the date. Months take no capital letter.|
+open|Subject line|Objet : Certificat de travail|Space before the colon.|
+open|Ask how they are (formal)|J'espère que vous allez bien. / Comment allez-vous ?||
+open|Ask how they are (informal)|J'espère que tu vas bien ! / Comment vas-tu ? / Ça va ?|ça takes a cedilla.|
+formal|I received your e-mail and thank you for it|J'ai bien reçu votre e-mail et je vous en remercie.|je remercie: no s with je.|je vous remercies
+formal|Thank you for your e-mail and for confirming our booking|Je vous remercie pour votre e-mail et pour la confirmation de notre réservation.||
+formal|E-mail (formal Swiss word)|un courriel|cour + riel|curriel
+formal|I am writing because I haven't received my work certificate yet|Je vous écris car je n'ai pas encore reçu mon certificat de travail.|reçu: ç.|
+formal|I am writing regarding...|Je me permets de vous écrire au sujet de...|Polite opener for any request.|
+formal|Regarding your appointment request,|Au sujet de votre demande de rendez-vous, / Concernant votre demande,||
+formal|Unfortunately,|Malheureusement,|mal-heur-eu-se-ment. Comma after it at the start of a sentence.|malheuresement
+formal|I can't come|Je ne peux pas venir.|Written French keeps both parts: ne ... pas.|je ne peux venir
+formal|I'm unable to come to the appointment (very formal)|Je suis dans l'impossibilité de me rendre au rendez-vous.||
+formal|because I have health problems|parce que j'ai des problèmes de santé|la santé (é, feminine).|soucis concernant ma salude / sante'
+formal|I have to postpone the family party|Je dois reporter / déplacer la fête de famille.|fête: ê.|fete
+formal|because some people are ill and can no longer come|parce que quelques personnes sont malades et qu'elles ne peuvent plus venir.|"une personne" is always feminine, so: elles.|ils ne peuvent plus venir
+formal|Could you give me a new date and a new time?|Pourriez-vous me donner une nouvelle date et une nouvelle heure ?|pourriez = polite conditional of pouvoir. Pronoun before the verb: me donner. date and heure are feminine.|pouvrais-vous moi donneè une nouveau date e heur
+formal|Would it be possible to change the date?|Serait-il possible de changer la date ? / Est-ce qu'il est possible de changer la date ?||
+formal|Do you have availability on Saturday 28 August, also at noon?|Avez-vous de la disponibilité le samedi 28 août, également à midi ?|août: û, small a. à midi: à with accent.|aout / Aôut / a midí
+formal|You can reach me on 079 123 45 67 or by e-mail at this address.|Vous pouvez me joindre au 079 123 45 67 ou par e-mail à cette adresse.|adresse: one d.|
+formal|I urgently need this certificate to complete my application file|J'ai besoin rapidement de ce certificat pour compléter mon dossier de candidature.|After pour: infinitive. compléter: é.|completer
+formal|I worked at Expedia from 10 August 2022 to 1 September 2026|J'ai travaillé chez Expedia du 10 août 2022 au 1er septembre 2026.|After avoir: participle travaillé. 1er = premier. du ... au ...|j'ai travailler ... entre le 10 Aôut 2022 et le 1 Septembre 2026
+formal|I held the position of programme manager|J'ai occupé le poste de chef de programme.|le poste (job). la position = physical position.|j'ai occupeé la positionne de Chief de program
+formal|Here are my personal details:|Voici mes informations personnelles :|personnelles: nn and ll. "Ici vous pouvez trouver" is a word-for-word Italian translation.|Ici vous pouvez trouver mes informations personelles
+formal|First name / Surname / Year of birth / AVS number|Prénom / Nom / Année de naissance / Numéro AVS|prénom: é.|Prenom
+formal|the regional employment office|l'office régional de placement (ORP)|régional: é.|office regional
+formal|Please find my CV attached.|Veuillez trouver ci-joint mon CV. / Vous trouverez mon CV en annexe.||
+formal|Thanking you in advance,|En vous remerciant par avance,||
+formal|I would be grateful if you could send me...|Je vous serais reconnaissant de bien vouloir m'envoyer...|reconnaissante if a woman writes.|
+formal|Please excuse me for the inconvenience.|Je vous prie d'excuser ce contretemps.||
+formal|I remain available for any further information.|Je reste à votre disposition pour toute information complémentaire.|à = preposition (accent). pour, not pout.|Je reste aà disposition pout toute information
+formal|Looking forward to your reply, I send you my best regards.|Dans l'attente de votre réponse, je vous adresse mes meilleures salutations.|réponse (é, no s). adresse (one d). mes (plural, matches salutations).|votre response, je vous addresse mon meilleures salutations
+close|Standard Swiss closing (neutral, safe)|Meilleures salutations, / Avec mes meilleures salutations,|Then your full name on the next line.|
+close|Warm-formal closing (common in Swiss e-mails)|Cordiales salutations,|Used by Mrs Chen in the FIDE task.|
+close|Very formal closing|Salutations distinguées, / Avec mes salutations distinguées,||
+close|Long formal closing (France, official letters)|Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.|Repeat the same opening you used: Madame, Monsieur.|
+close|Formal signature|Andrea Madrigali|Formal: first name and surname. Informal: first name only.|
+close|See you soon / very soon / on Saturday|À bientôt, / À très vite, / À samedi !|bientôt: ô. À capital with accent.|À bientot
+close|Kisses (friends and family)|Bises, / Grosses bises, / Je t'embrasse,||
+close|Friendly neutral closing|Amitiés, / Bien à toi, / Bien à vous,||
+close|Can't wait to see you!|J'ai hâte de te voir ! / J'ai hâte de vous voir !|hâte: â.|
+close|I hope to see you on Saturday!|J'espère vous voir samedi !||
+invite|I invite you to my place for a board game evening!|Je vous invite chez moi pour une soirée jeux de société !||
+invite|To celebrate my birthday and the start of autumn,|Pour fêter mon anniversaire et le début de l'automne,|fêter: ê.|
+invite|When? Where?|Quand ? Où ?|où (where) has an accent. ou (or) has none.|
+invite|From 7.30 pm|à partir de 19h30||
+invite|At my place, 15 rue des Fleurs, 2nd floor (code 45B2)|Chez moi, au 15 rue des Fleurs, 2e étage (code : 45B2)|2e or 2ème. étage: é.|
+invite|Everyone brings something to share.|Chacun apporte quelque chose à partager.||
+invite|Please confirm before 20 September.|Merci de confirmer votre présence avant le 20 septembre.|Or: Répondez avant le 20 septembre.|
+invite|Thank you for the invitation!|Merci pour ton invitation ! / Merci beaucoup pour l'invitation !||
+invite|I'm very happy about this invitation and I confirm I'm coming.|Je suis très content de cette invitation et je confirme ma participation.|"e" is Italian. French "and" is always et.|e je confirme
+invite|I'll come with pleasure!|Avec plaisir ! / Je viens avec plaisir !||
+invite|I'll be there!|Je serai là !|là (there) has an accent. la (the) has none.|
+invite|Sorry, I can't come because I work that evening.|Je suis désolé, mais je ne peux pas venir parce que je travaille ce soir-là.|désolée if a woman writes.|
+invite|What a pity!|Dommage ! / C'est dommage !||
+invite|What can I bring?|Qu'est-ce que je peux apporter ?|Polite question when you're invited to dinner.|
+invite|We'll bring a good bottle of red wine and a homemade quiche.|On va apporter une bonne bouteille de vin rouge et une quiche faite maison.||
+invite|Do you know if anyone is vegetarian?|Sais-tu s'il y a des personnes végétariennes ?|s'il = si + il. No apostrophe with elle: si elle.|y'li a / s'il y a
+invite|Is it a problem if my girlfriend comes with me?|Est-ce que ça pose un problème si ma copine vient avec moi ?|ça: ç. problème: è.|
+invite|Let me know!|Dis-moi ! / Tiens-moi au courant !|"Fais-moi savoir" is also correct.|
+invite|Are you free on Friday evening?|Tu es libre vendredi soir ?||
+invite|Could you tell me where he lives?|Pourrais-tu me dire où il habite ?|pourrais (not pouvrais). Pronoun before the verb: me dire.|Pouvrais-tu dir moi
+invite|Is it easy to park?|Est-ce qu'il est facile de se garer ?|se garer = to park.|des problèmes avec garer
+invite|Why is Thomas organising this party?|Pourquoi Thomas organise-t-il cette soirée ? / Pourquoi est-ce qu'il organise cette soirée ?|With inversion, no extra "il" before the verb.|Pourquoi il organise-t-il
+invite|What time does it start?|À quelle heure ça commence ?|A French sentence needs a subject: ça.|À quelle heure commence ?
+invite|I can pick you up by car.|Je peux passer te chercher en voiture.||
+invite|Great! / Perfect!|Génial ! / Super ! / Parfait !|génial: é.|Genial!
+invite|Okay, I'm coming with you!|D'accord, je viens avec toi !||
+invite|See you Friday then!|À vendredi alors !||
+polite|Hello (daytime) / Good evening|Bonjour, madame. / Bonsoir, monsieur.|Add madame / monsieur when you don't know the person.|
+polite|Hi, Mathilde, how are you? (familiar)|Salut, Mathilde, ça va ?|Salut means both hi and bye.|
+polite|How are you? (tu / vous)|Comment vas-tu ? / Comment allez-vous ?||
+polite|Fine, thanks, and you?|Bien, merci, et toi ? / Ça va bien, merci.||
+polite|See you soon / later today / on Monday|À bientôt ! / À tout à l'heure ! / À lundi !|À tout à l'heure = in a few hours.|
+polite|Tu or vous?|vous: strangers, shops, work, madame / monsieur. tu: friends, family, children.|Not sure? Use vous. You can't be rude with vous.|
+polite|Let me introduce Florence, our new marketing manager.|Je vous présente Florence, notre nouvelle responsable marketing.||
+polite|Nice to meet you (man / woman)|Enchanté. / Enchantée.||
+polite|Do you know my girlfriend Émilie?|Est-ce que tu connais ma copine Émilie ?||
+polite|Come in, please!|Entrez, je vous en prie !||
+polite|Sit down (vous / tu)|Asseyez-vous, je vous en prie ! / Assieds-toi !||
+polite|May I take your coat?|Je peux prendre votre manteau ?||
+polite|I'm glad to see you!|Ça me fait plaisir de vous voir ! / Je suis content de te voir !||
+polite|Sorry! / It's nothing / No problem|Pardon, je suis désolé ! / Ce n'est rien. / Ce n'est pas grave.||
+polite|Excuse me, I'm sorry I'm late! (a woman speaks)|Excusez-moi, je suis désolée d'être en retard !|désolée with e for a woman. être: ê.|
+polite|Thank you / You're welcome (formal)|Je vous remercie. / Je vous en prie.||
+polite|Thanks a lot / You're welcome (informal)|Merci beaucoup ! / De rien !||
+polite|Excuse me, could you tell me where the post office is, please?|Pardon, madame, vous pouvez me dire où est la poste, s'il vous plaît ?|plaît: î.|s'il vous plait
+polite|Congratulations!|Félicitations ! / Toutes mes félicitations ! / Bravo !|For a promotion, a new job, a baby.|
+polite|I'm really happy for you!|Je suis vraiment content pour toi !||
+polite|For a wedding|Tous mes vœux de bonheur !|vœux: œ.|
+polite|Bad news: "I lost my job"|Oh, mon pauvre Marc ! / Ma pauvre Solange ! Tu n'as pas de chance !||
+polite|Very bad news|C'est terrible, c'est affreux ! Je suis désolé pour vous.||
+polite|Have a nice day / afternoon / evening!|Bonne journée ! / Bon après-midi ! / Bonne soirée !|après: è.|
+polite|Good night / Sleep well / Have a nice weekend|Bonne nuit ! Dors bien ! / Bon week-end !||
+polite|Before holidays / a trip / a meal|Bonnes vacances ! Repose-toi bien ! / Bon voyage ! / Bon appétit !|appétit: é.|
+polite|Birthday / before an exam|Joyeux anniversaire ! / Bonne chance !||
+polite|Christmas / New Year|Joyeux Noël ! / Bonne année ! Tous mes vœux !|Noël: ë.|
+polite|Invited to dinner: what to bring, when to arrive|Des fleurs, des chocolats ou une bouteille de vin. On arrive environ 10 minutes plus tard.|Ask: "Qu'est-ce que je peux apporter ?"|
+spell|Geneva|Genève|è, not é.|Genéve
+spell|French (language)|français|ç before a. Small f.|francais
+spell|very|très|è.|tres
+spell|party, celebration|la fête|ê.|fete
+spell|August|août|û. Small a.|aout / Aôut
+spell|soon|bientôt|ô.|bientot
+spell|please (formal)|s'il vous plaît|î. Apostrophe after s.|s'il vous plait / si'l vous plait
+spell|and|et|"e" is Italian.|e
+spell|for|pour||pout / pur
+spell|unfortunately|malheureusement||malheuresement
+spell|fluently|couramment|One r, two m.|courramentle
+spell|normally / probably / certainly|normalement / probablement / certainement|French -ment, not Italian -mente.|normalmente / probablemente / certenement
+spell|maybe|peut-être|ê.|potetre
+spell|a few|quelques||qualques
+spell|woman|une femme|Sounds like "fam", written femme.|famme
+spell|another|un autre / une autre||otre
+spell|bike|le vélo|é.|velo
+spell|next to|à côté de|ô and é.|À côtè
+spell|first / foreground|premier, première / le premier plan|première: è. plan is masculine: premier.|premiere plan
+spell|insurance company|une compagnie d'assurance|compagnie (gn). d' before a vowel.|companie de assurance
+spell|air (adj), air transport|aérien / le transport aérien|aé.|aerian
+spell|artificial intelligence|l'intelligence artificielle|intelligence is feminine: artificielle.|intelligence artificiel
+spell|heatwave|la canicule||canicolle
+spell|during|pendant|"durante" is Italian.|durante
+spell|the gym|la salle de gym / la salle de sport||salle de dym
+spell|once a day|une fois par jour||une foise
+spell|breakfast / lunch / dinner|le petit-déjeuner / le déjeuner / le dîner|é, é, î.|petit-dejeuner / dejeuner / diner
+spell|antihistamine|un antihistaminique||anti-staminique
+spell|departure / office / school|le départ / le secrétariat / l'école|One accent per é, not two letters.|deépart / secreétariat / éecole
+spell|booking|une réservation|é.|reservation
+spell|address / I send|une adresse / j'adresse|One d in French.|addresse
+spell|answer, reply|une réponse|é, ends in -se.|response
+spell|personal (fem. plural)|personnelles|nn and ll.|personelles
+spell|great!|génial !|é.|Genial
+spell|to be / she seems to be|être / elle semble être|ê.|etre
+spell|the afternoon|l'après-midi|l' before a vowel. è.|le apres-midi
+spell|in the middle|au milieu||au melieu
+spell|on the right / on the left|à droite / à gauche|droite with e.|A droit
+spell|they seem|ils paraissent / ils ont l'air||paressent
+spell|dark chocolate cake|un gâteau au chocolat noir|gâteau: â.|gâteau de chaux noir
+spell|French-speaking Switzerland|la Suisse romande||Suisse romandie
+spell|no|non|"no" is Italian/English.|no
+spell|speech bubble (in a picture)|une bulle||boille
+spell|the work (job) / my colleagues|le travail / mes collègues|collègue: è.|
+spell|problem|un problème|è. Masculine.|
+spell|holiday(s)|les vacances|Always plural and feminine: de courtes vacances.|court vacances
+grammar|Elision: je + vowel|J'habite, j'ai, j'apprends|je becomes j' before a vowel or a mute h.|Je habite / Je ai
+grammar|Elision: de + vowel|en train d'appeler / une compagnie d'assurance||en train de appeler / de assurance
+grammar|Elision: si + il|s'il / s'ils, but si elle|Only before il and ils.|y'li a
+grammar|Capital letters: days, months, languages, nationalities|le samedi 24 octobre / je parle français / je suis italien|No capital. Only the noun of a person takes one: un Italien.|Mercredì / 1 Septembre
+grammar|French spacing before ? ! : ;|Quand ? Où ? Génial ! Objet : ...|Always a space before these four signs.|Genial! / quelque chose: à boire
+grammar|Pronoun placement: "give me", "tell me"|me donner / me dire|The pronoun goes before the infinitive. Never "donner moi".|moi donner / dir moi
+grammar|Inversion question|Pourquoi organise-t-il cette soirée ?|Either inversion or est-ce que. Not both, and no extra il.|Pourquoi il organise-t-il
+grammar|Negation in writing|Ce n'est pas clair. / Je ne peux pas venir.|"C'est pas" is spoken only. Write ne ... pas.|C'est pas claire
+grammar|After avoir: past participle|J'ai travaillé, j'ai occupé, j'ai étudié|-é, not the infinitive -er.|j'ai travailler / j'ai occupeé
+grammar|After pour / modal verbs: infinitive|pour compléter / je dois partir / je peux venir|Second verb stays in the infinitive (-er).|
+grammar|Passé composé with être: agreement|Elle est tombée du vélo.|With être, add -e for feminine.|est tombé du velo
+grammar|To be doing something (right now)|Elle est en train d'appeler son assurance.|être en train de + infinitive.|est en train de appeler
+grammar|He / she is wearing|Elle porte un t-shirt et un casque.|porter = to wear. t-shirt is masculine.|une t-shirt
+grammar|For me, it's autumn|Pour moi, c'est l'automne.|After a preposition: moi, toi, lui, elle.|Pour me
+grammar|Feminine adjectives before nouns|une nouvelle date / une nouvelle heure|nouveau (m), nouvelle (f), nouvel before a vowel (m).|une nouveau date
+grammar|Possessive must match the noun|mes meilleures salutations|salutations is plural, so mes.|mon meilleures salutations
+grammar|"Is it possible for Andrea to...?"|Est-ce qu'Andrea peut prendre son smartphone au camp ?|Or: Est-ce qu'il est possible pour Andrea de prendre...|Est possible pur Andrea prendre
+grammar|Future of pouvoir: he will be able to|il pourra|No accent on the a.|pourrà
+grammar|He is allergic to dust|Il est allergique à la poussière.|il (one person), ils (several).|ils est allergique
+grammar|Weather: it's very hot|Il fait très chaud.|Weather uses il fait, not "est".|quand est tres chaud
+grammar|Demonstratives|ce livre / cet hôtel, cet homme / cette chaise / ces billets|cet = masculine before a vowel or mute h.|
+grammar|Partitive articles|du pain / de la confiture / de l'eau / des pommes|Uncountable amount: du, de la, de l'.|
+grammar|After a negation|Je n'ai pas de voiture. / Vous n'avez pas de monnaie ?|pas de, never pas du / pas des.|
+grammar|Quantities + de|un kilo de pommes / une bouteille d'eau / beaucoup de / un peu de||
+grammar|"le samedi" vs "ce samedi"|Le samedi = every Saturday. Ce samedi = this Saturday.|Same for le matin / ce matin.|
+grammar|Cities and countries|à Genève / en Suisse / en Italie / au Portugal / aux États-Unis|à + city. en + feminine country.|
+verbs|être (present)|je suis, tu es, il est, nous sommes, vous êtes, ils sont|êtes: ê.|
+verbs|avoir (present)|j'ai, tu as, il a, nous avons, vous avez, ils ont|j'ai, never "je ai".|Je ai
+verbs|prendre (present)|je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent|nn only with ils/elles.|Je prend / Vous prennez
+verbs|apprendre (present)|j'apprends, tu apprends, il apprend, nous apprenons, vous apprenez, ils apprennent|Same pattern as prendre.|
+verbs|pouvoir (present)|je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent||
+verbs|vouloir (present)|je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent|To order, say "je voudrais", not "je veux".|
+verbs|devoir (present)|je dois, tu dois, il doit, nous devons, vous devez, ils doivent|dois / doit. "deux" means the number 2.|deux / deut
+verbs|savoir (present)|je sais, tu sais, il sait, nous savons, vous savez, ils savent||
+verbs|Polite conditional: I would like / could you|je voudrais / j'aimerais / pourriez-vous / pourrais-tu|pourr- with two r. Never "pouvrais".|pouvrais / Pouvrais-tu
+verbs|Future: I will be / I will be able / he will come|je serai / je pourrai / il viendra||
+verbs|I have a booking for tonight|J'ai une réservation pour ce soir.|avoir, not être.|Je suis une réservation
+verbs|I am 32|J'ai 32 ans.|Age uses avoir.|
+verbs|Do you speak French at work?|Vous parlez français au travail ?||Vous avez français au travail ?
+verbs|My colleagues are in Geneva|Mes collègues sont à Genève. / Mes collègues habitent à Genève.||Mes collègues ont à Genève
+verbs|I live in Geneva, in the Pâquis area|J'habite à Genève, dans le quartier des Pâquis.|Pâquis: â.|Rue des Paquis
+numbers|5, 6, 7, 8|cinq, six, sept, huit|Not Italian or Spanish forms.|Cinque, Seis, Septe, Ouit
+numbers|10, 12, 13|dix, douze, treize||Dies, Duze, Treze
+numbers|20, 21, 22|vingt, vingt et un, vingt-deux|"et" only for 21, 31, 41, 51, 61, 71.|Vent, Vent et un
+numbers|30, 31, 32|trente, trente et un, trente-deux||Trent et un
+numbers|40, 50, 60|quarante, cinquante, soixante||Quarant, Cinquant, Seisant
+numbers|70, 71, 72 (Switzerland)|septante, septante et un, septante-deux|France: soixante-dix, soixante et onze, soixante-douze.|Seisant dies, Seisant-et-onze
+numbers|80, 81 (Geneva)|quatre-vingts, quatre-vingt-un|Vaud, Valais, Fribourg say huitante. -s only on 80 alone.|Quatr vent
+numbers|90 (Switzerland)|nonante|France: quatre-vingt-dix.|
+numbers|100, 200, 250|cent, deux cents, deux cent cinquante|cents takes -s only when nothing follows.|
+numbers|Swiss mobile number written|079 123 45 67 / +41 79 123 45 67|With +41, drop the first 0.|+41 0791234567
+numbers|19h30 out loud|dix-neuf heures trente||
+numbers|1 September / 2 September|le 1er septembre (premier) / le 2 septembre (deux)|Only the 1st uses an ordinal.|le 1 Septembre
+image|The picture shows... / In this picture there is...|L'image montre... / Sur cette image, il y a...|Start with the global view.|
+image|The scene takes place in the street / in a park|La scène se passe dans la rue / dans un parc.||en route
+image|In the foreground / background / in the middle|Au premier plan / À l'arrière-plan, au fond / Au milieu|premier: masculine.|au premiere plan / au melieu
+image|Top / bottom / left / right|En haut / En bas / À gauche / À droite||A droit
+image|next to / in front of / behind / between|à côté de / devant / derrière / entre|derrière: è.|
+image|She is on the phone|Elle est en train de téléphoner.||
+image|She fell off her bike and is calling her insurance to report it|Elle est tombée du vélo et elle appelle son assurance pour déclarer l'accident.||est tombé du velo ... companie de assurance pour annoncer ca
+image|She is wearing a light jacket, a helmet and sportswear|Elle porte une veste légère, un casque et des vêtements de sport.|légère: é and è.|jaquette
+image|Clothes: coat / hoodie / jacket / helmet|un manteau / un sweat / une veste / un casque||
+image|They look happy / She seems worried|Ils ont l'air contents. / Elle semble inquiète.|inquiète: è.|
+image|Weather: it's sunny / raining / cold|Il fait beau. / Il pleut. / Il fait froid.||
+image|Hypothesis: I think / maybe / in my opinion|Je pense que c'est l'automne. / Peut-être qu'elle va au travail. / À mon avis, ...|After je pense que and peut-être que: indicative.|
+image|It's not clear when this happens|On ne sait pas exactement quand ça se passe.|ça: ç.|C'est pas claire quand ca situation est en cours
+image|binders / books in the background|des classeurs / des livres au fond||
+shop|What would you like? (shopkeeper)|Vous désirez, madame ? / Qu'est-ce que je vous sers ?||
+shop|I'd like some apples, please.|Je voudrais des pommes, s'il vous plaît.||
+shop|How much do you need?|Il vous en faut combien ? / Vous en voulez combien ?||
+shop|A slice of quiche / four thin slices of ham|une part de quiche / quatre tranches de jambon bien fines||
+shop|Anything else? / Will that be all?|Et avec ça ? / Ce sera tout ?||
+shop|How much is it? / How much do I owe you?|Ça fait combien ? / Combien je vous dois ?||
+shop|That's 10.40 in total.|En tout, ça fait 10,40 €.|Decimal comma: 10,40.|
+shop|It's expensive / not expensive / a bargain|C'est cher ! / Ce n'est pas cher. / C'est donné !||
+shop|Pay cash / by card / give change|payer en espèces / payer par carte / rendre la monnaie|espèces: è.|
+shop|What size are you? / I'm a 40, an M|Quelle taille faites-vous ? / Je fais du 40, du M.||
+shop|What's your shoe size? / I'm a 37|Quelle est votre pointure ? / Je chausse du 37.||
+shop|I'd like to try on these trousers|J'aimerais essayer ce pantalon. / La cabine d'essayage est par ici.||
+shop|I'd need one size up / down|Il me faudrait une taille au-dessus / au-dessous.||
+shop|Where is the fresh food aisle? / At the back of the shop|Vous savez où est le rayon des produits frais ? / Il est au fond du magasin.||
+shop|I'd like to make an appointment with my adviser|Je voudrais prendre rendez-vous avec mon conseiller.||
+shop|I'm available on Thursday morning.|Je suis disponible jeudi matin.||
+phone|Hello, it's Andrea Madrigali speaking.|Bonjour, c'est Andrea Madrigali à l'appareil.|à l'appareil = on the phone.|
+phone|Hello, I'm calling about our appointment.|Bonjour, je vous appelle au sujet de notre rendez-vous.|appeler: two l in j'appelle.|
+phone|Is this Mrs Dupont? / Is this the medical practice?|Est-ce que je suis bien chez Madame Dupont ? / Est-ce bien le cabinet médical ?||
+phone|I'm calling because something came up.|Je vous appelle parce que j'ai un empêchement.|empêchement: ê.|
+phone|Unfortunately, something unexpected happened and I won't be able to come.|Malheureusement, j'ai eu un imprévu et je ne vais pas pouvoir venir.|un imprévu: é.|
+phone|I'm really sorry, but I have a transport / car / health problem.|Je suis vraiment désolé, mais j'ai un problème de transport / de voiture / de santé.|désolée if a woman speaks.|
+phone|A last-minute problem came up, so I'm not able to come.|Un problème de dernière minute est survenu, donc je ne suis pas en mesure de venir.|dernière: è.|
+phone|I'm stuck at work / in traffic.|Je suis coincé au travail / dans les bouchons.|les bouchons = traffic jams. coincée for a woman.|
+phone|Would it be possible to postpone our appointment?|Est-ce qu'il serait possible de reporter notre rendez-vous ?||
+phone|Could we set another date / another time slot?|Serait-il possible de fixer une autre date / un autre créneau ?|un créneau = a time slot.|
+phone|Could we move the meeting to later in the week?|Est-ce qu'on pourrait décaler la réunion à plus tard dans la semaine ?|réunion: é.|
+phone|Do you have another slot this week or next week?|Avez-vous une autre disponibilité cette semaine ou la semaine prochaine ?||
+phone|Would you be free next Tuesday?|Est-ce que vous seriez libre mardi prochain ?||
+phone|Would the 28th at 10 am suit you?|Est-ce que le 28 à 10 heures vous conviendrait ?||
+phone|I'm available from Thursday, what do you think?|Je suis disponible à partir de jeudi, qu'en pensez-vous ?||
+phone|Thank you very much for your understanding.|Merci beaucoup pour votre compréhension.|compréhension: é.|
+phone|That's perfect for me, it's noted.|C'est parfait pour moi, c'est noté.||
+phone|Sorry again for the inconvenience. Have a nice day!|Encore toutes mes excuses pour ce désagrément. Bonne journée !|désagrément: é, é.|
+talk|Usually I get up at 7 and have a coffee.|D'habitude, je me lève à 7 heures et je prends un café.|Also: En général, je... lève: è.|
+talk|Every evening I usually read a bit before sleeping.|Tous les soirs, j'ai l'habitude de lire un peu avant de dormir.|avoir l'habitude de + infinitive.|
+talk|Often / from time to time / rarely|Souvent / De temps en temps / Rarement||
+talk|On Saturday mornings I always do sport.|Le samedi matin, je fais toujours du sport.|le samedi = every Saturday.|
+talk|What I like most is cooking for my friends.|Ce que j'aime le plus, c'est cuisiner pour mes amis.||
+talk|I prefer travelling by train rather than by plane because it's more relaxing.|Je préfère voyager en train qu'en avion parce que c'est plus relaxant.|préfère: é then è. With nouns: je préfère le train à l'avion.|
+talk|I'm passionate about travel / very interested in history.|Je suis passionné par les voyages. / Je m'intéresse beaucoup à l'histoire.|passionnée for a woman.|
+talk|I don't really like... / I hate...|Je n'aime pas trop... / Je déteste...|déteste: é.|
+talk|Last year / last month / two years ago I went to Shanghai.|L'année dernière / Le mois dernier / Il y a deux ans, je suis allé à Shanghai.|aller uses être: je suis allé (allée for a woman).|
+talk|It was during the Christmas holidays / at a party with friends.|C'était pendant les vacances de Noël / lors d'une fête avec des amis.|c'était = imperfect, for the background.|
+talk|First / then / finally (telling a story)|D'abord, on a... / Ensuite, nous sommes allés... / Finalement, on a décidé de...||
+talk|It was a really great experience because...|C'était vraiment une super expérience parce que...|expérience: one é.|
+talk|I really liked that moment because...|J'ai beaucoup aimé ce moment car...||
+talk|At first it was hard, but afterwards...|Au début, c'était difficile, mais après...|début: é.|
+talk|What struck me most was...|Ce qui m'a le plus marqué, c'est...||
+talk|To do this it's very simple: first you have to cut the vegetables.|Pour faire cela, c'est très simple : d'abord, il faut couper les légumes.|il faut + infinitive. légumes: é.|
+talk|The first step is to... then you just have to...|La première étape consiste à... Ensuite, il suffit de...|première, étape: è, é.|
+talk|You start with... and you finish with...|On commence par... et on finit par...||
+talk|In Italy, people tend to talk with their hands.|En Italie, les gens ont tendance à parler avec les mains.|avoir tendance à + infinitive.|
+talk|They react by asking lots of questions.|Ils réagissent en posant beaucoup de questions.|en + -ant = by doing.|
+talk|My way of doing it is to...|Ma façon de faire, c'est de...|façon: ç.|
+talk|It's important to act carefully / to be patient.|C'est important d'agir avec prudence / d'être patient.||
+verbs|aller (present)|je vais, tu vas, il va, nous allons, vous allez, ils vont|Irregular. Also for the near future: on va apporter du vin.|
+verbs|habiter (present)|j'habite, tu habites, il habite, nous habitons, vous habitez, ils habitent|Regular -er verb. Mute h, so j'habite.|Je habite
+verbs|finir (present)|je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent|-iss- in the plural.|
+verbs|Other verbs like finir|choisir, obéir, atterrir, rajeunir, vieillir, jaunir, rougir, noircir, blanchir|vieillir: v-i-e-i-l-l-i-r. obéir: é.|
+verbs|Near future: I'm going to come / we're going to bring wine|Je vais venir. / On va apporter du vin.|aller + infinitive.|
+invite|Can you come and pick me up?|Est-ce que tu peux venir me chercher ?|venir chercher quelqu'un = to pick someone up.|
+work|I've been dismissed / My contract ends in three months|J'ai été licencié. / Mon contrat de travail se termine dans trois mois.|licenciée if a woman.|
+work|Update your CV and your application file|Mettez à jour votre CV et votre dossier de candidature.|mettre à jour = to update.|
+work|work certificates and diplomas|les certificats de travail et les diplômes|diplôme: ô.|
+work|Look for jobs as quickly as possible|Effectuez le plus rapidement possible des recherches d'emploi.||
+work|job portals / job ads|les portails d'emploi / les offres d'emploi||
+work|Keep copies of your applications|Conservez des copies de vos postulations.|Swiss: une postulation = an application. postuler = to apply.|
+work|Register with the regional employment office|Annoncez-vous auprès de l'ORP compétent.|s'annoncer auprès de = to register with. auprès: è.|
+work|residence permit / AVS card|le permis de séjour / la carte d'assurance AVS-AI|séjour: é.|
+work|unemployment fund / unemployment benefit|la caisse de chômage / l'allocation de chômage|chômage: ô. The fund pays les indemnités.|
+work|Your adviser supports you in your job search|Votre conseiller vous soutient dans vos recherches d'emploi.||
+work|letter of dismissal|la lettre de licenciement||
+work|You get by without problems in everyday life|Vous vous débrouillez sans problème au quotidien.|se débrouiller = to manage, to get by.|
+work|You want to feel more at ease in writing|Vous souhaitez être plus à l'aise à l'écrit.|à l'écrit / à l'oral.|
+work|tailor-made learning / self-paced learning|un apprentissage sur mesure / un apprentissage en autonomie||
+work|at your own pace, where and when you want|à votre rythme, où et quand vous le souhaitez|où: ù.|
+work|face-to-face course / online course|un cours en présentiel / un cours en ligne|présentiel: é.|
+work|to improve your level of French|améliorer son niveau de français|améliorer: é.|
+work|to enrol at a university of applied sciences|s'inscrire dans une Haute École||
+work|I'm writing because you asked me for advice|Je t'écris parce que tu m'as demandé un conseil.||
+work|In my opinion, in a French course it's important to practise speaking|À mon avis, dans un cours de français, c'est important de pratiquer l'oral.|c'est important de + infinitive.|
+work|I recommend the "French for studies" course|Je te conseille le cours « Français pour les études ».|conseiller quelque chose à quelqu'un. French quotes « » with spaces.|
+work|This course seems suitable for you|Ce cours me semble adapté pour toi.|adapté: é.|
+formal|Subject: request for a work certificate|Objet : Demande de certificat de travail|From the teacher's corrected task 10.|
+formal|My name is Andrea Madrigali, born in 1994.|Je m'appelle Andrea Madrigali, né en 1994.|née for a woman.|Madrigali Andrea - (date of birth)
+formal|My AVS number is 756.1234.5678.90.|Mon numéro AVS est le 756.1234.5678.90.|Swiss AVS numbers start with 756.|numéro AVS:123456
+formal|I worked within your company as a programme manager.|J'ai travaillé au sein de votre entreprise en tant que chef de programme.|au sein de = within. en tant que = as (a role).|j'ai travailler chez la companie ... la positionne de Chief de program
+formal|I urgently need my work certificate.|J'ai urgemment besoin de mon certificat de travail.||
+formal|because I'm currently going through the formalities with the ORP|car je suis actuellement en train d'effectuer des démarches auprès de l'ORP.|des démarches = formalities, steps. auprès de: è.|candidature avec l'office regional
+formal|I have to send them my complete application file as soon as possible.|Je dois leur transmettre mon dossier de candidature complet le plus rapidement possible.|leur = to them, before the verb.|
+formal|Thank you in advance for your help. Yours sincerely,|Je vous remercie par avance de votre aide et vous prie d'agréer, Madame Blaser, mes salutations distinguées.|The teacher's closing for task 10.|je vous addresse mon meilleures salutations
+fhome|a flat / to rent / the rent|un appartement / louer / le loyer||
+fhome|the letting agency / the landlord|la régie / le propriétaire|Swiss: la régie manages the building for the owner.|
+fhome|charges included|charges comprises|les charges = heating, water, caretaker.|
+fhome|a three-and-a-half-room flat|un 3,5 pièces / un trois pièces et demie|Swiss counting: the kitchen counts as half a room.|
+fhome|the lease / the rent deposit|le bail / la garantie de loyer|bail rhymes with travail.|
+fhome|to move house / the move|déménager / le déménagement|déménager: é, é.|
+fhome|the caretaker|le concierge||
+fhome|the shared laundry room / the laundry schedule|la buanderie / le tableau de la lessive|Swiss buildings share the washing machine by time slots.|
+fhome|The heating doesn't work.|Le chauffage ne marche pas.||
+fhome|There's a water leak in the bathroom.|Il y a une fuite d'eau dans la salle de bains.||
+fhome|Could you send a technician?|Pourriez-vous envoyer un technicien ?||
+fhome|night-time quiet / noise|le repos nocturne / le bruit|In most buildings, quiet after 22h.|
+fhome|to sort the rubbish / the official rubbish bags|trier les déchets / les sacs taxés|déchets: é.|
+fhome|My neighbour makes a lot of noise.|Mon voisin fait beaucoup de bruit.||
+fhealth|I'd like to make an appointment with the doctor.|Je voudrais prendre rendez-vous chez le médecin.|chez + person. médecin: é.|
+fhealth|I have a headache / a sore throat.|J'ai mal à la tête. / J'ai mal à la gorge.|avoir mal à + body part.|
+fhealth|I have a fever / I have a cold.|J'ai de la fièvre. / Je suis enrhumé.|fièvre: è. enrhumée for a woman.|
+fhealth|I've had a stomach ache since yesterday.|J'ai mal au ventre depuis hier.|depuis + present tense.|
+fhealth|the pharmacy / a prescription|la pharmacie / une ordonnance||
+fhealth|health insurance|l'assurance maladie / la caisse maladie|Compulsory in Switzerland.|
+fhealth|the emergency department|les urgences|Switzerland: 144 ambulance, 117 police, 118 fire.|
+fhealth|a medical certificate|un certificat médical|For your employer when you are ill.|
+fhealth|I'm allergic to penicillin.|Je suis allergique à la pénicilline.||
+fhealth|How many times a day do I have to take this medicine?|Combien de fois par jour dois-je prendre ce médicament ?|médicament: é.|
+fhealth|the dentist / the hospital|le dentiste / l'hôpital|hôpital: ô.|
+fadmin|the municipality / the town hall|la commune / la mairie||
+fadmin|the residents' registration office|le contrôle des habitants / l'office de la population|You register there when you arrive in a new commune.|
+fadmin|residence permit B / permit C|le permis B / le permis C||
+fadmin|to fill in a form|remplir un formulaire||
+fadmin|an ID document / a certified copy|une pièce d'identité / une copie certifiée conforme||
+fadmin|the deadline / within ten days|le délai / dans un délai de dix jours|délai: é.|
+fadmin|to sign / the signature|signer / la signature||
+fadmin|to send a letter by registered post|envoyer une lettre en recommandé||
+fadmin|the counter / a parcel|le guichet / un colis||
+fadmin|an invoice / a payment slip|une facture / un bulletin de versement|Swiss: la QR-facture.|
+fadmin|to pay taxes / the tax return|payer les impôts / la déclaration d'impôts|impôts: ô.|
+fadmin|I'd like some information about the language courses.|Je voudrais des renseignements sur les cours de langue.||
+fadmin|Which documents do I need to bring?|Quels documents dois-je apporter ?||
+ftrans|a ticket / a season ticket|un billet / un abonnement||
+ftrans|the half-fare travelcard|l'abonnement demi-tarif|The Swiss CFF card for 50% off.|
+ftrans|the platform / the track|le quai / la voie|Le train part de la voie 4.|
+ftrans|A return ticket to Lausanne, please.|Un aller-retour pour Lausanne, s'il vous plaît.||
+ftrans|The train is late. / The train is cancelled.|Le train a du retard. / Le train est supprimé.||
+ftrans|to change trains / a connection|changer de train / une correspondance||
+ftrans|the bus stop / the next stop|l'arrêt de bus / le prochain arrêt|arrêt: ê.|
+ftrans|driving licence|le permis de conduire||
+ftrans|How long does the journey take?|Combien de temps dure le trajet ?||
+fschool|nursery / primary school|la crèche / l'école primaire|crèche: è.|
+fschool|the primary school teacher|l'enseignant / l'enseignante|Children say la maîtresse.|
+fschool|the parents' evening|la réunion de parents||
+fschool|My son is ill and won't come to school today.|Mon fils est malade et il ne viendra pas à l'école aujourd'hui.|viendra = future of venir.|
+fschool|the school holidays|les vacances scolaires||
+fschool|homework / the school report|les devoirs / le bulletin scolaire||
+fschool|after-school care|l'accueil parascolaire|Common in Geneva and Vaud.|
+fschool|to enrol my child|inscrire mon enfant||
+flink|first / then / finally|d'abord / ensuite / enfin||
+flink|because (neutral / in letters)|parce que / car|car is very common in formal letters.|
+flink|so, therefore / that's why|donc / c'est pourquoi||
+flink|but / however / yet|mais / cependant / pourtant||
+flink|on the other hand|par contre / en revanche||
+flink|moreover / also|de plus / aussi||
+flink|for example|par exemple||
+flink|in my opinion / I think that|à mon avis / je pense que / selon moi|After je pense que: indicative.|
+flink|even if|même si|même: ê. Followed by the indicative.|
+flink|finally / to conclude|finalement / pour conclure||
+flink|for this reason|pour cette raison||
+flink|as soon as possible|dès que possible / le plus rapidement possible|dès: è.|
+flink|thanks to / because of (something bad)|grâce à / à cause de|grâce: â.|
+fswiss|breakfast / lunch / dinner (in Switzerland)|le déjeuner / le dîner / le souper|In France: petit-déjeuner, déjeuner, dîner. In Suisse romande, dîner means lunch.|
+fswiss|mobile phone (Swiss word)|le natel / le portable||
+fswiss|postcode (Swiss)|le NPA|numéro postal d'acheminement.|
+fswiss|70 / 80 / 90 (Switzerland)|septante / huitante / nonante|Geneva usually says quatre-vingts for 80.|
+fswiss|I look forward to seeing you.|Je me réjouis de vous voir.|se réjouir de = to look forward to. Very Swiss and very useful in letters.|
+fswiss|gladly, with pleasure|volontiers|Heard everywhere in Switzerland.|
+fswiss|a plastic bag (Swiss)|un cornet||
+fswiss|on special offer (Swiss shops)|en action|In France: en promotion.|
+fswiss|pleasantly surprised (Swiss)|déçu en bien|Literally "disappointed in a good way".|
+speak|Let me think... / How can I say it...|Alors, voyons... / Comment dire... / Attendez, je réfléchis.|Fillers to gain time in the FIDE speaking test.|
+speak|Could you repeat, please?|Pourriez-vous répéter, s'il vous plaît ?||
+speak|Could you speak more slowly, please?|Pourriez-vous parler plus lentement, s'il vous plaît ?||
+speak|I didn't understand.|Je n'ai pas compris.||
+speak|What does "créneau" mean?|Que veut dire « créneau » ?|Or: Qu'est-ce que ça veut dire ?|
+speak|How do you say "ombrello" in French?|Comment dit-on « ombrello » en français ?||
+speak|Sorry, I'm looking for the word.|Désolé, je cherche le mot.||
+speak|I think that... / I believe that...|Je pense que... / Je crois que...|Both followed by the indicative.|
+speak|I agree. / I don't agree.|Je suis d'accord. / Je ne suis pas d'accord.||
+speak|You're right.|Vous avez raison. / Tu as raison.|avoir raison, not être raison.|
+speak|It depends.|Ça dépend.||
+speak|Personally, I prefer...|Personnellement, je préfère...|préfère: é then è.|
+speak|Usually I... / Sometimes I... / I never...|D'habitude, je... / Parfois, je... / Je ne... jamais.||
+speak|In my country, in Italy, people...|Dans mon pays, en Italie, les gens...||
+speak|For me, the most important thing is...|Pour moi, le plus important, c'est...||
+speak|The advantage is that... / The disadvantage is that...|L'avantage, c'est que... / L'inconvénient, c'est que...||
+speak|On the one hand... on the other hand...|D'un côté... de l'autre côté...|Or: d'une part... d'autre part...|
+speak|I've been living in Geneva for two years.|J'habite à Genève depuis deux ans.|depuis + present tense, not passé composé.|
+speak|I'd like to know if...|J'aimerais savoir si...||
+speak|That's a good question.|C'est une bonne question.||
+speak|I'm not sure, but I think that...|Je ne suis pas sûr, mais je pense que...|sûre for a woman.|
+speak|I'm going to talk about...|Je vais parler de...||
+speak|To sum up, ...|En résumé, ...||
+speak|Me too. / Me neither.|Moi aussi. / Moi non plus.||
+speak|Really? / That's interesting!|Ah bon ? / C'est intéressant !||
+speak|That's it! / Exactly.|C'est ça ! / Exactement.||
+speak|What do you think about it?|Qu'en pensez-vous ? / Qu'est-ce que tu en penses ?||
+speak|I'm used to working in English.|J'ai l'habitude de travailler en anglais.|avoir l'habitude de + infinitive.|

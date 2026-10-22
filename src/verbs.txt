@@ -1,0 +1,34 @@
+# infinitive|italian|aux|past participle|present (je,tu,il,nous,vous,ils)|conditional stem
+être|essere|avoir|été|suis,es,est,sommes,êtes,sont|ser
+avoir|avere|avoir|eu|ai,as,a,avons,avez,ont|aur
+aller|andare|être|allé|vais,vas,va,allons,allez,vont|ir
+faire|fare|avoir|fait|fais,fais,fait,faisons,faites,font|fer
+pouvoir|potere|avoir|pu|peux,peux,peut,pouvons,pouvez,peuvent|pourr
+vouloir|volere|avoir|voulu|veux,veux,veut,voulons,voulez,veulent|voudr
+devoir|dovere|avoir|dû|dois,dois,doit,devons,devez,doivent|devr
+savoir|sapere|avoir|su|sais,sais,sait,savons,savez,savent|saur
+venir|venire|être|venu|viens,viens,vient,venons,venez,viennent|viendr
+prendre|prendere|avoir|pris|prends,prends,prend,prenons,prenez,prennent|prendr
+apprendre|imparare|avoir|appris|apprends,apprends,apprend,apprenons,apprenez,apprennent|apprendr
+mettre|mettere|avoir|mis|mets,mets,met,mettons,mettez,mettent|mettr
+dire|dire|avoir|dit|dis,dis,dit,disons,dites,disent|dir
+voir|vedere|avoir|vu|vois,vois,voit,voyons,voyez,voient|verr
+écrire|scrivere|avoir|écrit|écris,écris,écrit,écrivons,écrivez,écrivent|écrir
+lire|leggere|avoir|lu|lis,lis,lit,lisons,lisez,lisent|lir
+recevoir|ricevere|avoir|reçu|reçois,reçois,reçoit,recevons,recevez,reçoivent|recevr
+partir|partire|être|parti|pars,pars,part,partons,partez,partent|partir
+attendre|aspettare|avoir|attendu|attends,attends,attend,attendons,attendez,attendent|attendr
+connaître|conoscere|avoir|connu|connais,connais,connaît,connaissons,connaissez,connaissent|connaîtr
+finir|finire|avoir|fini|finis,finis,finit,finissons,finissez,finissent|finir
+choisir|scegliere|avoir|choisi|choisis,choisis,choisit,choisissons,choisissez,choisissent|choisir
+parler|parlare|avoir|parlé|parle,parles,parle,parlons,parlez,parlent|parler
+travailler|lavorare|avoir|travaillé|travaille,travailles,travaille,travaillons,travaillez,travaillent|travailler
+habiter|abitare|avoir|habité|habite,habites,habite,habitons,habitez,habitent|habiter
+aimer|amare, piacere|avoir|aimé|aime,aimes,aime,aimons,aimez,aiment|aimer
+appeler|chiamare|avoir|appelé|appelle,appelles,appelle,appelons,appelez,appellent|appeller
+manger|mangiare|avoir|mangé|mange,manges,mange,mangeons,mangez,mangent|manger
+commencer|cominciare|avoir|commencé|commence,commences,commence,commençons,commencez,commencent|commencer
+envoyer|inviare|avoir|envoyé|envoie,envoies,envoie,envoyons,envoyez,envoient|enverr
+rester|restare|être|resté|reste,restes,reste,restons,restez,restent|rester
+arriver|arrivare|être|arrivé|arrive,arrives,arrive,arrivons,arrivez,arrivent|arriver
+remercier|ringraziare|avoir|remercié|remercie,remercies,remercie,remercions,remerciez,remercient|remercier

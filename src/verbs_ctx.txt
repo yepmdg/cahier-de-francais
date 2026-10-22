@@ -1,0 +1,35 @@
+# tense|verb|sentence with ___|answers ;
+imp|habiter|Quand j'étais petit, j'___ à Bologne.|habitais
+imp|faire|Il ___ très froid ce jour-là.|faisait
+imp|être|C'___ une super expérience.|était
+imp|aller|Tous les étés, nous ___ à la mer.|allions
+imp|avoir|Avant, elle ___ un vélo rouge.|avait
+imp|travailler|Avant, je ___ à Milan.|travaillais
+imp|pouvoir|Je ne ___ pas venir parce que j'étais malade.|pouvais
+imp|vouloir|Ils ___ voir un film.|voulaient
+pc|recevoir|J'___ votre e-mail hier.|ai reçu
+pc|aller|L'année dernière, je ___ à Shanghai.|suis allé;suis allée
+pc|partir|Nous ___ à 8 heures.|sommes partis;sommes parties
+pc|travailler|J'___ chez Expedia de 2022 à 2026.|ai travaillé
+pc|venir|Ils ___ à la soirée de Thomas.|sont venus
+pc|finir|Tu ___ ton exercice ?|as fini
+pc|faire|Samedi, nous ___ une soirée jeux.|avons fait
+pc|prendre|Vous ___ le train de 8h30 ?|avez pris
+pc|écrire|Je vous ___ la semaine dernière.|ai écrit
+pc|arriver|Elle ___ en retard.|est arrivée
+cond|vouloir|Je ___ un café, s'il vous plaît.|voudrais
+cond|pouvoir|___-vous me donner une nouvelle date ?|Pourriez
+cond|être|Est-ce qu'il ___ possible de reporter le rendez-vous ?|serait
+cond|aimer|J'___ voyager en Amérique du Sud.|aimerais
+cond|devoir|Tu ___ te reposer un peu.|devrais
+cond|avoir|Nous ___ besoin d'une table pour seize personnes.|aurions
+cond|savoir|Est-ce que vous ___ où est la gare ?|sauriez
+cond|faire|Je pense que ça lui ___ plaisir de rencontrer tout le monde.|ferait
+cond|pouvoir|___-tu me dire où il habite ?|Pourrais
+pres|recevoir|Je ___ votre e-mail et je vous remercie.|reçois
+pres|écrire|Je vous ___ car je n'ai pas reçu mon certificat.|écris
+pres|appeler|Je vous ___ au sujet de notre rendez-vous.|appelle
+pres|remercier|Je vous ___ pour votre compréhension.|remercie
+pres|envoyer|Je vous ___ mon CV en annexe.|envoie
+pres|attendre|J'___ votre réponse.|attends
+pres|connaître|Est-ce que tu ___ ma copine Émilie ?|connais
