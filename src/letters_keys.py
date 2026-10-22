@@ -1,0 +1,112 @@
+# Key formulas highlighted inside the model letters (longest match first).
+KEY_FORMULAS = [
+    "Bonjour Madame Chen,", "Bonjour Madame,", "Madame Blaser,", "Salut Thomas,", "Salut Clara,",
+    "J'ai bien reçu votre e-mail et je vous en remercie", "Je vous remercie pour votre e-mail",
+    "Merci pour ton invitation", "Merci beaucoup pour ton invitation", "c'est très gentil", "Je confirme ma participation",
+    "Au sujet de votre demande de rendez-vous", "Malheureusement", "malheureusement", "je ne peux pas venir",
+    "je dois déplacer", "Je vous écris car", "Je t'écris parce que",
+    "Pourriez-vous me proposer", "Avez-vous de la disponibilité", "Est-ce qu'il serait possible de reporter le rendez-vous",
+    "Avez-vous une autre disponibilité", "vous conviendrait", "c'est noté",
+    "Je reste à votre disposition pour toute information complémentaire", "Vous pouvez me joindre au",
+    "Objet :", "Genève, le", "Je m'appelle", "au sein de votre entreprise", "en tant que",
+    "J'ai urgemment besoin de", "effectuer des démarches auprès de", "le plus rapidement possible",
+    "Je vous remercie par avance de votre aide", "vous prie d'agréer, Madame Blaser, mes salutations distinguées",
+    "Dans l'attente de votre réponse, je vous adresse mes meilleures salutations", "Cordiales salutations,",
+    "À samedi,", "Bises,", "Dis-moi !", "On va apporter", "Sais-tu s'il y a", "est-ce que ça pose un problème si",
+    "ça lui ferait plaisir", "C'est vraiment dommage", "On peut se voir", "Je vous souhaite une très bonne soirée",
+    "Bonne chance pour", "c'est Andrea Madrigali à l'appareil", "Je vous appelle au sujet de", "j'ai eu un imprévu",
+    "je ne vais pas pouvoir venir", "Je suis vraiment désolé", "Merci beaucoup pour votre compréhension",
+    "Encore toutes mes excuses pour ce désagrément", "Bonne journée !", "À mon avis", "c'est important de",
+    "Je te conseille", "me semble parfait pour",
+]
+
+def mark_keys(text):
+    spans = []
+    for k in sorted(KEY_FORMULAS, key=len, reverse=True):
+        start = 0
+        while True:
+            i = text.find(k, start)
+            if i < 0:
+                break
+            j = i + len(k)
+            if not any(a < j and i < b for a, b in spans):
+                spans.append((i, j))
+            start = j
+    for a, b in sorted(spans, reverse=True):
+        text = text[:a] + "[[" + text[a:b] + "]]" + text[b:]
+    return text
+
+# Formula bank: [section, [[French, English, register], ...]]
+BANK = [
+    ["Opening", [
+        ["Madame, Monsieur,", "formal letter, you don't know the person", "formal"],
+        ["Madame, / Monsieur,", "formal, one person", "formal"],
+        ["Bonjour Madame Chen,", "formal e-mail", "formal"],
+        ["Chère Madame,", "formal but warmer", "formal"],
+        ["Salut Thomas, / Coucou Sarah !", "to a friend", "informal"],
+        ["Cher Paul, / Chère Anna,", "dear (man / woman)", "informal"],
+    ]],
+    ["Thanks", [
+        ["J'ai bien reçu votre e-mail et je vous en remercie.", "I received your e-mail, thank you", "formal"],
+        ["Je vous remercie pour votre message.", "thank you for your message", "formal"],
+        ["Merci pour votre réponse rapide.", "thanks for your quick reply", "formal"],
+        ["Merci pour ton invitation !", "thanks for the invitation", "informal"],
+        ["C'est très gentil !", "that's very kind", "informal"],
+    ]],
+    ["Reason: why I write", [
+        ["Je vous écris car...", "I'm writing because...", "formal"],
+        ["Je me permets de vous écrire au sujet de...", "I'm writing to you about...", "formal"],
+        ["Au sujet de votre demande, ...", "regarding your request", "formal"],
+        ["Suite à notre conversation téléphonique, ...", "following our phone call", "formal"],
+        ["Je t'écris parce que...", "I'm writing because...", "informal"],
+    ]],
+    ["Bad news, apologies and regret", [
+        ["Malheureusement, je ne peux pas venir.", "unfortunately I can't come", "both"],
+        ["Je suis dans l'impossibilité de me rendre au rendez-vous.", "I'm unable to attend the appointment", "formal"],
+        ["Je vous prie d'excuser ce contretemps.", "please excuse this inconvenience", "formal"],
+        ["Encore toutes mes excuses pour ce désagrément.", "sorry again for the trouble", "formal"],
+        ["Je suis vraiment désolé(e).", "I'm really sorry", "both"],
+        ["C'est vraiment dommage !", "that's a real pity", "informal"],
+    ]],
+    ["Asking", [
+        ["Pourriez-vous me proposer une autre date ?", "could you suggest another date?", "formal"],
+        ["Serait-il possible de reporter le rendez-vous ?", "would it be possible to postpone?", "formal"],
+        ["Avez-vous de la disponibilité le... ?", "are you available on...?", "formal"],
+        ["Je vous serais reconnaissant(e) de bien vouloir...", "I would be grateful if you could...", "formal"],
+        ["Qu'est-ce que je peux apporter ?", "what can I bring?", "informal"],
+        ["Est-ce que ça pose un problème si... ?", "is it a problem if...?", "informal"],
+        ["Sais-tu s'il y a... ?", "do you know if there is...?", "informal"],
+    ]],
+    ["Accepting and proposing", [
+        ["Je confirme ma présence. / Je confirme ma participation.", "I confirm I'll come", "both"],
+        ["Est-ce que jeudi à 14 heures vous conviendrait ?", "would Thursday at 2 pm suit you?", "formal"],
+        ["Avec plaisir ! / Je viens avec plaisir.", "with pleasure", "informal"],
+        ["On peut se voir la semaine prochaine ?", "can we meet next week?", "informal"],
+    ]],
+    ["Contact and availability", [
+        ["Vous pouvez me joindre au 079 123 45 67.", "you can reach me on...", "formal"],
+        ["Je reste à votre disposition pour toute information complémentaire.", "I remain available for any further information", "formal"],
+        ["Veuillez trouver ci-joint mon CV.", "please find my CV attached", "formal"],
+        ["Dis-moi ! / Tiens-moi au courant !", "let me know", "informal"],
+    ]],
+    ["Wishes", [
+        ["Je vous souhaite une bonne journée.", "have a nice day (formal)", "formal"],
+        ["Bonne journée ! / Bonne soirée ! / Bon week-end !", "have a nice day / evening / weekend", "both"],
+        ["Bonnes vacances ! / Bon voyage !", "happy holidays / have a good trip", "both"],
+        ["Bonne chance pour ton inscription !", "good luck with...", "informal"],
+        ["Joyeux anniversaire ! / Toutes mes félicitations !", "happy birthday / congratulations", "both"],
+    ]],
+    ["Closing", [
+        ["Dans l'attente de votre réponse, ...", "looking forward to your reply", "formal"],
+        ["En vous remerciant par avance, ...", "thanking you in advance", "formal"],
+        ["Meilleures salutations, / Cordiales salutations,", "best regards (Swiss standard)", "formal"],
+        ["Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.", "yours faithfully (very formal)", "formal"],
+        ["À bientôt ! / À samedi !", "see you soon / on Saturday", "informal"],
+        ["Bises, / Je t'embrasse,", "kisses", "informal"],
+        ["J'ai hâte de te voir !", "can't wait to see you", "informal"],
+    ]],
+    ["Signature", [
+        ["Andrea Madrigali", "formal: first name and surname", "formal"],
+        ["Andrea", "informal: first name only", "informal"],
+    ]],
+]

@@ -18,6 +18,7 @@ CATS = [
     {"id": "talk", "name": "Discussion", "desc": "FIDE speaking task 3: habits, preferences, past experiences and how to do things."},
     {"id": "work", "name": "Work and courses", "desc": "FIDE A2-B1 reading: unemployment (ORP), job search and French course ads."},
     {"id": "speak", "name": "Speaking starters", "desc": "Ready-made openings for the FIDE speaking tasks: opinions, habits, agreeing, asking to repeat."},
+    {"id": "oral", "name": "Oral exam words", "desc": "Vocabulary from 32 FIDE oral exam situations (official samples and practice situations)."},
     {"id": "fhome", "name": "Housing", "desc": "FIDE situations: renting a flat, the régie, problems in the building."},
     {"id": "fhealth", "name": "Health", "desc": "FIDE situations: doctor, pharmacy, insurance, emergencies."},
     {"id": "fadmin", "name": "Admin and post", "desc": "FIDE situations: commune, permits, forms, deadlines, post office, bills."},
@@ -114,6 +115,10 @@ LETTERS = [
      ]},
 ]
 
+exec(open(os.path.join(HERE, "letters_keys.py"), encoding="utf-8").read())
+for L in LETTERS:
+    L["parts"] = [[lab, mark_keys(txt)] for lab, txt in L["parts"]]
+
 cards = []
 for line in open(os.path.join(HERE, "cards.txt"), encoding="utf-8"):
     line = line.rstrip("\n")
@@ -122,6 +127,15 @@ for line in open(os.path.join(HERE, "cards.txt"), encoding="utf-8"):
     c, f, b, n, w = line.split("|")
     cards.append({"c": c, "f": f, "b": b, "n": n, "w": w})
 
+exec(open(os.path.join(HERE, "oral_parse.py"), encoding="utf-8").read().split('if __name__')[0])
+ORAL = parse_oral(os.path.join(HERE, "oral_research.md"))
+have = {c["b"].lower() for c in cards}
+for st in ORAL["situations"]:
+    for fr, en in st["vocab"]:
+        if fr.lower() in have or "|" in fr + en:
+            continue
+        have.add(fr.lower())
+        cards.append({"c": "oral", "f": en, "b": fr, "n": "Oral situation: " + st["title"], "w": ""})
 ids = {k["id"] for k in CATS}
 assert all(c["c"] in ids for c in cards), [c for c in cards if c["c"] not in ids]
 SETMAP = {"accents": "spell", "verbs": "verbs", "formal": "formal", "invite": "invite",
@@ -313,7 +327,7 @@ for e in ex:
     while i in seen:
         i = format(zlib.crc32((key + i).encode()), "08x")
     seen.add(i); e["id"] = i
-blob = json.dumps([CATS, cards, LETTERS, ex, VERBS], ensure_ascii=False)
+blob = json.dumps([CATS, cards, LETTERS, ex, VERBS, ORAL, BANK], ensure_ascii=False)
 assert "—" not in blob, "em dash found"
 
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
@@ -322,7 +336,9 @@ html = (tpl.replace("/*CATS*/", json.dumps(CATS, ensure_ascii=False))
            .replace("/*LETTERS*/", json.dumps(LETTERS, ensure_ascii=False))
            .replace("/*EX*/", json.dumps(ex, ensure_ascii=False))
            .replace("/*VERBS*/", json.dumps(VERBS, ensure_ascii=False))
-           .replace("/*TENSES*/", json.dumps(TENSES, ensure_ascii=False)))
+           .replace("/*TENSES*/", json.dumps(TENSES, ensure_ascii=False))
+           .replace("/*ORAL*/", json.dumps(ORAL, ensure_ascii=False))
+           .replace("/*BANK*/", json.dumps(BANK, ensure_ascii=False)))
 open(out_html, "w", encoding="utf-8").write(html)
 
 name = {k["id"]: k["name"] for k in CATS}

@@ -314,7 +314,7 @@ formal|Thank you in advance for your help. Yours sincerely,|Je vous remercie par
 fhome|a flat / to rent / the rent|un appartement / louer / le loyer||
 fhome|the letting agency / the landlord|la régie / le propriétaire|Swiss: la régie manages the building for the owner.|
 fhome|charges included|charges comprises|les charges = heating, water, caretaker.|
-fhome|a three-and-a-half-room flat|un 3,5 pièces / un trois pièces et demie|Swiss counting: the kitchen counts as half a room.|
+fhome|a three-and-a-half-room flat|un 3,5 pièces / un trois pièces et demie|Most cantons count the kitchen as half a room. In Geneva it counts as a full room.|
 fhome|the lease / the rent deposit|le bail / la garantie de loyer|bail rhymes with travail.|
 fhome|to move house / the move|déménager / le déménagement|déménager: é, é.|
 fhome|the caretaker|le concierge||
