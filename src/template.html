@@ -342,6 +342,24 @@ details.howto a { color: var(--ink); font-weight: 800; }
 .tile.blush { background: var(--blush); border-color: color-mix(in srgb, var(--acc) 30%, var(--blush)); }
 .tile.blush .ic { color: var(--acc); }
 
+/* conjugation tables */
+.ctab { background: var(--card); border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 22px; padding: 16px 18px; display: grid; gap: 12px; margin-top: 14px; }
+.ctab header { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; flex-wrap: wrap; }
+.ctab h3 { margin: 0; font-family: var(--f-display); font-weight: 600; font-size: 26px; color: var(--ink); }
+.ctab .sub { margin: 0; color: var(--muted); font-weight: 700; font-size: 14px; }
+.crows { display: grid; gap: 8px; }
+.crow2 { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 4px 10px; align-items: center; padding: 6px 10px; border-radius: 14px; }
+.crow2 label { color: var(--muted); font-weight: 800; text-align: right; }
+.crow2 input { font: 800 19px var(--f-fr); color: var(--ink); background: var(--soft); border: 0; border-bottom: 3px solid var(--rule-strong); padding: 4px 10px; border-radius: 10px 10px 4px 4px; width: 100%; }
+.crow2 input:focus { outline: none; border-bottom-color: var(--ink); background: var(--lilac); }
+.crow2 .fb { grid-column: 2; font-size: 14px; font-weight: 700; }
+.crow2.ok { background: var(--ok-soft); } .crow2.ok input { color: var(--ok); border-bottom-color: var(--ok); background: transparent; }
+.crow2.almost { background: var(--warn-soft); } .crow2.almost input { border-bottom-color: var(--warn); background: transparent; }
+.crow2.bad { background: var(--bad-soft); } .crow2.bad input { color: var(--acc); border-bottom-color: var(--acc); background: transparent; }
+.crow2 .fb b { color: var(--ink); }
+.cbtns { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.cbtns #c-check { flex: 1 1 140px; }
+
 /* letters: highlighted formulas and formula bank */
 mark.key { border: 0; outline: 0; box-shadow: none; background: linear-gradient(transparent 40%, var(--sun) 40%, var(--sun) 92%, transparent 92%); color: inherit; font-weight: 800; padding: 0 2px; border-radius: 3px; }
 .legend { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 700; color: var(--muted); }
@@ -483,6 +501,7 @@ mark.key { border: 0; outline: 0; box-shadow: none; background: linear-gradient(
   <section id="view-verbs" hidden>
     <div class="vhead">
       <p>Drill the verbs that come up most in your course texts. Pick tenses and verbs, then start. Tap <b>i</b> for a tense's rules, <b>Table</b> for all forms of a verb. If you don't remember a form during a drill, open the table: the item goes into your mistake log so it comes back.</p>
+      <div class="seg" id="vseg"><button type="button" data-vm="tables" aria-pressed="true">Conjugation tables</button><button type="button" data-vm="drill" aria-pressed="false">Drill in sentences</button></div>
       <div class="tenses" id="tchips"></div>
       <div class="vtools">
         <button class="btn small" type="button" id="v-top">Top 10</button>
@@ -493,6 +512,7 @@ mark.key { border: 0; outline: 0; box-shadow: none; background: linear-gradient(
       </div>
       <div class="vgrid" id="vgrid"></div>
     </div>
+    <div id="ctab-wrap"></div>
     <div id="verbs-slot"></div>
   </section>
   <section id="view-oral" hidden>
@@ -666,7 +686,7 @@ function setView(v) {
   if (v === 'home') renderHome();
   try { window.scrollTo({ top: 0 }); } catch (e) {}
   if (v === 'ex') { $('ex-slot').after($('practice')); if (ex.mode === 'verbs' || !$('items').children.length) newRound('normal'); }
-  if (v === 'verbs') { $('verbs-slot').append($('practice')); renderVerbs(); if (ex.mode !== 'verbs') newRound('verbs'); }
+  if (v === 'verbs') { $('verbs-slot').append($('practice')); renderVerbs(); setVMode(VM.mode); }
   if (v === 'list') renderList();
   if (v === 'letters') renderLetters();
 }
@@ -853,7 +873,7 @@ function feedback(i, r, reveal) {
   const e = EX[i], li = $('it-' + i), fb = $('fb-' + i);
   li.classList.remove('ok', 'almost', 'bad');
   li.classList.add(r === 'ok' ? 'ok' : r === 'bad' ? 'bad' : 'almost');
-  const ans = '<b>' + hl(e.a[0]) + '</b>' + (e.a.length > 1 && e.k === 'write' ? ' (or ' + e.a.slice(1).map(a => '<b>' + hl(a) + '</b>').join(', ') + ')' : '');
+  const ans = '<b>' + hl(e.a[0]) + '</b>';
   const fixedNow = r === 'ok' && !P.mist[e.id] && P.fixed[0] === e.id;
   fb.innerHTML = r === 'ok' ? (reveal ? '' : fixedNow ? '✓ Fixed: removed from your mistake log.' : P.mist[e.id] ? '✓ Once more right and it leaves your log.' : '✓')
     : r === 'accent' ? 'Almost: check the accents. ' + ans : r === 'case' ? 'Almost: check the capital letter. ' + ans
@@ -1033,7 +1053,7 @@ $('vgrid').addEventListener('click', e => { const b = e.target.closest('[data-tb
 $('v-top').addEventListener('click', () => { V.sel = new Set(VERBS.slice(0, 10).map(v => v.v)); saveV(); renderVerbs(); });
 $('v-all').addEventListener('click', () => { V.sel = new Set(VERBS.map(v => v.v)); saveV(); renderVerbs(); });
 $('v-none').addEventListener('click', () => { V.sel = new Set(); saveV(); renderVerbs(); });
-$('v-start').addEventListener('click', () => { if (!V.sel.size) { toast('Pick at least one verb'); return; } newRound('verbs'); $('practice').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+$('v-start').addEventListener('click', () => { if (!V.sel.size) { toast('Pick at least one verb'); return; } if (VM.mode === 'tables') { newTable(); $('ctab-wrap').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; } newRound('verbs'); $('practice').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 $('overlay').addEventListener('click', e => { if (e.target.id === 'overlay' || e.target.closest('.pclose')) closePanel(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('overlay').hidden) closePanel(); });
 // home
@@ -1069,7 +1089,7 @@ function renderHome() {
     ['fix', 'peach', 'Fix my mistakes', nMist ? `${nMist} to fix` : 'All clear for now'],
     ['quick', 'lilac', 'Quick round', '12 mixed exercises'],
     ['cards', 'sky', 'Flashcards', `${known} of ${CARDS.length} known`],
-    ['verbs', 'mint', 'Verb drill', `${VERBS.length} verbs, 4 tenses`],
+    ['verbs', 'mint', 'Conjugation', `Fill verb tables: ${VERBS.length} verbs, 4 tenses`],
     ['oral', 'blush', 'Oral exam', `${ORAL.situations.length} situations to describe`],
     ['letters', 'sun', 'Letter models', `${LETTERS.length} models to copy from`],
   ];
@@ -1111,6 +1131,89 @@ function celebrate(msg) {
     setTimeout(() => s.remove(), 1300);
   }
 }
+// conjugation tables
+let VM = { mode: store.get('fr-vmode', 'tables'), verb: null, tn: null, done: {} };
+const tableItems = (v, tn) => EX.map((e, i) => i).filter(i => EX[i].s === 'tenses' && EX[i].v === v && EX[i].tn === tn && EX[i].p != null).sort((a, b) => EX[a].p - EX[b].p);
+function pickTable() {
+  const combos = [];
+  VERBS.forEach(v => { if (V.sel.has(v.v)) TENSES.forEach(t => { if (V.tsel.has(t.id)) combos.push([v.v, t.id]); }); });
+  if (!combos.length) return null;
+  const score = ([v, tn]) => { const it = tableItems(v, tn); const miss = it.filter(i => P.mist[EX[i].id]).length; const todo = it.filter(i => !P.ok[EX[i].id]).length; return miss * 10 + (todo ? 1 : 0); };
+  const withMiss = combos.filter(c => score(c) >= 10 && !(c[0] === VM.verb && c[1] === VM.tn));
+  const fresh = combos.filter(c => score(c) > 0 && score(c) < 10 && !(c[0] === VM.verb && c[1] === VM.tn));
+  const pool = withMiss.length && Math.random() < 0.7 ? withMiss : fresh.length ? fresh : combos;
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+function newTable() {
+  const c = pickTable();
+  if (!c) { $('ctab-wrap').innerHTML = '<p class="empty">Pick at least one verb and one tense above.</p>'; return; }
+  [VM.verb, VM.tn] = c; VM.done = {};
+  renderTable();
+}
+function renderTable() {
+  const v = VERBS.find(x => x.v === VM.verb), t = TENSES.find(x => x.id === VM.tn), items = tableItems(VM.verb, VM.tn);
+  const miss = items.filter(i => P.mist[EX[i].id]).length;
+  $('ctab-wrap').innerHTML = `<div class="ctab">
+    <header><div><h3>${hl(v.v)}</h3><p class="sub">${esc(t.name)} · ${esc(t.it)} · ${esc(v.it)}${t.id === 'pc' ? ` · with <b>${esc(v.aux)}</b>` : ''}${miss ? ` · <span style="color:var(--acc)">${miss} to fix</span>` : ''}</p></div>
+      <button class="btn small" type="button" data-cact="rules">i Rules</button></header>
+    <div class="keys" id="ckeys"><span>Accents</span>${['é','è','ê','à','â','ç','î','ô','û','ù','œ'].map(k => `<button class="key" type="button" data-k="${k}">${k}</button>`).join('')}</div>
+    <div class="crows">${items.map((i, k) => {
+      const e = EX[i], pr = e.t.replace('___', '').trim();
+      return `<div class="crow2" id="cr-${i}"><label for="ci-${i}">${esc(pr)}</label><input id="ci-${i}" data-i="${i}" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="${esc(v.v)}, ${esc(t.name)}, ${esc(pr)}"><div class="fb" id="cf-${i}"></div></div>`;
+    }).join('')}</div>
+    <div class="cbtns"><button class="btn primary" type="button" id="c-check">Check</button><button class="btn" type="button" data-cact="next">Next verb</button><button class="btn" type="button" data-cact="peek">Show the table</button><span class="score" id="c-score"></span></div>
+  </div>`;
+  const first = $('ctab-wrap').querySelector('input'); if (first) first.focus({ preventScroll: true });
+}
+let cLast = null;
+function checkTable() {
+  const items = tableItems(VM.verb, VM.tn); let ok = 0, near = 0;
+  items.forEach(i => {
+    const e = EX[i], inp = $('ci-' + i), row = $('cr-' + i), fb = $('cf-' + i);
+    const r = judge(inp.value, e.a);
+    if (!inp.value.trim()) { row.className = 'crow2 bad'; fb.innerHTML = 'Answer: <b>' + hl(e.a[0]) + '</b>'; if (VM.done[i] !== 'bad' && VM.done[i] !== 'help') { record(i, 'bad', ''); VM.done[i] = 'bad'; } return; }
+    if (VM.done[i] !== r && !(VM.done[i] === 'help' && r !== 'ok') && VM.done[i] !== 'ok') { record(i, r, inp.value); VM.done[i] = r; }
+    row.className = 'crow2 ' + (r === 'ok' ? 'ok' : r === 'bad' ? 'bad' : 'almost');
+    fb.innerHTML = r === 'ok' ? '' : (r === 'accent' ? 'Check the accents: ' : r === 'case' ? 'Check the capital: ' : 'Answer: ') + '<b>' + hl(e.a[0]) + '</b>';
+    if (r === 'ok') ok++; else if (r !== 'bad') near++;
+  });
+  $('c-score').innerHTML = `<strong>${ok}/${items.length}</strong> correct` + (near ? `, ${near} almost` : '');
+  saveProgress(); renderTodo(); renderLog(); renderStreak();
+  if (ok === items.length) celebrate('Parfait ! The whole table is right.');
+}
+function setVMode(m) {
+  VM.mode = m; store.set('fr-vmode', m);
+  $('vseg').querySelectorAll('[data-vm]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vm === m));
+  $('v-start').textContent = m === 'tables' ? 'New table' : 'Start drill';
+  $('ctab-wrap').hidden = m !== 'tables';
+  $('verbs-slot').hidden = m !== 'drill';
+  if (m === 'tables') { if (!VM.verb || !V.sel.has(VM.verb) || !V.tsel.has(VM.tn)) newTable(); else renderTable(); }
+  else if (ex.mode !== 'verbs') newRound('verbs');
+}
+$('vseg').addEventListener('click', e => { const b = e.target.closest('[data-vm]'); if (b) setVMode(b.dataset.vm); });
+$('ctab-wrap').addEventListener('focusin', e => { if (e.target.matches('input')) cLast = e.target; });
+$('ctab-wrap').addEventListener('mousedown', e => { if (e.target.closest('.key')) e.preventDefault(); });
+$('ctab-wrap').addEventListener('input', e => { const row = e.target.closest('.crow2'); if (row) { row.className = 'crow2'; row.querySelector('.fb').textContent = ''; } });
+$('ctab-wrap').addEventListener('keydown', e => {
+  if (e.key !== 'Enter' || !e.target.matches('input')) return;
+  e.preventDefault();
+  const all = [...$('ctab-wrap').querySelectorAll('input')], k = all.indexOf(e.target);
+  if (k < all.length - 1) all[k + 1].focus(); else checkTable();
+});
+$('ctab-wrap').addEventListener('click', e => {
+  const key = e.target.closest('.key');
+  if (key) { const inp = cLast || $('ctab-wrap').querySelector('input'); const s0 = inp.selectionStart ?? inp.value.length, s1 = inp.selectionEnd ?? s0; inp.value = inp.value.slice(0, s0) + key.dataset.k + inp.value.slice(s1); inp.focus(); inp.setSelectionRange(s0 + 1, s0 + 1); return; }
+  if (e.target.id === 'c-check') { checkTable(); return; }
+  const b = e.target.closest('[data-cact]'); if (!b) return;
+  if (b.dataset.cact === 'next') newTable();
+  else if (b.dataset.cact === 'rules') openTense(VM.tn, b);
+  else if (b.dataset.cact === 'peek') {
+    tableItems(VM.verb, VM.tn).forEach(i => { if (!VM.done[i] && !P.ok[EX[i].id]) { record(i, 'help', '(looked at the table)'); VM.done[i] = 'help'; } });
+    saveProgress(); renderTodo(); renderLog();
+    openVerb(VM.verb, VM.tn, b);
+  }
+});
+
 // oral exam
 const TASK = { D: 'Describe the picture', T: 'Phone call', Disc: 'Discussion', I: 'Interaction' };
 let O = { tab: store.get('fr-otab', 'pics'), theme: 'all', hide: true, qoff: false, open: {} };

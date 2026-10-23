@@ -159,7 +159,7 @@ STOP = set("""le la les l de d du des un une et ou en au aux je j tu il elle on 
 ce c cet cette ces qu que qui ne n pas y a est sont mon ma mes ton ta tes son sa ses notre votre vos leur leurs
 pour par sur dans avec chez si plus très bien oui non""".split())
 KEEP_SHORT = {"à", "où", "là", "ça"}
-ENGLISH = set("the every this friends strangers shops work family children with and of for only unsure use".split())
+ENGLISH = set("the every this friends strangers shops work family children with and of for only unsure use but".split())
 
 def bare(s):
     return unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
@@ -206,11 +206,11 @@ def gen(ci, card):
     rnd = random.Random(zlib.crc32((card["c"] + card["f"]).encode()))
     f, b = card["f"], card["b"]
     toks_en = {t.lower() for t in WORD.findall(b)}
-    if len(toks_en & ENGLISH) >= 2:
+    if len(toks_en & ENGLISH) >= 1:
         return out
     base = {"s": card["c"], "c": ci}
     # verb tables: one blank per person
-    if ", nous " in b and "(" in f:
+    if ", nous " in b and f.endswith("(present)"):
         inf = f.split(" (")[0]
         for part in b.split(", "):
             part = part.strip()
@@ -231,51 +231,131 @@ def gen(ci, card):
         for n, w in zip(nums, words):
             out.append(dict(base, k="cloze", t=f"{n} = ___", a=[w], h="in letters" + (f", {note.group(1)}" if note else "")))
         return out
-    alts, cands = candidates(card)
-    used = set()
-    clozes = 0
-    for sc, ai, s0, s1, w in cands:
-        if clozes >= 3 or (clozes >= 2 and sc < 6):
-            break
-        if w.lower() in used:
-            continue
-        used.add(w.lower())
-        alt = alts[ai]
-        rest = alt[:s0] + alt[s1:]
-        if not WORD.search(rest):
-            continue
-        out.append(dict(base, k="cloze", t=alt[:s0] + "___" + alt[s1:], a=[w], h=f))
-        clozes += 1
-    # spelling choice on the best accented word
-    for sc, ai, s0, s1, w in cands:
-        if not ACC.search(w):
-            continue
-        opts = variants(w)
-        for m in WORD.finditer(card["w"]):
-            ww = m.group()
-            if bare(ww) == bare(w) and ww != w and ww not in opts:
-                opts.insert(0, ww)
-        opts = [o for o in opts if o != w][:2]
-        if not opts:
-            continue
-        opts.append(w)
-        rnd.shuffle(opts)
-        alt = alts[ai]
-        out.append(dict(base, k="choice", t=alt[:s0] + "___" + alt[s1:], a=[w], o=opts, h=f))
-        break
-    # write the whole thing for short cards
-    ok = lambda a: len(WORD.findall(a)) <= 6 and len(a) <= 48 and "..." not in a
-    fparts = [x.strip() for x in f.split(" / ")]
-    if len(fparts) > 1:
-        if len(fparts) == len(alts):
-            for fp, a in zip(fparts, alts):
-                if ok(a):
-                    out.append(dict(base, k="write", t=fp, a=[a], h="Write it in French"))
+    prefix, units = split_units(f, b)
+    single = len(units) == 1
+    wcount = lambda x: len(WORD.findall(x))
+    def can_write(en, alts):
+        if not en or len(en) > 80:
+            return False
+        short = [a for a in alts if wcount(a) <= 6 and len(a) <= 48 and "..." not in a and "\n" not in a]
+        if not short:
+            return False
+        return short
+    choices = 0
+    for ui, (en, alts, kind) in enumerate(units):
+        hint = (prefix + ": " + en) if (prefix and en) else (en or f)
+        sentence = bool(en and re.search(r"[.!?]\s*$", en))
+        starts_func = sum(1 for alt in alts if (re.match(r"^(\w+)['\s]", alt) or [None, ""])[1].lower() in FUNC) if alts else 0
+        rule_list = kind == "alts" and ((card["c"] == "grammar") or (len(alts) >= 3 and not sentence and starts_func * 2 >= len(alts)))
+        if rule_list:
+            # examples of one rule: blank the small grammar word the rule is about
+            made = 0
+            target = {w.lower() for w in WORD.findall(f)} & FUNC
+            if "de" in target:
+                target.add("d")
+            for alt in alts[:5]:
+                toks = list(WORD.finditer(alt))
+                pick = [m for m in toks if m.group().lower() in target] or [m for m in toks if m.group().lower() in FUNC]
+                for m in pick[:1]:
+                    if True:
+                        e_end = m.end() + (1 if alt[m.end():m.end() + 1] in ("'", "’") else 0)
+                        out.append(dict(base, k="cloze", t=alt[:m.start()] + "___" + alt[e_end:], a=[alt[m.start():e_end]], h=hint))
+                        made += 1
+                        break
+            if made:
+                continue
+        sub = {"b": " / ".join(alts), "w": card["w"]}
+        a_list, cands = candidates(sub)
+        used, clozes = set(), 0
+        max_cl = 3 if single else 1
+        for sc, ai, s0, s1, w in cands:
+            if clozes >= max_cl or (clozes >= 2 and sc < 6):
+                break
+            if w.lower() in used:
+                continue
+            alt = a_list[ai]
+            if not WORD.search(alt[:s0] + alt[s1:]):
+                continue
+            used.add(w.lower())
+            out.append(dict(base, k="cloze", t=alt[:s0] + "___" + alt[s1:], a=[w], h=hint))
+            clozes += 1
+        if choices < (1 if single else 2):
+            for sc, ai, s0, s1, w in cands:
+                if not ACC.search(w):
+                    continue
+                opts = variants(w)
+                for m in WORD.finditer(card["w"]):
+                    ww = m.group()
+                    if bare(ww) == bare(w) and ww != w and ww not in opts:
+                        opts.insert(0, ww)
+                opts = [o for o in opts if o != w][:2]
+                if not opts:
+                    continue
+                opts.append(w)
+                rnd.shuffle(opts)
+                alt = a_list[ai]
+                out.append(dict(base, k="choice", t=alt[:s0] + "___" + alt[s1:], a=[w], o=opts, h=hint))
+                choices += 1
+                break
+        ok_alts = can_write(en, alts) if not (kind == "alts" and card["c"] == "grammar") else False
+        if ok_alts:
+            out.append(dict(base, k="write", t=hint, a=ok_alts, h="Write it in French"))
+    return out[:9]
+
+PAREN = re.compile(r"\s*\([^)]*\)")
+FUNC = {"à", "au", "aux", "en", "du", "de", "d", "des", "la", "le", "les", "l", "ce", "cet", "cette", "ces", "un", "une", "me", "te"}
+
+def expand_en(f2):
+    """'Sit down (vous / tu)' -> ['Sit down (vous)', 'Sit down (tu)']; otherwise split on ' / '."""
+    m = re.match(r"^(.*?)\(([^()]+ / [^()]+)\)(.*)$", f2)
+    if m and " / " not in (m.group(1) + m.group(3)):
+        return [f"{m.group(1)}({o.strip()}){m.group(3)}".strip() for o in m.group(2).split(" / ")]
+    return [x.strip() for x in f2.split(" / ")]
+
+def split_units(f, b):
+    """Split a card into single items: [(english or None, [french alternatives], kind)].
+    kind: 'one' single item, 'syn' synonyms for one meaning, 'alts' several French options for one prompt."""
+    prefix, f2 = "", f
+    m = re.match(r"^([^:/]{2,30}):\s+(.+)$", f)
+    if m and " / " in m.group(2):
+        prefix, f2 = m.group(1), m.group(2)
+    # comma list first, when English and French have the same number of items ("nursery, childcare worker")
+    b_clean = PAREN.sub("", b).strip()
+    if ", " in b_clean and not re.search(r"[.?!;…]|,\s*$", b_clean):
+        fr_items = [x.strip() for x in b_clean.split(", ")]
+        en_items = [x.strip() for x in PAREN.sub("", f2).split(", ")]
+        if len(fr_items) == len(en_items) > 1 and all(len(WORD.findall(x)) <= 5 for x in fr_items):
+            res = []
+            for ee, ff in zip(en_items, fr_items):
+                opts = [x.strip() for x in ff.split(" / ")]
+                res.append((ee, opts, "syn" if len(opts) > 1 else "one"))
+            return prefix, res
+    fp = expand_en(f2)
+    bp = [PAREN.sub("", x).strip() for x in b.split(" / ")]
+    if len(bp) > 1 and len(fp) == len(bp):
+        pairs = [(e, [x], "one") for e, x in zip(fp, bp)]
+    elif len(bp) > 1 and len(fp) == 1:
+        pairs = [(f2, bp, "alts")]
+    elif len(bp) == 1:
+        pairs = [(f2, bp, "one")]
     else:
-        short = [a for a in alts if ok(a)]
-        if short and len(f) <= 80:
-            out.append(dict(base, k="write", t=f, a=short, h="Write it in French"))
-    return out
+        pairs = [(None, [x], "one") for x in bp]
+    out = []
+    for e, alts, kind in pairs:
+        a0 = alts[0]
+        listy = len(alts) == 1 and ", " in a0 and not re.search(r"[.?!:;…,]\s*$|[.?!;…]", a0)
+        if listy:
+            fr_items = [x.strip() for x in a0.split(", ")]
+            short = all(len(WORD.findall(x)) <= 4 for x in fr_items)
+            en_items = [x.strip() for x in PAREN.sub("", e).split(", ")] if e else []
+            if short and e and len(en_items) == len(fr_items):
+                out += [(ee, [ff], "one") for ee, ff in zip(en_items, fr_items)]
+                continue
+            if short and e and len(en_items) == 1:
+                out.append((e, fr_items, "syn"))
+                continue
+        out.append((e, alts, kind))
+    return prefix, out
 
 for ci, card in enumerate(cards):
     ex.extend(gen(ci, card))
@@ -308,7 +388,7 @@ TN = {t["id"]: t["name"] for t in TENSES}
 for v in VERBS:
     for tid in ("pres", "imp", "pc", "cond"):
         for k, forms in enumerate(v["t"][tid]):
-            ex.append({"k": "cloze", "s": "tenses", "c": -1, "v": v["v"], "tn": tid,
+            ex.append({"k": "cloze", "s": "tenses", "c": -1, "v": v["v"], "tn": tid, "p": k,
                        "t": pron(k, forms[0]).replace("il ", "il / elle ").replace("ils ", "ils / elles ") + "___",
                        "a": forms, "h": f"{v['v']} · {TN[tid]}"})
 for line in open(os.path.join(HERE, "verbs_ctx.txt"), encoding="utf-8"):
