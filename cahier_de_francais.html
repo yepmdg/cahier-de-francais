@@ -360,6 +360,15 @@ details.howto a { color: var(--ink); font-weight: 800; }
 .cbtns { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .cbtns #c-check { flex: 1 1 140px; }
 
+/* rule panel */
+.rule { margin-top: 8px; background: var(--sky); border-radius: 12px; padding: 8px 12px; font-size: 14px; font-weight: 600; color: var(--fg); line-height: 1.45; }
+.rule .rt { display: inline-flex; gap: 6px; align-items: center; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; font-weight: 800; color: var(--ink); }
+.rule .rt svg { width: 14px; height: 14px; }
+.rule ul { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 3px; }
+.rule li::marker { color: var(--ink); }
+.face .rule { margin-top: 0; }
+.logrow .rule { grid-column: 1 / -1; margin-top: 4px; font-size: 13px; }
+
 /* letters: highlighted formulas and formula bank */
 mark.key { border: 0; outline: 0; box-shadow: none; background: linear-gradient(transparent 40%, var(--sun) 40%, var(--sun) 92%, transparent 92%); color: inherit; font-weight: 800; padding: 0 2px; border-radius: 3px; }
 .legend { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 700; color: var(--muted); }
@@ -614,7 +623,8 @@ function faceHTML(c, side) {
   }
   return kick + (showFrFront ? `<p class="answer en">${esc(c.f)}</p>` : `<p class="answer">${hl(c.b)}</p>`)
     + (c.n ? `<p class="note">${hl(c.n)}</p>` : '')
-    + (c.w ? `<p class="wrote">You wrote: <s>${esc(c.w)}</s></p>` : '');
+    + (c.w ? `<p class="wrote">You wrote: <s>${esc(c.w)}</s></p>` : '')
+    + rulePanel([...new Set([TOPIC_RULE[c.c]].concat(letterRules(c.b, 2)).filter(Boolean))].slice(0, 3));
 }
 function render() {
   renderChips();
@@ -733,6 +743,131 @@ document.addEventListener('keydown', e => {
   else if (e.key === '2') mark('good');
 });
 if (!CATS.some(k => k.id === state.cat) && state.cat !== 'all') state.cat = 'open';
+// rules: a short explanation for every exercise, correction and card
+const TOPIC_RULE = {
+  open: "Opening: formal = Madame, / Monsieur, / Madame, Monsieur, (comma, then a capital on the next line). Informal = Salut + name, or Cher (man) / Chère (woman) + name.",
+  formal: "Formal letters use vous all the way: votre, vos, je vous remercie. For requests use the polite conditional: pourriez-vous, serait-il possible de.",
+  close: "Closing: formal = Meilleures salutations / Cordiales salutations / Salutations distinguées, then first name and surname. Informal = À bientôt, Bises, then first name only.",
+  invite: "Replying to an invitation: thank first, say yes or no with a reason, ask your question, close (À samedi !). With a friend keep tu all through: ton, ta, tes.",
+  polite: "Vous with strangers, shops and at work; tu with friends and children. Add madame / monsieur when you don't know the name.",
+  spell: "Accents change the sound and sometimes the meaning: learn the word with its accents, as if they were letters.",
+  grammar: "French writing keeps every small word: ne ... pas, de, le / la, and the elision before a vowel (j', l', d').",
+  verbs: "The most common verbs are irregular: learn the six forms by heart (je, tu, il / elle, nous, vous, ils / elles).",
+  numbers: "Swiss numbers: septante (70), nonante (90); 80 = quatre-vingts in Geneva, huitante in Vaud, Valais, Fribourg. Hyphen between tens and units (vingt-deux), et for 21, 31... 71 (vingt et un).",
+  poss: "The possessive agrees with the thing owned, not with the owner: mon / ton / son (masc.), ma / ta / sa (fem.), mes / tes / ses (plural). Before a vowel or mute h, ma / ta / sa become mon / ton / son (mon amie). With tu: ton / ta / tes; with vous: votre / vos.",
+  phone: "On the phone: say who you are (c'est ... à l'appareil), give the reason, propose a time, repeat it to confirm, thank and say goodbye.",
+  talk: "In the discussion, answer with a full sentence, give a reason (parce que) and one concrete detail (a day, a place, a person).",
+  speak: "Speaking starters give you time and structure: Je pense que..., D'habitude..., À mon avis..., then your idea.",
+  image: "Describing a picture: start global (Sur l'image, il y a...), place things (à gauche, au premier plan), say the actions (être en train de + infinitive), then guess (Je pense que...).",
+  shop: "In shops say je voudrais (polite), not je veux. After a quantity use de: un kilo de pommes, une bouteille d'eau.",
+  flink: "Linking words make a text clear: d'abord, ensuite, enfin; mais, cependant; donc; parce que / car.",
+  fswiss: "Swiss words are accepted in the FIDE test: septante, nonante, natel, dîner (lunch), souper (dinner).",
+  work: "Job and course vocabulary: s'annoncer auprès de l'ORP, mettre à jour son CV, une postulation, un cours en présentiel.",
+  tenses: "Each tense has fixed endings: once you know the stem, the endings are the same for almost every verb.",
+};
+["oral", "fhome", "fhealth", "fadmin", "ftrans", "fschool"].forEach(k => {
+  TOPIC_RULE[k] = "Learn every noun with its article (le / la / l' / les): the article tells you the gender, and the gender decides adjectives and possessives (mon / ma).";
+});
+const TENSE_RULE = {
+  pres: "Présent: what you do now or usually.",
+  imp: "Imparfait (imperfetto): background, descriptions and habits in the past. Nous stem + -ais, -ais, -ait, -ions, -iez, -aient.",
+  pc: "Passé composé (passato prossimo): a finished action. avoir or être in the présent + past participle.",
+  cond: "Conditionnel (condizionale): politeness, wishes, hypotheses. Future stem + -ais, -ais, -ait, -ions, -iez, -aient.",
+};
+const LETTER_RULE = [
+  [/[éÉ]/, "é (accent aigu) is a closed e, as in Italian perché: école, étudiant, travaillé."],
+  [/[èÈ]/, "è (accent grave) is an open e, as in Italian bello: très, problème, deuxième, collègue."],
+  [/[êÊ]/, "ê (circonflexe) often replaces a lost s; compare Italian: fête (festa), être (essere), forêt (foresta)."],
+  [/[âîôûÂÎÔÛ]/, "â î ô û (circonflexe) often replace a lost s; compare Italian: hôpital (ospedale), août (agosto), plaît (piace)."],
+  [/[çÇ]/, "ç (cédille) keeps the s sound before a, o, u: français, ça, reçu, leçon."],
+  [/(^|[\s'])à(?=[\s,.!?]|$)/i, "à with an accent is the preposition (to, at, in): à Genève. Without accent, a is the verb avoir: il a."],
+  [/\boù\b|où/i, "où (where) has an accent; ou (or) has none."],
+  [/(^|\s)là(?=[\s,.!?]|$)/i, "là (there) has an accent; la (the) has none."],
+  [/[œŒ]/, "œ is written as one joined letter: sœur, cœur, vœux, œuf."],
+  [/[ëïË]/, "ë ï (tréma): say the vowel separately: Noël, naïf."],
+  [/\b(j|l|d|qu|s|n|m|t|c)'[a-zàâéèêîôûœh]/i, "Elision: je, le, la, de, ne, que, si (+ il) drop their vowel before a vowel or a mute h: j'ai, l'école, d'abord, qu'il, s'il."],
+];
+function letterRules(s, max) {
+  const out = [];
+  for (const [re, txt] of LETTER_RULE) { if (re.test(s)) out.push(txt); if (out.length >= (max || 2)) break; }
+  return out;
+}
+const POSS_WORDS = ['mon', 'ma', 'mes', 'ton', 'ta', 'tes', 'son', 'sa', 'ses', 'notre', 'nos', 'votre', 'vos', 'leur', 'leurs'];
+function mistakeRule(e, given, r) {
+  const g = norm(given || ''), a = norm(e.a[0]);
+  if (!g) return '';
+  if (r === 'accent') {
+    if (g.length === a.length) {
+      const pairs = new Set();
+      for (let k = 0; k < a.length; k++) if (g[k] !== a[k]) pairs.add((g[k] || '') + ' → ' + a[k]);
+      if (pairs.size) return 'Accent: you wrote ' + [...pairs].map(p => p.replace(' → ', ', it needs ')).join('; ') + '.';
+    }
+    return 'Same letters, different accents: compare yours with ' + a + '.';
+  }
+  if (r === 'case') return 'Capital letters only start a sentence or a name. Days, months, languages and nationalities are lowercase in French: lundi, octobre, français, italien.';
+  const flat = s => bare(s).replace(/['\s]/g, '');
+  const elided = g.replace(/\b(j|l|d|n|qu|s|m|t)e\s+(?=[aeiouhéèêàâîôûœ])/gi, "$1'").replace(/\bla\s+(?=[aeiouhéèêàâîôûœ])/gi, "l'");
+  if (elided !== g && bare(elided) === bare(a)) return "Elision: before a vowel or a mute h, je becomes j', le / la become l', de becomes d': write " + a + ", not " + g + ".";
+  if (e.v && e.tn === 'pc') {
+    const v = VERBS.find(x => x.v === e.v);
+    if (v && v.aux === 'être' && bare(a).startsWith(bare(g)) && bare(a).length - bare(g).length <= 2)
+      return 'With être the past participle agrees with the subject: add -e for a woman, -s for plural (' + e.a.join(' / ') + ').';
+  }
+  if (flat(g) === flat(a) && /'/.test(a)) return "Elision: before a vowel or a mute h, je becomes j', le / la become l', de becomes d' (j'habite, l'école, d'abord).";
+  const gl = g.toLowerCase(), al = a.toLowerCase();
+  if (gl === 'tu' && ['ton', 'ta', 'tes'].includes(al)) return "tu is the pronoun (you). For your thing use the possessive: ton / ta / tes.";
+  if (['vos', 'votre'].includes(gl) && ['ton', 'ta', 'tes'].includes(al)) return 'Keep the same register: with tu use ton / ta / tes; votre / vos go with vous.';
+  if (['ma', 'ta', 'sa'].includes(gl) && ['mon', 'ton', 'son'].includes(al)) return 'The next word starts with a vowel or a mute h, so ' + gl + ' becomes ' + al + ' (mon amie, ton école, son adresse).';
+  if (POSS_WORDS.includes(gl) && POSS_WORDS.includes(al)) return 'Look at the noun: masculine (mon / ton / son), feminine (ma / ta / sa) or plural (mes / tes / ses); one owner (son) or several (leur).';
+  if (gl === 'mes' && al.startsWith('mes')) return '';
+  if (e.v) {
+    const v = VERBS.find(x => x.v === e.v);
+    if (v) for (const tid of [e.tn].concat(Object.keys(v.t).filter(t => t !== e.tn))) {
+      const ks = v.t[tid].map((fs, k) => fs.some(f => norm(f).toLowerCase() === gl) ? k : -1).filter(k => k >= 0);
+      if (ks.length && !(tid === e.tn && ks.includes(e.p))) {
+        const tname = TENSES.find(t => t.id === tid).name;
+        return g + ' is the ' + ks.map(k => PRON[k]).join(' / ') + ' form' + (tid !== e.tn ? ' of the ' + tname : '') + '; here you need ' + a + '.';
+      }
+    }
+  }
+  return '';
+}
+function verbRules(vname, tn, p) {
+  const v = VERBS.find(x => x.v === vname); if (!v) return [];
+  const out = [TENSE_RULE[tn]];
+  if (tn === 'pc') out.push(v.aux === 'être' ? v.v + ' takes être, so the participle agrees: ' + v.pp + ', ' + v.pp + 'e, ' + v.pp + 's, ' + v.pp + 'es.' : v.v + ' takes avoir: past participle ' + v.pp + '.');
+  if (tn === 'cond') {
+    const stem = v.t.cond[0][0].replace(/ais$/, ''), reg = v.v.replace(/e$/, '');
+    out.push(stem === reg || stem === v.v ? 'Regular stem: ' + stem + '- (the infinitive' + (/re$/.test(v.v) ? ' without the final e' : '') + ').' : 'Irregular stem: ' + stem + '- (learn it, like ' + ['ser-', 'aur-', 'ir-', 'fer-'].filter(x => x !== stem + '-').slice(0, 3).join(', ') + ').');
+  }
+  if (tn === 'imp') {
+    const st = v.t.imp[0][0].replace(/ais$/, '');
+    out.push(v.v === 'être' ? 'être is the only exception: stem ét- (j’étais).'.replace('’', "'") : 'Stem from nous ' + v.t.pres[3][0] + ' → ' + st + '-.');
+  }
+  if (tn === 'pres') {
+    const r0 = v.v.slice(0, -2);
+    if (/er$/.test(v.v) && v.t.pres[3][0] === r0 + 'ons') out.push('Regular -er verb: -e, -es, -e, -ons, -ez, -ent.');
+    else if (/ir$/.test(v.v) && v.t.pres[3][0].endsWith('issons')) out.push('Like finir: -is, -is, -it, -issons, -issez, -issent.');
+    else if (/er$/.test(v.v)) out.push('Almost regular -er verb: watch the spelling of the stem (' + v.t.pres[0][0] + ', nous ' + v.t.pres[3][0] + ').');
+    else out.push('Irregular verb: learn its six forms (' + v.t.pres.map(r => r[0]).join(', ') + ').');
+  }
+  return out;
+}
+function ruleLines(e, given, r) {
+  const lines = [];
+  if (r && r !== 'ok') { const m = mistakeRule(e, given, r); if (m) lines.push(m); }
+  if (e.c >= 0 && CARDS[e.c].n) lines.push(CARDS[e.c].n);
+  if (e.v) verbRules(e.v, e.tn, e.p).forEach(l => lines.push(l));
+  else if (TOPIC_RULE[e.s]) lines.push(TOPIC_RULE[e.s]);
+  letterRules(e.a[0], 2).forEach(l => lines.push(l));
+  return [...new Set(lines)].slice(0, 4);
+}
+const BULB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>';
+function rulePanel(lines) {
+  if (!lines.length) return '';
+  return `<div class="rule"><span class="rt">${BULB}Rule</span><ul>${lines.map(l => `<li>${hl(l)}</li>`).join('')}</ul></div>`;
+}
+
 // exercises
 const EXI = {}; EX.forEach((e, i) => { EXI[e.id] = i; });
 const byCard = {}; EX.forEach((e, i) => { if (e.c >= 0) (byCard[e.c] = byCard[e.c] || []).push(i); });
@@ -869,7 +1004,7 @@ function renderItems() {
   lastInput = null;
   renderLog();
 }
-function feedback(i, r, reveal) {
+function feedback(i, r, reveal, given) {
   const e = EX[i], li = $('it-' + i), fb = $('fb-' + i);
   li.classList.remove('ok', 'almost', 'bad');
   li.classList.add(r === 'ok' ? 'ok' : r === 'bad' ? 'bad' : 'almost');
@@ -878,6 +1013,7 @@ function feedback(i, r, reveal) {
   fb.innerHTML = r === 'ok' ? (reveal ? '' : fixedNow ? '✓ Fixed: removed from your mistake log.' : P.mist[e.id] ? '✓ Once more right and it leaves your log.' : '✓')
     : r === 'accent' ? 'Almost: check the accents. ' + ans : r === 'case' ? 'Almost: check the capital letter. ' + ans
     : 'Answer: ' + ans;
+  fb.innerHTML += rulePanel(ruleLines(e, given, r));
 }
 function chooseOpt(btn) {
   const i = +btn.dataset.i;
@@ -887,7 +1023,7 @@ function chooseOpt(btn) {
   record(i, r, btn.dataset.o);
   $('it-' + i).querySelectorAll('.opt').forEach(b => { b.disabled = true; if (b.dataset.o === e.a[0]) b.classList.add('right'); else if (b === btn) b.classList.add('wrong'); });
   $('bl-' + i).innerHTML = hl(e.a[0]);
-  feedback(i, r, false);
+  feedback(i, r, false, btn.dataset.o);
   saveProgress(); renderTodo();
 }
 function checkRound(reveal) {
@@ -901,12 +1037,12 @@ function checkRound(reveal) {
       return;
     }
     const inp = $('ex-' + i);
-    if (reveal) { if (judge(inp.value, e.a) !== 'ok') { inp.value = e.a[0]; feedback(i, 'ok', true); } return; }
+    if (reveal) { if (judge(inp.value, e.a) !== 'ok') { inp.value = e.a[0]; feedback(i, 'ok', true, ''); } return; }
     if (ex.done[i] === 'ok') { ok++; return; }
     const r = judge(inp.value, e.a);
-    if (!inp.value.trim()) { feedback(i, 'bad', false); return; }
+    if (!inp.value.trim()) { feedback(i, 'bad', false, ''); return; }
     if (ex.done[i] !== r && !(ex.done[i] === 'help' && r !== 'ok')) { record(i, r, inp.value); ex.done[i] = r; }
-    feedback(i, r, false);
+    feedback(i, r, false, inp.value);
     if (r === 'ok') ok++; else if (r !== 'bad') near++;
   });
   if (reveal) $('ex-score').textContent = 'Answers shown. Press Next round for new exercises.';
@@ -941,7 +1077,7 @@ function renderLog() {
     const e = EX[i], m = P.mist[e.id];
     const vtag = e.v ? ` <span class="h">(${esc(e.h)})</span>` : '';
     const sentence = (e.k === 'write' ? esc(e.t) + ' → <span class="fr">' + hl(e.a[0]) + '</span>' : '<span class="fr">' + hl(e.t.replace('___', e.a[0])) + '</span>') + vtag;
-    return `<div class="logrow"><div>${sentence}</div><div class="meta">wrong ${m.n}× · ${m.s ? '1 right so far' : 'not fixed yet'}</div>${m.g ? `<div class="you">You wrote: <s>${esc(m.g)}</s></div>` : ''}</div>`;
+    return `<div class="logrow"><div>${sentence}</div><div class="meta">wrong ${m.n}× · ${m.s ? '1 right so far' : 'not fixed yet'}</div>${m.g ? `<div class="you">You wrote: <s>${esc(m.g)}</s></div>` : ''}${rulePanel(ruleLines(e, m.g && m.g[0] !== '(' ? m.g : '', judge(m.g || '', e.a)).slice(0, 2))}</div>`;
   }).join('');
   $('log').querySelector('summary').textContent = `My mistake log (${q.length} to fix, ${P.fixed.length} fixed)`;
   $('logbody').innerHTML = rows || '<p class="note" style="padding:10px 0">Nothing logged yet.</p>';
@@ -1161,6 +1297,7 @@ function renderTable() {
       const e = EX[i], pr = e.t.replace('___', '').trim();
       return `<div class="crow2" id="cr-${i}"><label for="ci-${i}">${esc(pr)}</label><input id="ci-${i}" data-i="${i}" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="${esc(v.v)}, ${esc(t.name)}, ${esc(pr)}"><div class="fb" id="cf-${i}"></div></div>`;
     }).join('')}</div>
+    <div id="c-rule"></div>
     <div class="cbtns"><button class="btn primary" type="button" id="c-check">Check</button><button class="btn" type="button" data-cact="next">Next verb</button><button class="btn" type="button" data-cact="peek">Show the table</button><span class="score" id="c-score"></span></div>
   </div>`;
   const first = $('ctab-wrap').querySelector('input'); if (first) first.focus({ preventScroll: true });
@@ -1168,9 +1305,11 @@ function renderTable() {
 let cLast = null;
 function checkTable() {
   const items = tableItems(VM.verb, VM.tn); let ok = 0, near = 0;
+  const extra = [];
   items.forEach(i => {
     const e = EX[i], inp = $('ci-' + i), row = $('cr-' + i), fb = $('cf-' + i);
     const r = judge(inp.value, e.a);
+    if (r !== 'ok' && inp.value.trim()) { const m = mistakeRule(e, inp.value, r); if (m) extra.push(e.t.replace('___', '').trim() + ': ' + m); }
     if (!inp.value.trim()) { row.className = 'crow2 bad'; fb.innerHTML = 'Answer: <b>' + hl(e.a[0]) + '</b>'; if (VM.done[i] !== 'bad' && VM.done[i] !== 'help') { record(i, 'bad', ''); VM.done[i] = 'bad'; } return; }
     if (VM.done[i] !== r && !(VM.done[i] === 'help' && r !== 'ok') && VM.done[i] !== 'ok') { record(i, r, inp.value); VM.done[i] = r; }
     row.className = 'crow2 ' + (r === 'ok' ? 'ok' : r === 'bad' ? 'bad' : 'almost');
@@ -1178,6 +1317,7 @@ function checkTable() {
     if (r === 'ok') ok++; else if (r !== 'bad') near++;
   });
   $('c-score').innerHTML = `<strong>${ok}/${items.length}</strong> correct` + (near ? `, ${near} almost` : '');
+  $('c-rule').innerHTML = rulePanel([...new Set(extra.slice(0, 3).concat(verbRules(VM.verb, VM.tn)).concat(letterRules(items.map(i => EX[i].a[0]).join(' '), 1)))]);
   saveProgress(); renderTodo(); renderLog(); renderStreak();
   if (ok === items.length) celebrate('Parfait ! The whole table is right.');
 }
