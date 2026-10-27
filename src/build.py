@@ -26,6 +26,7 @@ CATS = [
     {"id": "fschool", "name": "School and kids", "desc": "FIDE situations: crèche, school, teachers, absences."},
     {"id": "flink", "name": "Linking words", "desc": "Connectors that make FIDE letters and e-mails read better."},
     {"id": "fswiss", "name": "Swiss French", "desc": "Words used in Suisse romande that the FIDE texts take for granted."},
+    {"id": "poss", "name": "Possessives", "desc": "mon, ton, son, notre, votre, leur: who owns it, and what agrees with what."},
     {"id": "tenses", "name": "Verb tenses", "desc": "Conjugation drills: présent, imparfait, passé composé, conditionnel."},
     {"id": "shop", "name": "Shopping", "desc": "At the market, the shop and the bank."},
 ]
@@ -138,7 +139,7 @@ for st in ORAL["situations"]:
         cards.append({"c": "oral", "f": en, "b": fr, "n": "Oral situation: " + st["title"], "w": ""})
 ids = {k["id"] for k in CATS}
 assert all(c["c"] in ids for c in cards), [c for c in cards if c["c"] not in ids]
-SETMAP = {"accents": "spell", "verbs": "verbs", "formal": "formal", "invite": "invite",
+SETMAP = {"poss": "poss", "accents": "spell", "verbs": "verbs", "formal": "formal", "invite": "invite",
           "phone": "phone", "grammar": "grammar", "numbers": "numbers"}
 ex = []
 for line in open(os.path.join(HERE, "exercises.txt"), encoding="utf-8"):
@@ -233,6 +234,22 @@ def gen(ci, card):
         return out
     prefix, units = split_units(f, b)
     single = len(units) == 1
+    if card["c"] == "poss":
+        # possessives: blank the possessive word, and offer its family as choices
+        for en, alts, kind in units:
+            hint = (prefix + ": " + en) if (prefix and en) else (en or f)
+            alt = alts[0]
+            m = next((m for m in WORD.finditer(alt) if m.group().lower() in POSS_FAMILY), None)
+            if m and WORD.search(alt[:m.start()] + alt[m.end():]):
+                w = m.group()
+                out.append(dict(base, k="cloze", t=alt[:m.start()] + "___" + alt[m.end():], a=[w], h=hint))
+                fam = [x for x in POSS_FAMILY[w.lower()] if x != w.lower()]
+                opts = [x.capitalize() if w[0].isupper() else x for x in fam][:3] + [w]
+                rnd.shuffle(opts)
+                out.append(dict(base, k="choice", t=alt[:m.start()] + "___" + alt[m.end():], a=[w], o=opts, h=hint))
+            if en and len(alt) <= 48 and "\n" not in alt:
+                out.append(dict(base, k="write", t=hint, a=alts, h="Write it in French"))
+        return out
     wcount = lambda x: len(WORD.findall(x))
     def can_write(en, alts):
         if not en or len(en) > 80:
@@ -302,6 +319,15 @@ def gen(ci, card):
             out.append(dict(base, k="write", t=hint, a=ok_alts, h="Write it in French"))
     return out[:9]
 
+POSS_FAMILY = {}
+for fam in (["mon", "ma", "mes"], ["ton", "ta", "tes"], ["son", "sa", "ses", "leur"], ["notre", "nos", "votre"],
+            ["votre", "vos", "notre"], ["leur", "leurs", "son"], ["le mien", "la mienne"], ["le sien", "la sienne"]):
+    for w in fam:
+        if " " not in w:
+            POSS_FAMILY.setdefault(w, fam)
+for w in ("mien", "tien", "sien", "mienne", "tienne", "sienne"):
+    POSS_FAMILY[w] = ["mien", "mienne", "tien", "tienne", "sien", "sienne"]
+POSS_FAMILY["leurs"] = ["leur", "leurs", "ses"]
 PAREN = re.compile(r"\s*\([^)]*\)")
 FUNC = {"à", "au", "aux", "en", "du", "de", "d", "des", "la", "le", "les", "l", "ce", "cet", "cette", "ces", "un", "une", "me", "te"}
 

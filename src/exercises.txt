@@ -120,3 +120,29 @@ numbers|13 = ___|treize|in letters
 numbers|200 = ___|deux cents|in letters
 numbers|19h30 = ___ heures trente|dix-neuf|in letters
 numbers|le 1er septembre = le ___ septembre|premier|in letters
+poss|C'est ___ livre.|mon|my
+poss|___ maison est grande.|Ma|my
+poss|Je te présente ___ amis.|mes|my
+poss|Je te présente ___ amie Sarah.|mon|my (Sarah is a woman)
+poss|Tu as ___ clés ?|tes|your, tu
+poss|Où est ___ voiture ?|ta|your, tu
+poss|Comment s'appelle ___ école ?|ton|your, tu
+poss|C'est ___ vélo, Marco ?|ton|your, tu
+poss|Paul parle avec ___ sœur.|sa|his
+poss|Anna aime beaucoup ___ frère.|son|her
+poss|Elle cherche ___ adresse e-mail.|son|her
+poss|Il a oublié ___ clés.|ses|his
+poss|Elle raconte ___ histoire.|son|her
+poss|Nous aimons beaucoup ___ appartement.|notre|our
+poss|___ voisins sont très sympas.|Nos|our
+poss|Merci pour ___ e-mail, Madame Chen.|votre|your, vous
+poss|Pouvez-vous m'envoyer ___ documents ?|vos|your, vous
+poss|Je confirme ___ réservation.|votre|your, vous
+poss|Les enfants jouent avec ___ chien.|leur|their
+poss|Ils ont vendu ___ voitures.|leurs|their
+poss|Thomas et Julie fêtent ___ anniversaire de mariage.|leur|their
+poss|Je vous adresse ___ meilleures salutations.|mes|my
+poss|J'ai besoin de ___ certificat de travail.|mon|my
+poss|Samedi, je viens avec ___ copine.|ma|my
+poss|C'est ton sac ? Oui, c'est le ___.|mien|mine
+poss|C'est la voiture de Paul ? Oui, c'est la ___.|sienne|his
