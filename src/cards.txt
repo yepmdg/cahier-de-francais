@@ -108,7 +108,7 @@ polite|Christmas / New Year|Joyeux Noël ! / Bonne année ! Tous mes vœux !|No�
 polite|Invited to dinner: what to bring, when to arrive|Des fleurs, des chocolats ou une bouteille de vin. On arrive environ 10 minutes plus tard.|Ask: "Qu'est-ce que je peux apporter ?"|
 spell|Geneva|Genève|è, not é.|Genéve
 spell|French (language)|français|ç before a. Small f.|francais
-spell|very|très|è.|tres
+spell|very|très|è (grave), not é.|tres / trés
 spell|party, celebration|la fête|ê.|fete
 spell|August|août|û. Small a.|aout / Aôut
 spell|soon|bientôt|ô.|bientot
@@ -442,3 +442,31 @@ poss|your keys (tu)|tes clés||
 poss|Is this your bag? (vous)|C'est votre sac ?||
 poss|It's mine. / It's yours. (tu)|C'est le mien. / C'est le tien.|Possessive pronouns replace the noun: le mien, la mienne, les miens.|
 poss|his or hers, a masculine thing / his or hers, a feminine thing|le sien / la sienne|It agrees with the thing: le sien (le vélo), la sienne (la voiture).|
+open|Dear Clara (a woman)|Chère Clara,|Chère for a woman, Cher for a man.|Cher Clara,
+invite|I'm very happy to have received your e-mail (a man writes)|Je suis très heureux d'avoir reçu ton courriel.|heureux (man), heureuse (woman). d'avoir reçu, not "pour avoir reçu". ton courriel: tu form.|je suis trés heureuse pour avoir reçu tu courielle
+invite|my warmest congratulations|mes plus grandes félicitations|plus grandes goes before the noun and agrees with félicitations (feminine plural).|mes felicitationnes plús grands
+invite|for the confirmation of your acceptance at the Haute École|pour ta confirmation d'acceptation dans la Haute École|ta (confirmation is feminine). acceptation, not acceptance (English). la Haute École: aspirated h, no l'.|pour tu confirmation de acceptance dans l'Haute École
+work|I'm writing to give you some advice about choosing a French course.|Je t'écris pour te donner quelques conseils sur le choix d'un cours de français.|des conseils = advice.|
+work|About the questions you have on choosing a course|À propos des questions que tu as concernant le choix d'un cours|de + les = des. concernant = regarding.|À propos de les questionnes que tu as relativement comme choisir un cours
+work|the most important things|les choses les plus importantes|Superlative: les plus + adjective, agreeing with choses (feminine plural).|les cheuses plús important
+work|the student can work at their own pace|l'étudiant peut travailler à son rythme|il / elle peut (peux is for je / tu). étudiant: é.|l'etudiant peux
+work|and choosing a suitable level|et le choix d'un niveau adapté||et selectionner le niveau correctement
+work|For your situation, choosing a private course seems right to me.|Pour ta situation, il me semble adapté de choisir un cours privé.|ta: situation is feminine. il me semble + adjective + de + infinitive.|Pour tu situation, me semble adapté choisir un cours privé
+work|where you can set your goals and the pace of your lessons|où tu peux définir tes objectifs et le rythme de tes cours|tes with tu, not tus or vos. où: ù.|oú tu peux définir tus objectifs ainsi que le rythme de vos cours
+work|In my opinion, it's important to be able to work at your own pace.|À mon avis, il est important de pouvoir travailler à son rythme.||
+work|I advise you to take private lessons.|Je te conseille de prendre des cours particuliers.|conseiller à quelqu'un de + infinitive.|
+work|Your teacher adapts the course to your needs (tu).|Ton enseignant adapte son cours à ta demande.|Keep tu all through an informal e-mail: ton / ta / tes, not votre / vos.|Votre enseignant adapte ainsi son cours à votre demande.
+invite|Congratulations again and good luck for your next experience!|Encore toutes mes félicitations et bonne chance pour ta prochaine expérience !|toutes: feminine plural. prochaine, expérience.|Meillerues felicitationes ancor et bonne chance avec tu procheme experiance!
+close|I hope my advice will help you. Good luck with your plans and see you soon!|J'espère que mes conseils t'aideront. Bonne chance pour tes projets et à bientôt !|projets, not projects (English).|tes projects
+spell|congratulations|les félicitations|é, é. One n.|felicitationnes / felicitationes
+spell|again|encore||ancor
+spell|next (feminine)|prochaine|prochain (m), prochaine (f).|procheme
+spell|experience|une expérience|é, then e.|experiance
+spell|things|les choses||cheuses
+spell|more / the most|plus / le plus|No accent.|plús
+spell|to do, to make|faire|Final e.|fair
+spell|lessons|les leçons / les cours|leçon: ç. Lessons with ss is English.|lessons
+spell|best (feminine plural)|meilleures|meill-eu-res.|Meillerues
+spell|questions|les questions||questionnes
+spell|plans, projects|les projets|No c.|projects
+spell|your e-mail (tu)|ton courriel|courriel: two r, one l, no e at the end.|tu courielle

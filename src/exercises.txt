@@ -146,3 +146,17 @@ poss|J'ai besoin de ___ certificat de travail.|mon|my
 poss|Samedi, je viens avec ___ copine.|ma|my
 poss|C'est ton sac ? Oui, c'est le ___.|mien|mine
 poss|C'est la voiture de Paul ? Oui, c'est la ___.|sienne|his
+poss|J'ai bien reçu ___ courriel, Clara.|ton|your, tu
+poss|Félicitations pour ___ confirmation d'acceptation !|ta|your, tu
+poss|Pour ___ situation, il me semble adapté de choisir un cours privé.|ta|your, tu
+poss|Tu peux définir ___ objectifs.|tes|your, tu
+poss|Tu choisis le rythme de ___ cours.|tes|your, tu
+poss|___ enseignant adapte son cours à ta demande.|Ton|your, tu
+invite|___ Clara,|Chère|dear (a woman)
+invite|Je suis très ___ d'avoir reçu ton courriel.|heureux|happy (a man writes)
+invite|Je veux te faire mes plus ___ félicitations.|grandes|warmest
+invite|Encore toutes mes félicitations et bonne chance pour ta ___ expérience !|prochaine|next
+grammar|L'étudiant ___ travailler à son rythme.|peut|pouvoir, il
+grammar|Ce sont les choses les plus ___.|importantes|important
+grammar|Il me semble adapté ___ choisir un cours privé.|de|preposition
+grammar|À propos ___ questions que tu as...|des|de + les

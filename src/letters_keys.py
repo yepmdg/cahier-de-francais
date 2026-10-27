@@ -18,6 +18,9 @@ KEY_FORMULAS = [
     "je ne vais pas pouvoir venir", "Je suis vraiment désolé", "Merci beaucoup pour votre compréhension",
     "Encore toutes mes excuses pour ce désagrément", "Bonne journée !", "À mon avis", "c'est important de",
     "Je te conseille", "me semble parfait pour",
+    "Chère Clara,", "Je suis très heureux d'avoir reçu", "mes plus grandes félicitations", "Je t'écris pour te donner quelques conseils",
+    "À propos des questions que tu as concernant", "il est important de", "il me semble adapté de", "Je te conseille de",
+    "J'espère que mes conseils t'aideront", "Encore toutes mes félicitations", "bonne chance pour", "À bientôt,",
 ]
 
 def mark_keys(text):
@@ -52,6 +55,8 @@ BANK = [
         ["Merci pour votre réponse rapide.", "thanks for your quick reply", "formal"],
         ["Merci pour ton invitation !", "thanks for the invitation", "informal"],
         ["C'est très gentil !", "that's very kind", "informal"],
+        ["Je suis très heureux d'avoir reçu ton courriel.", "I'm very happy to have received your e-mail", "informal"],
+        ["Mes plus grandes félicitations pour...", "my warmest congratulations on...", "both"],
     ]],
     ["Reason: why I write", [
         ["Je vous écris car...", "I'm writing because...", "formal"],
@@ -59,6 +64,8 @@ BANK = [
         ["Au sujet de votre demande, ...", "regarding your request", "formal"],
         ["Suite à notre conversation téléphonique, ...", "following our phone call", "formal"],
         ["Je t'écris parce que...", "I'm writing because...", "informal"],
+        ["Je t'écris pour te donner quelques conseils sur...", "I'm writing to give you some advice about...", "informal"],
+        ["À propos des questions que tu as concernant...", "about the questions you have on...", "informal"],
     ]],
     ["Bad news, apologies and regret", [
         ["Malheureusement, je ne peux pas venir.", "unfortunately I can't come", "both"],
@@ -94,6 +101,7 @@ BANK = [
         ["Bonne journée ! / Bonne soirée ! / Bon week-end !", "have a nice day / evening / weekend", "both"],
         ["Bonnes vacances ! / Bon voyage !", "happy holidays / have a good trip", "both"],
         ["Bonne chance pour ton inscription !", "good luck with...", "informal"],
+        ["Encore toutes mes félicitations !", "congratulations again", "both"],
         ["Joyeux anniversaire ! / Toutes mes félicitations !", "happy birthday / congratulations", "both"],
     ]],
     ["Closing", [
@@ -104,6 +112,7 @@ BANK = [
         ["À bientôt ! / À samedi !", "see you soon / on Saturday", "informal"],
         ["Bises, / Je t'embrasse,", "kisses", "informal"],
         ["J'ai hâte de te voir !", "can't wait to see you", "informal"],
+        ["J'espère que mes conseils t'aideront.", "I hope my advice will help you", "informal"],
     ]],
     ["Signature", [
         ["Andrea Madrigali", "formal: first name and surname", "formal"],
