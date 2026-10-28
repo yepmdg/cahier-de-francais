@@ -207,7 +207,8 @@ textarea.fallback { width: 100%; height: 160px; margin-top: 10px; font: 13px ui-
 .key { font: 800 17px var(--f-fr); min-width: 38px; height: 38px; border: 2px solid var(--line); border-bottom-width: 3px; background: var(--card); color: var(--acc); border-radius: 10px; cursor: pointer; }
 .items { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; counter-reset: it; }
 .item { counter-increment: it; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 6px 10px; padding: 14px 16px; background: var(--card); border: 2px solid var(--line); border-radius: 18px; transition: background .2s, border-color .2s; }
-.item::before { content: counter(it); grid-row: 1 / span 3; width: 28px; height: 28px; border-radius: 50%; background: var(--soft); color: var(--ink); font-weight: 800; font-size: 14px; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
+.item > * { grid-column: 2; min-width: 0; }
+.item::before { content: counter(it); grid-column: 1; grid-row: 1; width: 28px; height: 28px; border-radius: 50%; background: var(--soft); color: var(--ink); font-weight: 800; font-size: 14px; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
 .item .h { color: var(--muted); font-size: 14px; font-weight: 700; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .item .tag { font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--acc); background: var(--bad-soft); border-radius: 999px; padding: 1px 8px; font-weight: 800; }
 .item .s { font-size: 18px; line-height: 2; overflow-wrap: anywhere; font-weight: 600; }
