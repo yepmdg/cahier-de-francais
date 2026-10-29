@@ -470,3 +470,22 @@ spell|best (feminine plural)|meilleures|meill-eu-res.|Meillerues
 spell|questions|les questions||questionnes
 spell|plans, projects|les projets|No c.|projects
 spell|your e-mail (tu)|ton courriel|courriel: two r, one l, no e at the end.|tu courielle
+image|a pushchair|une poussette||
+image|She asks him for help.|Elle lui demande de l'aide.|lui = to him / to her (indirect object, COI). demander à quelqu'un → lui demander.|
+image|a man in his thirties|un homme d'une trentaine d'années|Spoken: il est dans la trentaine.|sur la trentaine
+image|with sunglasses|aux lunettes de soleil|de soleil, not des soleil.|aux lunettes des soleil
+image|with a beard|à la barbe|à with accent, barbe with e.|a la barb
+image|to lift the pushchair into the train|monter la poussette dans le train|dans le train (inside), not sur le train.|
+image|to climb the steps to get into the carriage|monter les marches pour entrer dans le wagon|les marches = steps; les escaliers = stairs. entrer dans.|monter le marches pour entrer le vagon
+image|How can I help you?|Comment puis-je vous aider ? / Comment est-ce que je peux vous aider ?||
+image|standing / sitting|debout / assis|assise for a woman.|
+image|The baby seems happy.|Le bébé semble content.|bébé: é, é.|bebe semble content
+image|the seat in the train|le siège / la place|siège: è.|
+image|a small shoulder bag|un petit sac à bandoulière|à with accent.|un petit sac a bandoulière
+image|They say goodbye.|Ils se disent au revoir.|au revoir: two words.|se disent aourevoir
+image|He's not happy any more. / He seems sad.|Il n'est plus content. / Il semble triste.||
+image|to cry / a passenger|pleurer / un passager||
+grammar|Indirect object pronouns (COI)|me, te, lui, nous, vous, leur|Replace à + person: je parle à Paul → je lui parle. lui = him and her.|
+grammar|I'm giving him the ticket. (him = Paul)|Je lui donne le billet.|The pronoun goes before the verb.|
+grammar|I'm calling them. (téléphoner à)|Je leur téléphone.|leur (no s) = to them.|
+grammar|Can you help me? / She's helping us.|Tu peux m'aider ? / Elle nous aide.|aider takes a direct object: m', t', le, la, nous, vous, les.|

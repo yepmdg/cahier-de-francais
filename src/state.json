@@ -1,26 +1,28 @@
 {
- "last_run": "2026-10-28",
+ "last_run": "2026-10-29",
  "artifact_url": "https://claude.ai/artifact/J77jNZKadJFU8JLonWwMBz",
  "classroom_url": "https://classroom.google.com/u/2/w/NjcxMTQzNjE5NTI3/t/all",
  "classroom": {
   "PARLER": {
-   "modified": "8 ott",
+   "modified": "29 ott 09:54",
    "files": [
     "Parler_tâche 1_description d'une situation.png",
     "Parler_tâche 1_description d'une situation_structures linguistiques.docx",
     "Parler_tâche 2_conversation téléphonique_les structures.docx",
-    "Parler_tâche 3_discussion_les structures.docx"
+    "Parler_tâche 3_discussion_les structures.docx",
+    "fideFR_VB_Parler_A1_A2.pdf"
    ]
   },
   "LIRE ET ÉCRIRE": {
-   "modified": "22 ott 11:19",
+   "modified": "29 ott 09:51",
    "files": [
     "FIDE A1-A2_LIRE ET ÉCRIRE_tâche 1.docx",
     "FIDE A1-A2_LIRE ET ÉCRIRE_tâche 2.docx",
     "FIDE A1-A2_LIRE ET ÉCRIRE_tâche 1b.pdf",
     "FIDE A1-A2_LIRE ET ÉCRIRE_tâche 8_corrigé.docx",
     "FIDE A2-B1_LIRE ET ÉCRIRE_tâche 10_version blanche_corrigé .png",
-    "FIDE A2-B1_LIRE ET ÉCRIRE_tâche 10_corrigé.docx"
+    "FIDE A2-B1_LIRE ET ÉCRIRE_tâche 10_corrigé.docx",
+    "FIDE A2-B1_LIRE ET ÉCRIRE_tâche 12_corrigé.docx"
    ]
   },
   "Communication": {
@@ -67,8 +69,8 @@
    "size": 17367
   },
   "7/fideFR_VB_LireEcrire_A2_B1.pdf": {
-   "mtime": 1793098007,
-   "size": 5168287
+   "mtime": 1793263203,
+   "size": 6236618
   },
   "6/fideFR_VB_LireEcrire_A1-A2.pdf": {
    "mtime": 1792052655,
@@ -141,10 +143,14 @@
   "5/FIDE A1-A2_LIRE ET ÉCRIRE_tâche 1b.pdf": {
    "mtime": 1790838658,
    "size": 473177
+  },
+  "8/fideFR_VB_Parler_A1_A2.pdf": {
+   "mtime": 1793265580,
+   "size": 4853702
   }
  },
  "notes": [
-  "Classroom checked on 28.10.26: no changes since 22 ott, no new Stream posts.",
+  "Classroom checked on 29.10.26: no changes since 22 ott, no new Stream posts.",
   "27.10.26: Clara e-mail (task 12, page 15) written with corrections; added as model letter and 28 cards. In that PDF, Andrea's text is in FreeText annotations: black = his draft, red = word corrections, green = rewritten sentences."
  ]
 }

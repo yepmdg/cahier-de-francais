@@ -160,3 +160,9 @@ grammar|L'étudiant ___ travailler à son rythme.|peut|pouvoir, il
 grammar|Ce sont les choses les plus ___.|importantes|important
 grammar|Il me semble adapté ___ choisir un cours privé.|de|preposition
 grammar|À propos ___ questions que tu as...|des|de + les
+grammar|La maman ___ demande de l'aide. (à l'homme)|lui|to him
+grammar|Je ___ téléphone ce soir. (à mes parents)|leur|to them
+grammar|Paul ___ donne le billet. (à Anna)|lui|to her
+grammar|Le jeune homme monte la poussette ___ le train.|dans|into
+grammar|Ils se disent ___ revoir.|au|goodbye
+grammar|Il monte les ___ pour entrer dans le wagon.|marches|steps
