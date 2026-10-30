@@ -242,7 +242,7 @@ phone|I'm calling because something came up.|Je vous appelle parce que j'ai un e
 phone|Unfortunately, something unexpected happened and I won't be able to come.|Malheureusement, j'ai eu un imprévu et je ne vais pas pouvoir venir.|un imprévu: é.|
 phone|I'm really sorry, but I have a transport / car / health problem.|Je suis vraiment désolé, mais j'ai un problème de transport / de voiture / de santé.|désolée if a woman speaks.|
 phone|A last-minute problem came up, so I'm not able to come.|Un problème de dernière minute est survenu, donc je ne suis pas en mesure de venir.|dernière: è.|
-phone|I'm stuck at work / in traffic.|Je suis coincé au travail / dans les bouchons.|les bouchons = traffic jams. coincée for a woman.|
+phone|I'm stuck at work / in traffic.|Je suis coincé au travail / dans les bouchons.|coincé = bloccato (not spinto in un angolo). les bouchons = traffic jams. coincée for a woman.|
 phone|Would it be possible to postpone our appointment?|Est-ce qu'il serait possible de reporter notre rendez-vous ?||
 phone|Could we set another date / another time slot?|Serait-il possible de fixer une autre date / un autre créneau ?|un créneau = a time slot.|
 phone|Could we move the meeting to later in the week?|Est-ce qu'on pourrait décaler la réunion à plus tard dans la semaine ?|réunion: é.|
@@ -489,3 +489,14 @@ grammar|Indirect object pronouns (COI)|me, te, lui, nous, vous, leur|Replace à 
 grammar|I'm giving him the ticket. (him = Paul)|Je lui donne le billet.|The pronoun goes before the verb.|
 grammar|I'm calling them. (téléphoner à)|Je leur téléphone.|leur (no s) = to them.|
 grammar|Can you help me? / She's helping us.|Tu peux m'aider ? / Elle nous aide.|aider takes a direct object: m', t', le, la, nous, vous, les.|
+phone|A traffic jam|Un embouteillage / un bouchon|embouteillage: one t, double l.|
+phone|Rush hour|L'heure de pointe|Usually 8h-9h and 17h-19h.|
+phone|There is heavy traffic.|Le trafic est chargé. / La circulation est dense.|circulation = traffic (not "circolazione" only).|
+phone|Traffic is flowing smoothly.|La circulation est fluide.||
+phone|A minor accident (no one hurt)|Un accrochage|Two c. A bigger crash: une collision.|
+phone|A multi-car pile-up|Un carambolage||
+phone|There is a detour because of the roadworks.|Il y a une déviation à cause des travaux.|déviation: é. les travaux is plural here.|
+phone|We're crawling along (at walking speed).|On roule au pas.||
+phone|I'm stuck in traffic, I'll be 20 minutes late.|Je suis bloqué dans les bouchons, je vais avoir 20 minutes de retard.|avoir 20 minutes de retard. bloquée for a woman.|
+phone|There was an accident on the motorway.|Il y a eu un accident sur l'autoroute.|il y a eu = passé composé of il y a.|
+phone|We filled in an accident report form.|Nous avons fait un constat amiable.|constat amiable = the joint accident form.|

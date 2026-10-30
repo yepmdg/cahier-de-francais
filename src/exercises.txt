@@ -166,3 +166,8 @@ grammar|Paul ___ donne le billet. (à Anna)|lui|to her
 grammar|Le jeune homme monte la poussette ___ le train.|dans|into
 grammar|Ils se disent ___ revoir.|au|goodbye
 grammar|Il monte les ___ pour entrer dans le wagon.|marches|steps
+phone|Je suis coincé dans les ___, je vais être en retard.|bouchons;embouteillages|traffic jams
+phone|À l'heure de ___, il y a beaucoup de circulation.|pointe|rush hour
+phone|Il y a des travaux, il faut prendre la ___.|déviation|detour
+phone|Ce n'est pas grave, c'est juste un petit ___.|accrochage|minor accident
+phone|Il y a un bouchon, on roule au ___.|pas|walking speed

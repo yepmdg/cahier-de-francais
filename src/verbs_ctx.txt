@@ -33,3 +33,4 @@ pres|remercier|Je vous ___ pour votre compréhension.|remercie
 pres|envoyer|Je vous ___ mon CV en annexe.|envoie
 pres|attendre|J'___ votre réponse.|attends
 pres|connaître|Est-ce que tu ___ ma copine Émilie ?|connais
+pc|avoir|Il y ___ un accident sur l'autoroute.|a eu
