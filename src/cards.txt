@@ -500,3 +500,32 @@ phone|We're crawling along (at walking speed).|On roule au pas.||
 phone|I'm stuck in traffic, I'll be 20 minutes late.|Je suis bloqué dans les bouchons, je vais avoir 20 minutes de retard.|avoir 20 minutes de retard. bloquée for a woman.|
 phone|There was an accident on the motorway.|Il y a eu un accident sur l'autoroute.|il y a eu = passé composé of il y a.|
 phone|We filled in an accident report form.|Nous avons fait un constat amiable.|constat amiable = the joint accident form.|
+image|At the restaurant: the menu / to order|la carte / commander|In a restaurant la carte is the list of dishes; le menu is a fixed set meal.|
+image|a glass of champagne for the aperitif|une coupe de champagne pour l'apéritif||
+image|the main course / the dessert|le plat principal / le dessert||
+image|The waiter brings the menu.|Le serveur leur apporte la carte.|leur = to them (COI).|
+image|He calls the waiter.|Il appelle le serveur.|appeler: two l in il appelle.|
+image|She isn't happy with her dessert.|Elle n'est pas contente de son dessert.|être content de + noun.|
+polite|Have you chosen? (waiter)|Vous avez choisi ? / Vous avez fait votre choix ?||
+polite|What do you recommend?|Qu'est-ce que vous nous conseillez ?||
+polite|I'll have the fish. / For me, the prawns.|Je vais prendre le poisson. / Pour moi, les crevettes.||
+polite|Excuse me, there's a problem with my dish.|Excusez-moi, il y a un problème avec mon plat.||
+polite|It's cold. / It's not what I ordered.|C'est froid. / Ce n'est pas ce que j'ai commandé.||
+polite|Would you like anything else? (waiter)|Vous désirez autre chose ?||
+polite|The bill, please.|L'addition, s'il vous plaît.|plaît: î.|
+invite|I'm writing following your message.|Je t'écris suite à ton message.|suite à = following. Formal: Je vous écris suite à votre message.|
+invite|to find the ideal course for your project|afin de trouver le cours idéal pour ton projet|afin de / pour + infinitive.|
+work|the most important thing is to target your needs|le plus important est de bien cibler ses besoins||
+work|I strongly recommend the course...|Je te conseille vivement le cours...|vivement = strongly.|
+work|It seems perfect for you because...|Il me semble parfait pour toi parce que...||
+work|which is essential to succeed at a Haute École|ce qui est indispensable pour réussir dans une Haute École|ce qui = which (refers to the whole idea).|
+work|In my view, what matters most is...|Selon moi, ce qui est le plus important, c'est...||
+work|That's why I advise you to choose...|C'est pourquoi je te conseille de choisir...||
+work|personal follow-up / tailor-made|un suivi personnalisé / sur mesure||
+work|which will allow you to set your own goals|ce qui te permettra de fixer tes propres objectifs|permettra: future of permettre.|
+close|Tell me what you think! / See you very soon,|Dis-moi ce que tu en penses ! / À très vite,||
+formal|I'm writing about the water meter change planned for 18 November.|Je vous écris au sujet du changement des compteurs d'eau prévu le 18 novembre.|au sujet de + le = au sujet du. prévu = planned.|
+formal|That day I absolutely have to work all day.|Ce jour-là, je dois absolument travailler toute la journée.||
+formal|No neighbour is available to keep my keys.|Aucun voisin n'est disponible pour garder mes clés.|aucun ... ne = no / not any.|
+formal|Would it be possible to set another appointment?|Serait-il possible de fixer un autre rendez-vous ?||
+formal|to give your keys to a neighbour / at least 48 hours in advance|confier ses clés à un voisin / au moins 48 heures à l'avance||

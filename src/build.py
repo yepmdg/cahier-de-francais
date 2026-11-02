@@ -114,6 +114,28 @@ LETTERS = [
          ["Closing", "À bientôt,"],
          ["Signature", "Andrea"],
      ]},
+    {"title": "Formal e-mail: I can't be home for the works",
+     "ctx": "FIDE A2-B1 writing task from 05.11.26 (folder 9): the régie changes the water meters on 18 November. Example answer, about 80 words.",
+     "parts": [
+         ["Subject", "Objet : Changement des compteurs d'eau du 18 novembre"],
+         ["Opening", "Madame, Monsieur,"],
+         ["Reason", "Je vous écris au sujet du changement des compteurs d'eau prévu le mercredi 18 novembre dans notre immeuble."],
+         ["Situation", "J'habite au 5e étage, mais ce jour-là, je dois absolument travailler toute la journée et je ne peux pas être à la maison. Malheureusement, aucun voisin n'est disponible pour garder mes clés."],
+         ["Request", "Serait-il possible de fixer un autre rendez-vous ? Je suis disponible le jeudi 19 ou le vendredi 20 novembre après 17 heures, ou le samedi matin."],
+         ["Closing", "Je vous remercie par avance de votre compréhension.\nMeilleures salutations,"],
+         ["Signature", "Andrea Madrigali"],
+     ]},
+    {"title": "Teacher's model: advising a friend",
+     "ctx": "FIDE task 12, the teacher's corrected version (folder 9). Compare it with your own e-mail above.",
+     "parts": [
+         ["Opening", "Salut Clara,\nJ'espère que tu vas bien !"],
+         ["Why I write", "Je t'écris suite à ton message pour te conseiller un cours de français adapté à ton projet d'entrer en Haute École."],
+         ["What matters", "Selon moi, ce qui est le plus important dans un cours, c'est d'avoir un rythme personnalisé et un suivi sur mesure pour bien travailler les points faibles."],
+         ["My advice", "C'est pourquoi je te conseille de choisir le « Cours privé de français ». C'est une formule idéale : le professeur est complètement dédié à toi, ce qui te permettra de fixer tes propres objectifs et d'avancer à ton rythme."],
+         ["Ask to reply", "Dis-moi ce que tu en penses !"],
+         ["Closing", "À très vite,"],
+         ["Signature", "Paola"],
+     ]},
 ]
 
 exec(open(os.path.join(HERE, "letters_keys.py"), encoding="utf-8").read())

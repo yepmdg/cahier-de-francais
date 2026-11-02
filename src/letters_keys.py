@@ -21,6 +21,10 @@ KEY_FORMULAS = [
     "Chère Clara,", "Je suis très heureux d'avoir reçu", "mes plus grandes félicitations", "Je t'écris pour te donner quelques conseils",
     "À propos des questions que tu as concernant", "il est important de", "il me semble adapté de", "Je te conseille de",
     "J'espère que mes conseils t'aideront", "Encore toutes mes félicitations", "bonne chance pour", "À bientôt,",
+    "Je vous écris au sujet du", "ce jour-là", "je dois absolument", "aucun voisin n'est disponible", "Serait-il possible de fixer un autre rendez-vous",
+    "Je suis disponible", "Je vous remercie par avance de votre compréhension", "Meilleures salutations,", "J'espère que tu vas bien",
+    "Je t'écris suite à ton message", "Selon moi, ce qui est le plus important", "C'est pourquoi je te conseille de", "ce qui te permettra de",
+    "Dis-moi ce que tu en penses", "À très vite,",
 ]
 
 def mark_keys(text):
@@ -64,6 +68,7 @@ BANK = [
         ["Au sujet de votre demande, ...", "regarding your request", "formal"],
         ["Suite à notre conversation téléphonique, ...", "following our phone call", "formal"],
         ["Je t'écris parce que...", "I'm writing because...", "informal"],
+        ["Je t'écris suite à ton message pour...", "I'm writing following your message to...", "informal"],
         ["Je t'écris pour te donner quelques conseils sur...", "I'm writing to give you some advice about...", "informal"],
         ["À propos des questions que tu as concernant...", "about the questions you have on...", "informal"],
     ]],
@@ -95,6 +100,7 @@ BANK = [
         ["Je reste à votre disposition pour toute information complémentaire.", "I remain available for any further information", "formal"],
         ["Veuillez trouver ci-joint mon CV.", "please find my CV attached", "formal"],
         ["Dis-moi ! / Tiens-moi au courant !", "let me know", "informal"],
+        ["Dis-moi ce que tu en penses !", "tell me what you think", "informal"],
     ]],
     ["Wishes", [
         ["Je vous souhaite une bonne journée.", "have a nice day (formal)", "formal"],

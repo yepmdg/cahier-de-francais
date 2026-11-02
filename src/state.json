@@ -1,5 +1,5 @@
 {
- "last_run": "2026-10-30",
+ "last_run": "2026-11-02",
  "artifact_url": "https://claude.ai/artifact/J77jNZKadJFU8JLonWwMBz",
  "classroom_url": "https://classroom.google.com/u/2/w/NjcxMTQzNjE5NTI3/t/all",
  "classroom": {
@@ -147,11 +147,35 @@
   "8/fideFR_VB_Parler_A1_A2.pdf": {
    "mtime": 1793265580,
    "size": 4853702
+  },
+  "9/Parler_au restaurant_dialogue_05112026.jpg": {
+   "mtime": 1793626662,
+   "size": 1981638
+  },
+  "9/FIDE A2-B1_LIRE ET ÉCRIRE_05112026.docx": {
+   "mtime": 1793626795,
+   "size": 16643
+  },
+  "9/Parler_au restaurant_dialogue_consigne_05112026.docx": {
+   "mtime": 1793626740,
+   "size": 13868
+  },
+  "9/FIDE A2-B1_LIRE ET ÉCRIRE_tâche 12_corrigé.docx": {
+   "mtime": 1793626809,
+   "size": 16100
+  },
+  "9/FIDE A2-B1_LIRE ET ÉCRIRE_tâche 12_version blanche_corrigé.png": {
+   "mtime": 1793626805,
+   "size": 115957
   }
  },
  "notes": [
   "Classroom checked on 30.10.26: no changes since 29 ott, no new Stream posts.",
   "27.10.26: Clara e-mail (task 12, page 15) written with corrections; added as model letter and 28 cards. In that PDF, Andrea's text is in FreeText annotations: black = his draft, red = word corrections, green = rewritten sentences.",
-  "30.10.26: phone task 2 structures doc updated with a traffic vocabulary glossary (bouchons, accidents, déviation); added 11 phone cards and 5 exercises. Andrea glossed coincé as 'spinto in un angolo' (really bloccato), corrected in the card note. No new written text by Andrea."
+  "30.10.26: phone task 2 structures doc updated with a traffic vocabulary glossary (bouchons, accidents, déviation); added 11 phone cards and 5 exercises. Andrea glossed coincé as 'spinto in un angolo' (really bloccato), corrected in the card note. No new written text by Andrea.",
+  "31.10.26: fr folder unchanged. Classroom not checked (Claude in Chrome not connected); check it on the next run.",
+  "01.11.26: fr folder unchanged; Classroom classwork unchanged (all 5 materials same 'Ultima modifica'). Stream not checked (browser navigation timed out); check it on the next run.",
+  "02.11.26: fr folder unchanged; Classroom classwork unchanged (all 5 materials same 'Ultima modifica') and Stream has no new posts. No rebuild.",
+  "02.11.26: folder 9 = régie water-meter task (no answer from Andrea yet), teacher's task 12 models, restaurant 6-picture role play."
  ]
 }
