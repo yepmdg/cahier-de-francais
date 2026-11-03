@@ -34,3 +34,6 @@ pres|envoyer|Je vous ___ mon CV en annexe.|envoie
 pres|attendre|J'___ votre réponse.|attends
 pres|connaître|Est-ce que tu ___ ma copine Émilie ?|connais
 pc|avoir|Il y ___ un accident sur l'autoroute.|a eu
+pres|devoir|Ce jour-là, je ___ travailler toute la journée.|dois
+pres|pouvoir|Est-ce que vous ___ me donner un autre rendez-vous ?|pouvez
+cond|être|Il ___ possible de changer la date ?|serait

@@ -529,3 +529,13 @@ formal|That day I absolutely have to work all day.|Ce jour-là, je dois absolume
 formal|No neighbour is available to keep my keys.|Aucun voisin n'est disponible pour garder mes clés.|aucun ... ne = no / not any.|
 formal|Would it be possible to set another appointment?|Serait-il possible de fixer un autre rendez-vous ?||
 formal|to give your keys to a neighbour / at least 48 hours in advance|confier ses clés à un voisin / au moins 48 heures à l'avance||
+formal|Dear Sir or Madam, (formal opening)|Madame, Monsieur,|No s: one Madame, one Monsieur.|Madame, Monsieurs,
+spell|your e-mail (noun)|votre courriel|courriel is masculine, no -le at the end.|votre courrielle
+formal|I have received your notice and thank you for the information.|J'ai bien reçu votre avis et je vous remercie de l'information.|The régie sent a notice (un avis), not an e-mail.|J'ai bien reçu votre courrielle et je vous remercie pour l'information.
+spell|unfortunately|malheureusement|malheur + euse + ment.|malheruresement
+grammar|I will not be available (future of être)|je ne serai pas disponible|Future of être: je serai, tu seras, il sera. Será is Spanish.|je ne será pas disponible
+grammar|All day long I have to work at the office.|Toute la journée, je dois travailler au bureau.|au bureau = at the office; chez only with a person. bureau: no a.|Dans toute cette journée je dois travailler chez mon beaureau.
+grammar|Could you give me another appointment, please?|Pouvez-vous me donner un autre rendez-vous, s'il vous plaît ?|Pronoun me before the infinitive. plaît with î, space before ?|Pouvez-vous moi donner un autre rendez-vous s'il vous plait?
+formal|I will be available at the same times on the following Thursday or Friday.|Je serai disponible aux mêmes horaires le jeudi ou le vendredi suivant.|mêmes with ê, plural with horaires.|Je será disponible entre le mem horaire le jeudì ou le venerdì suivant.
+spell|Thursday / Friday|jeudi / vendredi|No accent and no capital on French days. Not venerdì.|jeudì / venerdì
+close|Looking forward to your reply, I send you my best regards.|Dans l'attente de votre réponse, je vous adresse mes meilleures salutations.|Not je veux vous donner (too direct). No cordiale before réponse.|Dans l'attente de votre cordiale réponse je veux vous donner mes meilleures salutations.

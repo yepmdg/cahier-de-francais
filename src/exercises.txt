@@ -171,3 +171,11 @@ phone|À l'heure de ___, il y a beaucoup de circulation.|pointe|rush hour
 phone|Il y a des travaux, il faut prendre la ___.|déviation|detour
 phone|Ce n'est pas grave, c'est juste un petit ___.|accrochage|minor accident
 phone|Il y a un bouchon, on roule au ___.|pas|walking speed
+accents|___, je ne serai pas disponible ce jour-là.|Malheureusement|unfortunately
+accents|Je serai disponible aux ___ horaires.|mêmes|same
+accents|Pouvez-vous me rappeler, s'il vous ___ ?|plaît|please
+verbs|Le 18 novembre, je ne ___ pas à la maison.|serai|être, future (je)
+grammar|Pouvez-vous ___ donner un autre rendez-vous ?|me|to me
+grammar|Toute la journée, je dois travailler ___ bureau.|au|at the
+formal|Madame, ___,|Monsieur|formal opening (no s)
+formal|Dans l'attente de votre réponse, je vous ___ mes meilleures salutations.|adresse|send (formal)

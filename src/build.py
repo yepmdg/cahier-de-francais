@@ -125,6 +125,16 @@ LETTERS = [
          ["Closing", "Je vous remercie par avance de votre compréhension.\nMeilleures salutations,"],
          ["Signature", "Andrea Madrigali"],
      ]},
+    {"title": "Your régie e-mail, corrected",
+     "ctx": "Your own draft from 03.11.26 (folder 9) with the mistakes fixed. Still missing for the FIDE task: the date (18 novembre) and why no neighbour can take the keys. Compare with the example answer above.",
+     "parts": [
+         ["Opening", "Madame, Monsieur,"],
+         ["Thanks", "J'ai bien reçu votre avis et je vous remercie de l'information."],
+         ["Situation", "À propos du passage des techniciens : malheureusement, je ne serai pas disponible. Toute la journée, je dois travailler au bureau."],
+         ["Request", "Pouvez-vous me donner un autre rendez-vous, s'il vous plaît ? Je serai disponible aux mêmes horaires le jeudi ou le vendredi suivant."],
+         ["Closing", "Dans l'attente de votre réponse, je vous adresse mes meilleures salutations."],
+         ["Signature", "Andrea Madrigali"],
+     ]},
     {"title": "Teacher's model: advising a friend",
      "ctx": "FIDE task 12, the teacher's corrected version (folder 9). Compare it with your own e-mail above.",
      "parts": [
@@ -372,7 +382,7 @@ def split_units(f, b):
     if ", " in b_clean and not re.search(r"[.?!;…]|,\s*$", b_clean):
         fr_items = [x.strip() for x in b_clean.split(", ")]
         en_items = [x.strip() for x in PAREN.sub("", f2).split(", ")]
-        if len(fr_items) == len(en_items) > 1 and all(len(WORD.findall(x)) <= 5 for x in fr_items):
+        if len(fr_items) == len(en_items) > 1 and all(len(WORD.findall(x)) <= 6 for x in fr_items):
             res = []
             for ee, ff in zip(en_items, fr_items):
                 opts = [x.strip() for x in ff.split(" / ")]
@@ -405,6 +415,40 @@ def split_units(f, b):
         out.append((e, alts, kind))
     return prefix, out
 
+# one flashcard per item, even when items share the same context
+def comma_items(x):
+    x = PAREN.sub("", x).strip()
+    items = [y.strip() for y in x.split(", ")]
+    if len(items) > 1 and not re.search(r"[.?!;…]|,\s*$|\d", x) and all(len(WORD.findall(y)) <= 6 for y in items):
+        return items
+    return [x]
+split_cards, seen_ids = [], set()
+def add_card(c, f, b, n, w):
+    cid = c + ":" + f
+    if cid in seen_ids:
+        cid = cid + "#" + b
+    seen_ids.add(cid)
+    split_cards.append({"c": c, "f": f, "b": b, "n": n, "w": w, "id": cid})
+for card in cards:
+    if ", nous " in card["b"]:
+        add_card(card["c"], card["f"], card["b"], card["n"], card["w"]); continue
+    prefix, units = split_units(card["f"], card["b"])
+    pieces = []
+    for en, alts, kind in units:
+        flat = [it for a in alts for it in comma_items(a)]
+        for it in flat:
+            pieces.append((en or card["f"], it, [o for o in flat if o != it]))
+    if len(pieces) <= 1:
+        add_card(card["c"], card["f"], card["b"], card["n"], card["w"]); continue
+    for en, it, others in pieces:
+        f = (prefix + ": " + en) if prefix else en
+        note = card["n"]
+        if others:
+            note = (note + " " if note else "") + "Same group: " + ", ".join(others[:4]) + "."
+        w = card["w"] if card["w"] and bare(it) not in bare(card["w"]) else ""
+        add_card(card["c"], f, it, note, w)
+print("cards split:", len(cards), "->", len(split_cards))
+cards[:] = split_cards
 for ci, card in enumerate(cards):
     ex.extend(gen(ci, card))
 assert all(e["t"].count("___") == 1 for e in ex if e["k"] != "write"), [e for e in ex if e["k"] != "write" and e["t"].count("___") != 1][:3]

@@ -575,7 +575,7 @@ P.marks = P.marks || {}; P.mist = P.mist || {}; P.ok = P.ok || {}; P.fixed = P.f
 let marks = P.marks;
 let state = { cat: store.get('fr-cat', 'open'), review: false, mistakes: false, reverse: false, order: [], i: 0, flipped: false, view: 'deck' };
 
-CARDS.forEach((c, i) => c.id = c.c + ':' + c.f);
+CARDS.forEach((c, i) => c.id = c.id || (c.c + ':' + c.f));
 
 function pool() {
   return CARDS.filter(c => (state.cat === 'all' || c.c === state.cat)

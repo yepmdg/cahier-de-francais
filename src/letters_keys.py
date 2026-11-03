@@ -21,7 +21,7 @@ KEY_FORMULAS = [
     "Chère Clara,", "Je suis très heureux d'avoir reçu", "mes plus grandes félicitations", "Je t'écris pour te donner quelques conseils",
     "À propos des questions que tu as concernant", "il est important de", "il me semble adapté de", "Je te conseille de",
     "J'espère que mes conseils t'aideront", "Encore toutes mes félicitations", "bonne chance pour", "À bientôt,",
-    "Je vous écris au sujet du", "ce jour-là", "je dois absolument", "aucun voisin n'est disponible", "Serait-il possible de fixer un autre rendez-vous",
+    "Je vous écris au sujet du", "ce jour-là", "je dois absolument", "aucun voisin n'est disponible", "Serait-il possible de fixer un autre rendez-vous", "J'ai bien reçu votre avis", "aux mêmes horaires", "Pouvez-vous me donner un autre rendez-vous",
     "Je suis disponible", "Je vous remercie par avance de votre compréhension", "Meilleures salutations,", "J'espère que tu vas bien",
     "Je t'écris suite à ton message", "Selon moi, ce qui est le plus important", "C'est pourquoi je te conseille de", "ce qui te permettra de",
     "Dis-moi ce que tu en penses", "À très vite,",
