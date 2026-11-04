@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-02",
+ "last_run": "2026-11-04",
  "artifact_url": "https://claude.ai/artifact/J77jNZKadJFU8JLonWwMBz",
  "classroom_url": "https://classroom.google.com/u/2/w/NjcxMTQzNjE5NTI3/t/all",
  "classroom": {
@@ -153,8 +153,8 @@
    "size": 1981638
   },
   "9/FIDE A2-B1_LIRE ET ÉCRIRE_05112026.docx": {
-   "mtime": 1793626795,
-   "size": 16643
+   "mtime": 1793691847,
+   "size": 18318
   },
   "9/Parler_au restaurant_dialogue_consigne_05112026.docx": {
    "mtime": 1793626740,
@@ -176,6 +176,7 @@
   "31.10.26: fr folder unchanged. Classroom not checked (Claude in Chrome not connected); check it on the next run.",
   "01.11.26: fr folder unchanged; Classroom classwork unchanged (all 5 materials same 'Ultima modifica'). Stream not checked (browser navigation timed out); check it on the next run.",
   "02.11.26: fr folder unchanged; Classroom classwork unchanged (all 5 materials same 'Ultima modifica') and Stream has no new posts. No rebuild.",
-  "02.11.26: folder 9 = régie water-meter task (no answer from Andrea yet), teacher's task 12 models, restaurant 6-picture role play."
+  "02.11.26: folder 9 = régie water-meter task (no answer from Andrea yet), teacher's task 12 models, restaurant 6-picture role play.",
+  "04.11.26: régie draft (folder 9) saved again on 03.11 08:44 with Andrea's own corrections and a second closing that mixes 'je vous prie d'agréer' with 'meilleures salutations'; added 1 card and 1 exercise (the 03.11 run had already covered the rest). Classroom classwork and Stream unchanged. Pending: teacher's corrigé of the régie e-mail."
  ]
 }
