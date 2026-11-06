@@ -25,6 +25,11 @@ KEY_FORMULAS = [
     "Je suis disponible", "Je vous remercie par avance de votre compréhension", "Meilleures salutations,", "J'espère que tu vas bien",
     "Je t'écris suite à ton message", "Selon moi, ce qui est le plus important", "C'est pourquoi je te conseille de", "ce qui te permettra de",
     "Dis-moi ce que tu en penses", "À très vite,",
+    "Je vous contacte concernant", "Je réside au", "en raison de contraintes professionnelles", "il me sera totalement impossible d'être présent",
+    "je n'ai aucun voisin disponible", "je sollicite donc la possibilité de convenir d'un nouveau rendez-vous", "Je serais disponible",
+    "reste à votre disposition pour toute précision complémentaire", "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées",
+    "Je vous écris pour", "Est-ce qu'il est possible de fixer un autre rendez-vous", "Je suis libre", "Merci beaucoup pour votre compréhension",
+    "Cordialement,", "Pourriez-vous me proposer un autre rendez-vous", "que vous avez proposés", "Dans l'attente d'un retour de votre part",
 ]
 
 def mark_keys(text):
@@ -66,6 +71,7 @@ BANK = [
         ["Je vous écris car...", "I'm writing because...", "formal"],
         ["Je me permets de vous écrire au sujet de...", "I'm writing to you about...", "formal"],
         ["Au sujet de votre demande, ...", "regarding your request", "formal"],
+        ["Je vous contacte concernant...", "I'm contacting you about...", "formal"],
         ["Suite à notre conversation téléphonique, ...", "following our phone call", "formal"],
         ["Je t'écris parce que...", "I'm writing because...", "informal"],
         ["Je t'écris suite à ton message pour...", "I'm writing following your message to...", "informal"],
@@ -75,6 +81,7 @@ BANK = [
     ["Bad news, apologies and regret", [
         ["Malheureusement, je ne peux pas venir.", "unfortunately I can't come", "both"],
         ["Je suis dans l'impossibilité de me rendre au rendez-vous.", "I'm unable to attend the appointment", "formal"],
+        ["En raison de contraintes professionnelles, il me sera impossible d'être présent(e).", "because of work, I won't be able to be there", "formal"],
         ["Je vous prie d'excuser ce contretemps.", "please excuse this inconvenience", "formal"],
         ["Encore toutes mes excuses pour ce désagrément.", "sorry again for the trouble", "formal"],
         ["Je suis vraiment désolé(e).", "I'm really sorry", "both"],
@@ -85,6 +92,7 @@ BANK = [
         ["Serait-il possible de reporter le rendez-vous ?", "would it be possible to postpone?", "formal"],
         ["Avez-vous de la disponibilité le... ?", "are you available on...?", "formal"],
         ["Je vous serais reconnaissant(e) de bien vouloir...", "I would be grateful if you could...", "formal"],
+        ["Je sollicite la possibilité de convenir d'un nouveau rendez-vous.", "I ask to arrange a new appointment", "formal"],
         ["Qu'est-ce que je peux apporter ?", "what can I bring?", "informal"],
         ["Est-ce que ça pose un problème si... ?", "is it a problem if...?", "informal"],
         ["Sais-tu s'il y a... ?", "do you know if there is...?", "informal"],
@@ -98,6 +106,7 @@ BANK = [
     ["Contact and availability", [
         ["Vous pouvez me joindre au 079 123 45 67.", "you can reach me on...", "formal"],
         ["Je reste à votre disposition pour toute information complémentaire.", "I remain available for any further information", "formal"],
+        ["Je reste à votre disposition pour toute précision complémentaire.", "I remain available for any further details", "formal"],
         ["Veuillez trouver ci-joint mon CV.", "please find my CV attached", "formal"],
         ["Dis-moi ! / Tiens-moi au courant !", "let me know", "informal"],
         ["Dis-moi ce que tu en penses !", "tell me what you think", "informal"],
@@ -112,9 +121,12 @@ BANK = [
     ]],
     ["Closing", [
         ["Dans l'attente de votre réponse, ...", "looking forward to your reply", "formal"],
+        ["Dans l'attente d'un retour de votre part, ...", "looking forward to hearing from you", "formal"],
         ["En vous remerciant par avance, ...", "thanking you in advance", "formal"],
         ["Meilleures salutations, / Cordiales salutations,", "best regards (Swiss standard)", "formal"],
         ["Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.", "yours faithfully (very formal)", "formal"],
+        ["Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "yours faithfully (very formal)", "formal"],
+        ["Cordialement,", "regards (short, neutral)", "formal"],
         ["À bientôt ! / À samedi !", "see you soon / on Saturday", "informal"],
         ["Bises, / Je t'embrasse,", "kisses", "informal"],
         ["J'ai hâte de te voir !", "can't wait to see you", "informal"],

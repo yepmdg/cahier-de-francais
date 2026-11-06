@@ -180,3 +180,12 @@ grammar|Toute la journée, je dois travailler ___ bureau.|au|at the
 formal|Madame, ___,|Monsieur|formal opening (no s)
 formal|Dans l'attente de votre réponse, je vous ___ mes meilleures salutations.|adresse|send (formal)
 formal|Je vous prie d'agréer, Madame, Monsieur, mes salutations ___.|distinguées|goes with prie d'agréer (not meilleures)
+accents|Je serai disponible aux horaires que vous avez ___ .|proposés|proposed (é, -s)
+grammar|Je serai disponible le jeudi ou le vendredi ___.|suivant|following (with ou: singular)
+formal|Dans l'attente d'un ___ de votre part, je vous adresse mes meilleures salutations.|retour|hearing back
+formal|Je vous contacte ___ le changement des compteurs d'eau.|concernant|about (formal)
+formal|___ agréer, Madame, Monsieur, l'expression de mes salutations distinguées.|Veuillez|please (formal)
+formal|En ___ de contraintes professionnelles, il me sera impossible d'être présent.|raison|because of
+grammar|Je n'ai ___ voisin disponible pour me rendre service.|aucun|no (ne ... ___)
+accents|Mon amie est ___ : il y a un cheveu dans sa mousse.|fâchée|angry (woman), â
+accents|Combien ___ cette robe ?|coûte|cost, û

@@ -540,3 +540,39 @@ formal|I will be available at the same times on the following Thursday or Friday
 spell|Thursday / Friday|jeudi / vendredi|No accent and no capital on French days. Not venerdì.|jeudì / venerdì
 close|Looking forward to your reply, I send you my best regards.|Dans l'attente de votre réponse, je vous adresse mes meilleures salutations.|Not je veux vous donner (too direct). No cordiale before réponse.|Dans l'attente de votre cordiale réponse je veux vous donner mes meilleures salutations.
 close|Very formal closing: which ending goes with "je vous prie d'agréer"?|Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.|Don't mix the two formulas: prie d'agréer + salutations distinguées; je vous adresse + meilleures salutations.|je vous prie d'agréer mes meilleures salutations
+formal|I will be available at the times you proposed in your notice.|Je serai disponible aux horaires que vous avez proposés dans votre avis.|proposés: é, and -s because horaires comes before avoir.|aux memes horaires que vous avez proposes/signales dans votre communication
+grammar|on the following Thursday or Friday|le jeudi ou le vendredi suivant|With ou, each day stays singular: suivant. Plural only with et: les jeudi et vendredi suivants.|le jeudi ou le vendredi suivants
+formal|Could you suggest another appointment, please?|Pourriez-vous me proposer un autre rendez-vous, s'il vous plaît ?|Your own fix on 05.11: pourriez + proposer is more polite than pouvez + donner.|Pouvez/Pourriez-vous me donner/proposer un autre rendez-vous
+close|Looking forward to hearing from you (formal)|Dans l'attente d'un retour de votre part,|You wrote this one right on 05.11. Then: je vous adresse mes meilleures salutations.|
+formal|I'm contacting you about the water meter change planned for 18 November.|Je vous contacte concernant le changement des compteurs d'eau prévu le 18 novembre.|concernant = about (formal). prévu agrees with changement.|
+formal|I live on the 5th floor (formal).|Je réside au 5e étage.|résider = habiter, more formal. étage: é.|
+formal|Because of work commitments, it will be impossible for me to be at home that day.|En raison de contraintes professionnelles, il me sera impossible d'être présent à mon domicile ce jour-là.|en raison de = because of. présente if a woman writes.|
+formal|I have no neighbour available to do me a favour.|Je n'ai aucun voisin disponible pour me rendre service.|ne ... aucun, never ne ... pas aucun.|
+formal|I therefore ask to arrange a new appointment with the technician.|Je sollicite donc la possibilité de convenir d'un nouveau rendez-vous avec le technicien.|The teacher's formal request (05.11 corrigé).|
+formal|I would be available on Thursday 19 November from 2 pm.|Je serais disponible le jeudi 19 novembre à partir de 14 h.|serais (conditional, polite offer) vs serai (future, a fact).|
+formal|I remain at your disposal for any further details.|Je reste à votre disposition pour toute précision complémentaire.||
+close|Yours faithfully (with Veuillez)|Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.|Repeat the opening you used. Never with meilleures.|
+formal|Subject: request to postpone the work|Objet : Demande de report d'intervention|un report = a postponement (reporter).|
+formal|I'm free on Thursday morning or all day Friday.|Je suis libre le jeudi matin ou le vendredi toute la journée.|The teacher's simple A2 version.|
+fhome|a power cut|une coupure d'électricité / une coupure de courant||
+fhome|to unplug your devices|débrancher vos appareils|débrancher (unplug) / brancher (plug in).|
+formal|I work from home and my laptop has to stay plugged in.|Je travaille à domicile et mon ordinateur portable doit rester branché.|en télétravail = working from home.|
+formal|Is there a workspace with electricity available?|Y a-t-il un espace de travail disponible avec de l'électricité ?|Y a-t-il: -t- between two vowels.|
+image|They are sitting at a candlelit table.|Ils sont assis à une table éclairée à la bougie.||
+image|The waiter brings the menus.|Le serveur apporte les menus.|Each guest gets one: la carte, le menu.|
+image|Would you like an aperitif to start?|Souhaitez-vous un apéritif pour commencer ?|The waiter speaks.|
+image|Have you chosen your main courses?|Avez-vous choisi vos plats principaux ?||
+image|For me, it will be the grilled fish with rice.|Pour moi, ce sera le poisson grillé avec du riz.|To order: Pour moi, ce sera...|
+image|a bowl of ice cream with whipped cream and strawberries|une coupe de glace avec de la chantilly et des fraises||
+image|a chocolate mousse|une mousse au chocolat|au chocolat, aux fraises: au/aux for the flavour.|
+image|There is a hair in my chocolate mousse!|Il y a un cheveu dans ma mousse au chocolat !|un cheveu = one hair; les cheveux = the hair on your head.|
+image|It's unacceptable!|C'est inacceptable !||
+image|I'm so sorry. Please accept all our apologies.|Je suis tellement désolé. Je vous présente toutes nos excuses.|The waiter apologises.|
+image|The management is pleased to offer you two glasses of champagne.|La direction a le plaisir de vous offrir deux coupes de champagne.||
+image|That's a very nice gesture.|C'est un très beau geste.||
+image|angry|fâché|â with circumflex (the note on the picture wrote faché). Also: agacé, irrité.|
+image|It's the first time this has happened to us.|C'est la première fois que cela nous arrive.|The waiter's excuse.|
+shop|I'm looking for a dress.|Je cherche une robe.|Role play 09.11: Lucie in a boutique.|
+shop|This dress is too small for me.|Cette robe est trop petite pour moi.|robe is feminine: petite.|
+shop|Does it suit me?|Elle me va bien ?|aller à quelqu'un = to suit someone.|
+shop|How much does this dress cost?|Combien coûte cette robe ?|coûte with û.|
