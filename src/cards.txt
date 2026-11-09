@@ -598,3 +598,10 @@ formal|I work from home (teleworking).|Je travaille à domicile, en télétravai
 formal|My laptop's battery no longer works; it must stay plugged in.|La batterie de mon ordinateur portable ne fonctionne plus : il doit rester branché.|branché = plugged in.|
 formal|I have online meetings all morning.|J'ai des réunions en ligne toute la matinée.||
 formal|Is there a workspace available with electricity?|Y a-t-il un espace de travail disponible avec de l'électricité ?||
+shop|a shop / a clothes shop|un magasin / un magasin de vêtements|Italian "negozio". Small, elegant shop: une boutique. "Le magazine" is a magazine.|
+shop|a small boutique|une boutique||
+shop|the shop assistant (man / woman)|le vendeur / la vendeuse||
+shop|the department (in a shop)|le rayon|le rayon femmes, le rayon chaussures.|
+shop|the till / to pay at the till|la caisse / payer à la caisse||
+shop|the sales / on sale|les soldes / en solde|Swiss: en action = on special offer.|
+shop|to go shopping (clothes)|faire du shopping / faire les magasins|For food: faire les courses.|
