@@ -25,6 +25,7 @@ KEY_FORMULAS = [
     "Je suis disponible", "Je vous remercie par avance de votre compréhension", "Meilleures salutations,", "J'espère que tu vas bien",
     "Je t'écris suite à ton message", "Selon moi, ce qui est le plus important", "C'est pourquoi je te conseille de", "ce qui te permettra de",
     "Dis-moi ce que tu en penses", "À très vite,",
+    "Je vous écris au sujet de", "Y a-t-il", "ou une autre solution", "Je vous remercie par avance de votre réponse",
     "Je vous contacte concernant", "Je réside au", "en raison de contraintes professionnelles", "il me sera totalement impossible d'être présent",
     "je n'ai aucun voisin disponible", "je sollicite donc la possibilité de convenir d'un nouveau rendez-vous", "Je serais disponible",
     "reste à votre disposition pour toute précision complémentaire", "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées",

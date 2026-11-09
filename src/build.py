@@ -148,6 +148,17 @@ LETTERS = [
          ["Closing", "Dans l'attente d'un retour de votre part, je vous adresse mes meilleures salutations."],
          ["Signature", "Andrea Madrigali"],
      ]},
+    {"title": "Formal e-mail: power cut, I work from home",
+     "ctx": "FIDE A2-B1 writing task of 09.11.26 (folder 10): electricity cut on 24 November, 8 h to 12 h. Example answer, about 80 words.",
+     "parts": [
+         ["Subject", "Objet : Coupure d'électricité du 24 novembre - Rue de la Gare"],
+         ["Opening", "Madame, Monsieur,"],
+         ["Reason", "Je vous écris au sujet de la coupure d'électricité prévue le mardi 24 novembre de 8 h à 12 h dans le secteur Nord."],
+         ["Situation", "J'habite Rue de la Gare et ce jour-là, je travaille à domicile. La batterie de mon ordinateur portable ne fonctionne plus : il doit rester branché, et j'ai des réunions en ligne toute la matinée."],
+         ["Request", "Y a-t-il un espace de travail disponible avec de l'électricité, ou une autre solution ?"],
+         ["Closing", "Je vous remercie par avance de votre réponse.\nMeilleures salutations,"],
+         ["Signature", "Andrea Madrigali"],
+     ]},
     {"title": "Teacher's model: advising a friend",
      "ctx": "FIDE task 12, the teacher's corrected version (folder 9). Compare it with your own e-mail above.",
      "parts": [

@@ -576,3 +576,25 @@ shop|I'm looking for a dress.|Je cherche une robe.|Role play 09.11: Lucie in a b
 shop|This dress is too small for me.|Cette robe est trop petite pour moi.|robe is feminine: petite.|
 shop|Does it suit me?|Elle me va bien ?|aller à quelqu'un = to suit someone.|
 shop|How much does this dress cost?|Combien coûte cette robe ?|coûte with û.|
+shop|a dress / a skirt / a top|une robe / une jupe / un haut||
+shop|a rail of clothes / a hanger|un portant / un cintre||
+shop|the fitting room / the curtain / the mirror|la cabine d'essayage / le rideau / le miroir||
+shop|to try on a dress|essayer une robe|J'essaie, tu essaies (y → i before a silent e).|
+shop|Do you have it in another colour?|Vous l'avez dans une autre couleur ?||
+shop|Do you have it in a 42?|Vous l'avez en 42 ?|Clothes: je fais du 42. Shoes: je chausse du 38.|
+shop|It's too small / too big / too tight.|C'est trop petit. / C'est trop grand. / C'est trop serré.|petite, grande, serrée for a feminine word (la robe est trop petite).|
+shop|It suits you well!|Ça te va très bien ! / Elle vous va bien !|aller à quelqu'un = to suit someone.|
+shop|I'll take it. / How much is it?|Je la prends. / Elle coûte combien ?|la = la robe (direct object pronoun).|
+shop|Where are the fitting rooms?|Où sont les cabines d'essayage ?|Au fond, à droite.|
+formal|I'm writing about the water works of 18 November.|Je vous écris pour les travaux d'eau du mercredi 18 novembre.|Teacher's simple model (05.11).|
+formal|I'm contacting you regarding the modernisation planned in our building.|Je vous contacte concernant la modernisation prévue dans notre immeuble.|concernant = à propos de.|
+formal|because of essential work commitments|en raison de contraintes professionnelles impératives|en raison de + noun = because of.|
+formal|it will be totally impossible for me to be at home that day|il me sera totalement impossible d'être présent à mon domicile ce jour-là||
+formal|I therefore request a new appointment with the technician.|Je sollicite donc la possibilité de convenir d'un nouveau rendez-vous avec le technicien.|solliciter = to request (very formal).|
+formal|I would be available on Thursday from 2 pm.|Je serais disponible le jeudi à partir de 14 h.|serais = conditional: polite.|
+formal|and I remain available for any further details|et reste à votre disposition pour toute précision complémentaire||
+formal|a power cut / to unplug your devices|une coupure d'électricité / débrancher ses appareils||
+formal|I work from home (teleworking).|Je travaille à domicile, en télétravail.||
+formal|My laptop's battery no longer works; it must stay plugged in.|La batterie de mon ordinateur portable ne fonctionne plus : il doit rester branché.|branché = plugged in.|
+formal|I have online meetings all morning.|J'ai des réunions en ligne toute la matinée.||
+formal|Is there a workspace available with electricity?|Y a-t-il un espace de travail disponible avec de l'électricité ?||
