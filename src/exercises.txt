@@ -189,3 +189,12 @@ formal|En ___ de contraintes professionnelles, il me sera impossible d'être pr�
 grammar|Je n'ai ___ voisin disponible pour me rendre service.|aucun|no (ne ... ___)
 accents|Mon amie est ___ : il y a un cheveu dans sa mousse.|fâchée|angry (woman), â
 accents|Combien ___ cette robe ?|coûte|cost, û
+accents|La coupure d'___ est prévue le mardi 24 novembre.|électricité|electricity, two é
+formal|J'habite ___ 1, rue de la Gare.|au|at number
+formal|J'ai besoin d'une ___ Internet pour le télétravail.|connexion|connection, x
+formal|___-vous me proposer une autre solution ?|Pourriez|could you (inversion)
+formal|Ou savez-vous ___ existe un espace de coworking ?|s'il|if + it
+formal|Dans l'___ de votre réponse, je vous prie d'agréer mes salutations distinguées.|attente|waiting, t
+formal|___ conséquent, je me permets de vous contacter.|Par|therefore
+formal|La batterie ne fonctionne plus, ce qui m'___ à le maintenir branché.|oblige|forces
+accents|Je vous ___ de l'information.|remercie|thank, no accent

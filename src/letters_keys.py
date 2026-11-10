@@ -31,6 +31,10 @@ KEY_FORMULAS = [
     "reste à votre disposition pour toute précision complémentaire", "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées",
     "Je vous écris pour", "Est-ce qu'il est possible de fixer un autre rendez-vous", "Je suis libre", "Merci beaucoup pour votre compréhension",
     "Cordialement,", "Pourriez-vous me proposer un autre rendez-vous", "que vous avez proposés", "Dans l'attente d'un retour de votre part",
+    "Je vous écris à propos de", "Résidant au", "mon logement se situe dans", "l'électricité m'est absolument indispensable", "En effet,",
+    "ce qui m'oblige à", "Par conséquent, je me permets de vous contacter pour savoir s'il serait possible de", "mettre à disposition",
+    "ou si vous avez une autre alternative à me proposer", "En vous remerciant par avance pour votre compréhension", "je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées",
+    "Est-ce qu'il existe une solution", "Merci beaucoup pour votre aide", "J'ai bien lu votre avis", "ou savez-vous s'il existe", "Dans l'attente de votre réponse",
 ]
 
 def mark_keys(text):
@@ -74,6 +78,7 @@ BANK = [
         ["Au sujet de votre demande, ...", "regarding your request", "formal"],
         ["Je vous contacte concernant...", "I'm contacting you about...", "formal"],
         ["Suite à notre conversation téléphonique, ...", "following our phone call", "formal"],
+        ["Je vous écris à propos de la coupure d'électricité du...", "I'm writing about the power cut of...", "formal"],
         ["Je t'écris parce que...", "I'm writing because...", "informal"],
         ["Je t'écris suite à ton message pour...", "I'm writing following your message to...", "informal"],
         ["Je t'écris pour te donner quelques conseils sur...", "I'm writing to give you some advice about...", "informal"],
@@ -94,6 +99,9 @@ BANK = [
         ["Avez-vous de la disponibilité le... ?", "are you available on...?", "formal"],
         ["Je vous serais reconnaissant(e) de bien vouloir...", "I would be grateful if you could...", "formal"],
         ["Je sollicite la possibilité de convenir d'un nouveau rendez-vous.", "I ask to arrange a new appointment", "formal"],
+        ["Je me permets de vous contacter pour savoir s'il serait possible de...", "I'm contacting you to ask whether it would be possible to...", "formal"],
+        ["Avez-vous une autre alternative à me proposer ?", "do you have another option to offer me?", "formal"],
+        ["Est-ce qu'il existe une solution ?", "is there a solution?", "formal"],
         ["Qu'est-ce que je peux apporter ?", "what can I bring?", "informal"],
         ["Est-ce que ça pose un problème si... ?", "is it a problem if...?", "informal"],
         ["Sais-tu s'il y a... ?", "do you know if there is...?", "informal"],
@@ -124,6 +132,7 @@ BANK = [
         ["Dans l'attente de votre réponse, ...", "looking forward to your reply", "formal"],
         ["Dans l'attente d'un retour de votre part, ...", "looking forward to hearing from you", "formal"],
         ["En vous remerciant par avance, ...", "thanking you in advance", "formal"],
+        ["En vous remerciant par avance pour votre compréhension, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.", "thanking you for your understanding, yours faithfully", "formal"],
         ["Meilleures salutations, / Cordiales salutations,", "best regards (Swiss standard)", "formal"],
         ["Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.", "yours faithfully (very formal)", "formal"],
         ["Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "yours faithfully (very formal)", "formal"],

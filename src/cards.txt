@@ -605,3 +605,29 @@ shop|the department (in a shop)|le rayon|le rayon femmes, le rayon chaussures.|
 shop|the till / to pay at the till|la caisse / payer à la caisse||
 shop|the sales / on sale|les soldes / en solde|Swiss: en action = on special offer.|
 shop|to go shopping (clothes)|faire du shopping / faire les magasins|For food: faire les courses.|
+formal|I'm writing about the power cut on Tuesday 24 November.|Je vous écris à propos de la coupure d'électricité du mardi 24 novembre.|électricité: é at the start and at the end.|la coupure d'electricitè
+formal|I live at number 1, rue de la Gare.|J'habite au 1, rue de la Gare.|habiter au + number. rue and la stay lowercase.|J'habite en 1 R rue de L la Gare
+formal|I need an Internet connection for teleworking.|J'ai besoin d'une connexion Internet pour le télétravail.|une connexion (x, feminine). avoir besoin de + noun.|j'ai besoin du connections WIFI
+formal|Could you offer me another solution?|Pourriez-vous me proposer une autre solution ?|Inversion: Pourriez-vous, no est-ce que. me before the verb.|Est-ce que pourriez vous moi doner
+formal|Or do you know if there is a coworking space?|Ou savez-vous s'il existe un espace de coworking ?|savoir si + il = s'il. Il existe needs its subject il.|ou vous savez si existe un espace
+formal|I have read your notice (about the power cut).|J'ai bien lu votre avis.|It's an avis (notice), not a courriel you received.|J'ai bien reçu votre courriel
+formal|Thank you for the information.|Je vous remercie de l'information.|je remercie: no accent on the final e.|je vous remercí d' de l'information
+formal|a laptop|un ordinateur portable|In a FIDE letter, avoid "laptop".|mon laptop
+formal|Living at number 15, rue de la Gare, ...|Résidant au 15, rue de la Gare, ...|Résidant = present participle of résider (formal for j'habite).|
+formal|My flat is in the Secteur Nord.|Mon logement se situe dans le Secteur Nord.|se situer = to be located.|
+formal|Electricity is absolutely essential to me.|L'électricité m'est absolument indispensable.||
+formal|which forces me to keep it plugged in all the time|ce qui m'oblige à le maintenir constamment branché|obliger à + infinitive.|
+formal|Therefore, I'm contacting you to ask whether it would be possible to...|Par conséquent, je me permets de vous contacter pour savoir s'il serait possible de...|Par conséquent = therefore.|
+formal|to provide a temporary workspace with electricity|mettre à disposition un espace de travail temporaire alimenté en électricité|mettre à disposition = to make available.|
+formal|or whether you have another option to offer me|ou si vous avez une autre alternative à me proposer||
+formal|Is there a room or an office with electricity near my home?|Est-ce qu'il y a un local ou un bureau avec de l'électricité près de chez moi ?|un local = a room, premises (Swiss and French).|
+formal|My computer's battery is broken.|La batterie de mon ordinateur est cassée.||
+formal|I can't work without electricity.|Je ne peux pas travailler sans électricité.|sans + noun, no article.|
+formal|Thank you very much for your help.|Merci beaucoup pour votre aide.||
+close|Thanking you for your understanding, yours faithfully (very formal)|En vous remerciant par avance pour votre compréhension, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.|One sentence. Don't mix it with "mes meilleures salutations".|
+close|Looking forward to your reply, (formal)|Dans l'attente de votre réponse,|attente (t, not d) and votre, not vous.|Dans l'attende de vous réponse
+close|Don't mix two closings|Meilleures salutations, / Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.|Pick one. "mes meilleures salutations" goes after "je vous adresse".|mes meilleures salutations (mes salutations distinguées)
+spell|electricity|l'électricité|Two é: é-lectrici-té.|electricitè
+spell|a connection|une connexion|x in French, not ct. Feminine.|connections
+spell|to give|donner|Two n.|doner
+spell|waiting (looking forward)|l'attente|t, not d. Italian attesa.|l'attende

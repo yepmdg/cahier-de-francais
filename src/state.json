@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-09",
+ "last_run": "2026-11-10",
  "artifact_url": "https://claude.ai/artifact/J77jNZKadJFU8JLonWwMBz",
  "classroom_url": "https://classroom.google.com/u/2/w/NjcxMTQzNjE5NTI3/t/all",
  "classroom": {
@@ -18,7 +18,7 @@
    ]
   },
   "LIRE ET ÉCRIRE": {
-   "modified": "5 nov",
+   "modified": "9 nov",
    "files": [
     "FIDE A1-A2_LIRE ET ÉCRIRE_tâche 1.docx",
     "FIDE A1-A2_LIRE ET ÉCRIRE_tâche 2.docx",
@@ -29,7 +29,7 @@
     "FIDE A2-B1_LIRE ET ÉCRIRE_tâche 12_corrigé.docx",
     "FIDE A2-B1_LIRE ET ÉCRIRE_tâche 12_version blanche_corrigé.png",
     "FIDE A2-B1_LIRE ET ÉCRIRE_05112026_tâche & corrigé.docx",
-    "FIDE A2-B1_LIRE ET ÉCRIRE_09112026_tâche.docx"
+    "FIDE A2-B1_LIRE ET ÉCRIRE_09112026_tâche & corrigé.docx"
    ]
   },
   "Communication": {
@@ -184,8 +184,8 @@
    "size": 18175
   },
   "10/FIDE A2-B1_LIRE ET ÉCRIRE_09112026_tâche.docx": {
-   "mtime": 1794216814,
-   "size": 17283
+   "mtime": 1794247085,
+   "size": 19052
   }
  },
  "notes": [
@@ -200,6 +200,7 @@
   "05.11.26: fr folder unchanged. Classroom not checked (Claude in Chrome not connected); check classwork and Stream on the next run. Still pending: teacher's corrigé of the régie e-mail.",
   "06.11.26: régie draft saved again 05.11 10:03 (Pourriez-vous me proposer, 'que vous avez proposes', 'suivants', 'Dans l'attente d'un retour de votre part'); restaurant picture got class notes. Classroom (both 'Ultima modifica: Ieri' = 5 nov): teacher's régie corrigé (simple + formal) now the letter models; restaurant dialogue corrigé; new shopping role play (Faire des achats, 09.11) and new writing task for 09.11 (power cut, Service des Énergies, teleworking). Added 36 cards, 9 exercises, 3 tense sentences. Stream: no new posts. Pending: Andrea's e-mail for the 09.11 power-cut task and the shopping role play (no text by him yet).",
   "09.11.26: fr folder unchanged; Classroom classwork unchanged (PARLER and LIRE ET ÉCRIRE still 5 nov) and Stream has no new posts. No rebuild. Still pending: Andrea's e-mail for the 09.11 power-cut task and the shopping role play.",
-  "09.11.26: folder 10 = teacher's corrected régie task, new task power cut 24.11 (no answer from Andrea yet), shopping picture story."
+  "09.11.26: folder 10 = teacher's corrected régie task, new task power cut 24.11 (no answer from Andrea yet), shopping picture story.",
+  "10.11.26: Andrea wrote the power-cut e-mail (folder 10, saved 09.11 18:58) with struck-out self-corrections; mistakes: remercí, 'J'habite en 1 R rue de L la Gare', electricitè, 'du connections WIFI', 'Est-ce que pourriez vous moi doner', 'vous savez si existe', l'attende de vous réponse, mixed closings, laptop. Classroom LIRE ET ÉCRIRE 'Ultima modifica: Ieri' (9 nov): teacher's corrigé (A2 + B1) of the 09.11 task replaced the power-cut model; added 'Your power-cut e-mail, corrected'. Added 27 cards, 9 exercises, 3 tense sentences. Stream: no new posts. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet."
  ]
 }

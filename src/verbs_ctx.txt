@@ -40,3 +40,6 @@ cond|être|Il ___ possible de changer la date ?|serait
 cond|être|Je ___ disponible le jeudi 19 novembre à partir de 14 h.|serais
 pc|choisir|Avez-vous ___ vos plats principaux ?|choisi
 imp|être|Merci, c'___ délicieux !|était
+pres|avoir|Est-ce qu'il y ___ un bureau avec de l'électricité près de chez moi ?|a
+cond|être|Serait-il possible de mettre à disposition un espace de travail ? Oui, ce ___ possible.|serait
+cond|pouvoir|Savez-vous s'il existe un espace de coworking où je ___ travailler ?|pourrais
