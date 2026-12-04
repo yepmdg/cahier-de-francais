@@ -631,3 +631,25 @@ spell|electricity|l'électricité|Two é: é-lectrici-té.|electricitè
 spell|a connection|une connexion|x in French, not ct. Feminine.|connections
 spell|to give|donner|Two n.|doner
 spell|waiting (looking forward)|l'attente|t, not d. Italian attesa.|l'attende
+listen|How long can the parents stay?|Combien de temps les parents peuvent-ils rester ?|combien de temps = how long. Official A1 Comprendre question 2.|
+listen|What do the children have to do?|Que doivent faire les enfants ?|doivent = they must (devoir).|
+listen|What does the teacher give the parents?|Qu'est-ce que l'enseignant donne aux parents ?|à + les = aux.|
+listen|How much do the parents have to pay?|Combien les parents doivent-ils payer ?||
+listen|the first day of school after the summer|la rentrée (des classes)||
+listen|How many Saturdays a month do you have to work?|Combien de samedis par mois faut-il travailler ?|il faut + infinitive = you have to.|
+listen|How can she apply?|Comment peut-elle postuler ?|postuler = to apply. Swiss: une postulation.|
+listen|a job advert|une annonce d'emploi||
+listen|a job interview|un entretien d'embauche|l'embauche = hiring.|
+listen|What time is the interview?|À quelle heure a lieu l'entretien ?|avoir lieu = to take place. Keep the accent on À.|
+listen|Where is the interview?|Où a lieu l'entretien ?|où (where) has an accent; ou (or) has none.|
+listen|What must she wear for the interview?|Que doit-elle mettre pour l'entretien ?|mettre un vêtement = to put on, to wear.|
+listen|Who can buy a day pass?|Qui peut acheter une carte journalière ?|journalière: è. Sold by the commune.|
+listen|the residents of the commune|les habitants de la commune|Official answer to B1 question 13.|
+listen|You normally book it on the website.|On la réserve normalement sur le site internet.||
+listen|He must collect his card before 20 April.|Il doit retirer sa carte avant le 20 avril.|retirer = to collect (also to withdraw money).|
+listen|the CFF ticket counter|le guichet des CFF|CFF = Swiss railways.|
+listen|the travel dates and the return date|les dates du voyage et la date de retour|What Giovanni must tell the employee.|
+listen|a reduction for the journeys in Switzerland|une réduction pour les trajets en Suisse|le trajet = one journey, one leg.|
+listen|a refund if he is ill or has an accident|un remboursement en cas de maladie ou d'accident|en cas de + noun = in case of.|
+listen|Can I hear it again, please?|Est-ce que je peux l'écouter encore une fois, s'il vous plaît ?|In Comprendre each recording can be played twice.|
+listen|You point to the picture that answers the question.|Vous montrez l'image qui répond à la question.|A1 and A2: choose a, b or c. B1: answer out loud.|

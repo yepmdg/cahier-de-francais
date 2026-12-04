@@ -43,3 +43,6 @@ imp|être|Merci, c'___ délicieux !|était
 pres|avoir|Est-ce qu'il y ___ un bureau avec de l'électricité près de chez moi ?|a
 cond|être|Serait-il possible de mettre à disposition un espace de travail ? Oui, ce ___ possible.|serait
 cond|pouvoir|Savez-vous s'il existe un espace de coworking où je ___ travailler ?|pourrais
+pres|devoir|Que ___ faire les enfants le jour de la rentrée ?|doivent
+pres|pouvoir|Qui ___ acheter une carte journalière ?|peut
+pc|lire|Madame Tosic ___ une annonce pour un emploi.|a lu

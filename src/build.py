@@ -17,6 +17,7 @@ CATS = [
     {"id": "phone", "name": "Phone call", "desc": "FIDE speaking task 2: calling to cancel or move an appointment."},
     {"id": "talk", "name": "Discussion", "desc": "FIDE speaking task 3: habits, preferences, past experiences and how to do things."},
     {"id": "work", "name": "Work and courses", "desc": "FIDE A2-B1 reading: unemployment (ORP), job search and French course ads."},
+    {"id": "listen", "name": "Listening (Comprendre)", "desc": "FIDE Comprendre: the question words and answers from the official listening samples."},
     {"id": "speak", "name": "Speaking starters", "desc": "Ready-made openings for the FIDE speaking tasks: opinions, habits, agreeing, asking to repeat."},
     {"id": "oral", "name": "Oral exam words", "desc": "Vocabulary from 32 FIDE oral exam situations (official samples and practice situations)."},
     {"id": "fhome", "name": "Housing", "desc": "FIDE situations: renting a flat, the régie, problems in the building."},
@@ -218,7 +219,7 @@ for st in ORAL["situations"]:
 ids = {k["id"] for k in CATS}
 assert all(c["c"] in ids for c in cards), [c for c in cards if c["c"] not in ids]
 SETMAP = {"poss": "poss", "accents": "spell", "verbs": "verbs", "formal": "formal", "invite": "invite",
-          "phone": "phone", "grammar": "grammar", "numbers": "numbers"}
+          "phone": "phone", "grammar": "grammar", "numbers": "numbers", "listen": "listen"}
 ex = []
 for line in open(os.path.join(HERE, "exercises.txt"), encoding="utf-8"):
     line = line.rstrip("\n")

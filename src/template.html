@@ -590,7 +590,7 @@ function rebuild(shuffle) {
 }
 const GROUPS = [
   ['Letters and e-mails', ['open', 'formal', 'close', 'invite']],
-  ['Speaking', ['oral', 'speak', 'talk', 'phone', 'image', 'polite']],
+  ['Speaking', ['oral', 'speak', 'talk', 'phone', 'image', 'polite', 'listen']],
   ['Everyday FIDE words', ['fhome', 'fhealth', 'fadmin', 'ftrans', 'fschool', 'work', 'shop', 'fswiss']],
   ['Grammar and spelling', ['poss', 'spell', 'grammar', 'verbs', 'tenses', 'numbers', 'flink']],
 ];
@@ -746,6 +746,7 @@ document.addEventListener('keydown', e => {
 if (!CATS.some(k => k.id === state.cat) && state.cat !== 'all') state.cat = 'open';
 // rules: a short explanation for every exercise, correction and card
 const TOPIC_RULE = {
+  listen: "In Comprendre, first catch the question word: combien (how many), quand / à quelle heure (when), où (where), comment (how), qui (who), que (what).",
   open: "Opening: formal = Madame, / Monsieur, / Madame, Monsieur, (comma, then a capital on the next line). Informal = Salut + name, or Cher (man) / Chère (woman) + name.",
   formal: "Formal letters use vous all the way: votre, vos, je vous remercie. For requests use the polite conditional: pourriez-vous, serait-il possible de.",
   close: "Closing: formal = Meilleures salutations / Cordiales salutations / Salutations distinguées, then first name and surname. Informal = À bientôt, Bises, then first name only.",

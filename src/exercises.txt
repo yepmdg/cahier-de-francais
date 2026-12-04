@@ -198,3 +198,11 @@ formal|Dans l'___ de votre réponse, je vous prie d'agréer mes salutations dist
 formal|___ conséquent, je me permets de vous contacter.|Par|therefore
 formal|La batterie ne fonctionne plus, ce qui m'___ à le maintenir branché.|oblige|forces
 accents|Je vous ___ de l'information.|remercie|thank, no accent
+listen|À quelle heure a ___ l'entretien ?|lieu|takes place
+listen|___ a lieu l'entretien ?|Où|where, accent
+listen|Combien de samedis par mois ___-il travailler ?|faut|you have to
+listen|Giovanni peut recevoir un remboursement en ___ de maladie.|cas|in case of
+listen|Mario doit ___ sa carte journalière avant le 20 avril.|retirer|collect
+listen|Giovanni achète un billet au ___ des CFF.|guichet|counter
+listen|Comment Madame Tosic peut-elle ___ ?|postuler|apply
+accents|Qui peut acheter une carte ___ ?|journalière|day pass, è
