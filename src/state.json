@@ -216,6 +216,33 @@
   "01.12.26: fr folder unchanged; Classroom classwork unchanged (PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts. No rebuild. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
   "02.12.26: fr folder unchanged; Classroom classwork unchanged (PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts. No rebuild. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
   "03.12.26: fr folder unchanged; Classroom classwork unchanged (PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts. No rebuild. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
-  "04.12.26: fr folder unchanged. Classroom: new material COMPRENDRE (published 3 dic) with the official FIDE listening samples A1-A2 and A2-B1 (school rentrée, job advert and interview, CFF ticket, commune day pass, with solutions). Added a new category 'listen' (Listening, Comprendre) with 22 cards, 8 exercises, 3 tense sentences. Stream: only the COMPRENDRE post. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet."
- ]
+  "04.12.26: fr folder unchanged. Classroom: new material COMPRENDRE (published 3 dic) with the official FIDE listening samples A1-A2 and A2-B1 (school rentrée, job advert and interview, CFF ticket, commune day pass, with solutions). Added a new category 'listen' (Listening, Comprendre) with 22 cards, 8 exercises, 3 tense sentences. Stream: only the COMPRENDRE post. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
+  "04.12.26: new 'Small words' group (Prepositions, Adverbs, Conjunctions: 146 cards, 77 fill-ins) built locally; DONE: published, APK built and pushed on 04.12.26 (second run). New source: teacher chat screenshots in ~/Desktop/Screenshots (OCR with src/ocr); DONE: backfilled on 04.12.26 (17 teacher-chat screenshots found: 10.09, 01.10, 08.10, 09.11 x7, 03.12 x5).",
+  "04.12.26 (second run): fr folder and Classroom (classwork + Stream) unchanged. Teacher chat backfill 01.08 to 03.12.26: 19 screenshots read (8 duplicate or skipped), added 25 cards, 8 fill-ins, 2 tense sentences; Andrea's chat mistakes: boir e manger qua, éteidre, une coupeure, va lui aider, va demender, ça coute. Published, APK and release v2026.12.04. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet."
+ ],
+ "screenshots": {
+  "folder": "~/Desktop/Screenshots",
+  "checked_until": "2026-12-03 19.03.28",
+  "used": {
+   "Screenshot 2026-09-10 at 10.03.41.png": "added 2 cards (invitation reply steps, boir e manger qua)",
+   "Screenshot 2026-09-10 at 10.06.22.png": "duplicate",
+   "Screenshot 2026-09-17 at 11.19.51.png": "not French (screen share of a grammar book page)",
+   "Screenshot 2026-10-01 at 09.59.48.png": "added 4 cards",
+   "Screenshot 2026-10-08 at 15.15.37.png": "skipped (YouTube channel tips)",
+   "Screenshot 2026-10-08 at 15.15.58.png": "duplicate",
+   "Screenshot 2026-10-08 at 15.16.44.png": "skipped (YouTube channel tips)",
+   "Screenshot 2026-11-09 at 18.42.53.png": "added 2 cards (au fur et à mesure already a card, note added)",
+   "Screenshot 2026-11-09 at 18.54.26.png": "added 3 cards (éteidre, il y a / il y aura, coupeure)",
+   "Screenshot 2026-11-09 at 19.16.32.png": "added 3 cards (l'aider, lui proposer, COD)",
+   "Screenshot 2026-11-09 at 19.24.09.png": "added 2 cards (la lui donne, demender / coute)",
+   "Screenshot 2026-11-09 at 19.27.15.png": "duplicate (comment puis-je vous aider already a card)",
+   "Screenshot 2026-11-09 at 19.33.38.png": "added 1 card",
+   "Screenshot 2026-11-09 at 19.39.08.png": "added 2 cards (manche, en laine)",
+   "Screenshot 2026-12-03 at 18.16.04.png": "added 2 cards (physiothérapeute, DST / DM)",
+   "Screenshot 2026-12-03 at 18.19.45.png": "added 1 card (épuisé)",
+   "Screenshot 2026-12-03 at 18.41.08.png": "par, soit ... soit, à mi-temps already cards; notes added, 1 fill-in",
+   "Screenshot 2026-12-03 at 19.00.06.png": "added 2 cards (remplir / joindre, le 16 juin)",
+   "Screenshot 2026-12-03 at 19.03.28.png": "added 1 card (gants, essai)"
+  }
+ }
 }

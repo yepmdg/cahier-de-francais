@@ -592,7 +592,8 @@ const GROUPS = [
   ['Letters and e-mails', ['open', 'formal', 'close', 'invite']],
   ['Speaking', ['oral', 'speak', 'talk', 'phone', 'image', 'polite', 'listen']],
   ['Everyday FIDE words', ['fhome', 'fhealth', 'fadmin', 'ftrans', 'fschool', 'work', 'shop', 'fswiss']],
-  ['Grammar and spelling', ['poss', 'spell', 'grammar', 'verbs', 'tenses', 'numbers', 'flink']],
+  ['Grammar and spelling', ['poss', 'spell', 'grammar', 'verbs', 'tenses', 'numbers']],
+  ['Small words', ['prep', 'adv', 'conj', 'flink']],
 ];
 function groupedChips(chipFor) {
   const used = new Set(GROUPS.flatMap(g => g[1]));
@@ -765,6 +766,9 @@ const TOPIC_RULE = {
   flink: "Linking words make a text clear: d'abord, ensuite, enfin; mais, cependant; donc; parce que / car.",
   fswiss: "Swiss words are accepted in the FIDE test: septante, nonante, natel, dîner (lunch), souper (dinner).",
   work: "Job and course vocabulary: s'annoncer auprès de l'ORP, mettre à jour son CV, une postulation, un cours en présentiel.",
+  prep: "Places: à + city, en + feminine country, au / aux + masculine / plural country, chez + person, au / à la + place. Time: depuis (still going on), pendant (finished), il y a (ago), dans (in the future). de + le = du, de + les = des.",
+  adv: "bon / meilleur describe a noun, bien / mieux describe a verb. très + adjective, beaucoup + verb. In the passé composé, short adverbs go between avoir / être and the participle: j'ai bien compris.",
+  conj: "parce que / car + a verb, à cause de + a noun. que is never dropped (je pense qu'il vient). si + présent then futur, si + imparfait then conditionnel; si il becomes s'il.",
   tenses: "Each tense has fixed endings: once you know the stem, the endings are the same for almost every verb.",
 };
 ["oral", "fhome", "fhealth", "fadmin", "ftrans", "fschool"].forEach(k => {

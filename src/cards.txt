@@ -653,3 +653,106 @@ listen|a reduction for the journeys in Switzerland|une réduction pour les traje
 listen|a refund if he is ill or has an accident|un remboursement en cas de maladie ou d'accident|en cas de + noun = in case of.|
 listen|Can I hear it again, please?|Est-ce que je peux l'écouter encore une fois, s'il vous plaît ?|In Comprendre each recording can be played twice.|
 listen|You point to the picture that answers the question.|Vous montrez l'image qui répond à la question.|A1 and A2: choose a, b or c. B1: answer out loud.|
+prep|in or to a city|à Genève / à Lausanne|à + city, always.|
+prep|in / to + feminine country|en Suisse / en Italie / en France|en + feminine country (most end in -e) or a country starting with a vowel.|
+prep|in / to + masculine or plural country|au Portugal / au Canada / aux États-Unis|au = à + le; aux = à + les.|
+prep|at the doctor's / at my friend's place|chez le médecin / chez mon ami|chez only with a person.|
+prep|at the office|au bureau|A place, not a person: à + le / la / l'. Never chez mon bureau.|chez mon beaureau
+prep|at the pharmacy / at school|à la pharmacie / à l'école|A place, not a person: à + le / la / l'.|
+prep|by car / by train / by bus|en voiture / en train / en bus|en = you are inside the vehicle.|
+prep|on foot / by bike|à pied / à vélo|à = you are on top, not inside.|
+prep|from 10 August to 1 September|du 10 août au 1er septembre|du ... au for dates; de ... à for hours: de 9 h à 17 h.|entre le 10 Aôut 2022 et le 1 Septembre 2026
+prep|I have lived in Geneva for two years (still true).|J'habite à Genève depuis deux ans.|depuis + present: it started in the past and still goes on (Italian: da).|
+prep|I lived in Rome for two years (it's over).|J'ai habité à Rome pendant deux ans.|pendant = a finished duration (Italian: per, durante).|durante
+prep|two years ago|il y a deux ans|il y a + time = ago (Italian: due anni fa).|
+prep|in two days (from now)|dans deux jours|dans + time = in the future. en deux jours = it takes two days.|
+prep|in December / in 2026 / in summer|en décembre / en 2026 / en été|But: au printemps.|
+prep|per day / per week / by e-mail / by post|par jour / par semaine / par e-mail / par la poste|par = per, or by (means): une fois par jour.|
+prep|in the street|dans la rue|dans = inside a space.|en route
+prep|on the picture / on the Internet / on TV|sur la photo / sur Internet / à la télé||
+prep|on the left / on the right|à gauche / à droite|à, with an accent; droite with -e.|A droit
+prep|next to the station|à côté de la gare|à côté de + noun: à côté du parc.|
+prep|to phone someone / to answer someone|téléphoner à quelqu'un / répondre à quelqu'un|Verbs with à: je téléphone à Paul, je réponds à votre e-mail.|
+prep|to need / to talk about / to take care of|avoir besoin de / parler de / s'occuper de|Verbs with de: j'ai besoin d'un certificat.|
+prep|to start to / to help to / to think about|commencer à / aider à / penser à|Verbs with à + infinitive: je commence à travailler.|
+prep|to try to / to forget to / to decide to|essayer de / oublier de / décider de|Verbs with de + infinitive: j'ai oublié de payer.|
+prep|I am very happy to have received your e-mail.|Je suis très heureux d'avoir reçu ton courriel.|heureux / content / merci de + infinitive, not pour.|heureuse pour avoir reçu
+prep|about the questions|à propos des questions|de + les = des; de + le = du. Never de les, de le.|À propos de les questionnes
+prep|Is it easy to park?|Est-ce qu'il est facile de se garer ?|il est facile / possible / important de + infinitive.|des problèmes avec garer
+prep|for me|pour moi|After a preposition: moi, toi, lui, elle, nous, vous, eux, elles.|Pour me
+prep|with him / without them|avec lui / sans eux|After a preposition: moi, toi, lui, elle, nous, vous, eux, elles.|
+prep|starting from Monday / from 1 January|à partir de lundi / à partir du 1er janvier||
+prep|a part-time job / a full-time job|un travail à mi-temps / un travail à plein temps|Also: à temps partiel. Teacher chat 03.12.26.|
+prep|before leaving / after eating|avant de partir / après avoir mangé|avant de + infinitive; après + avoir / être + past participle.|
+prep|until Monday / until 6 pm|jusqu'à lundi / jusqu'à 18 h|jusqu'au + masculine noun: jusqu'au 15 juin.|
+adv|good (adjective) / well (adverb)|bon / bien|C'est un bon restaurant. Il parle bien.|
+adv|bad / badly|mauvais / mal|un mauvais film / j'ai mal dormi.|
+adv|better (adjective / adverb)|meilleur / mieux|Ce café est meilleur. Elle va mieux. Never plus bon.|
+adv|very / a lot|très / beaucoup|très + adjective or adverb (très bien); beaucoup with a verb or beaucoup de + noun. Never très beaucoup.|
+adv|I'm very hungry / very thirsty|J'ai très faim. / J'ai très soif.|With avoir faim, soif, peur, froid: très.|
+adv|too much / enough|trop / assez|trop de travail, assez de temps.|
+adv|already / not yet|déjà / pas encore|J'ai déjà fini. Je n'ai pas encore fini.|
+adv|still / always|toujours|toujours = always and also still: il habite toujours à Genève.|
+adv|again / once more|encore / encore une fois|Tu peux répéter encore une fois ?|
+adv|never / no longer|ne ... jamais / ne ... plus|Je ne fume plus. Je ne suis jamais allé à Paris.|
+adv|only (I only have ten francs)|Je n'ai que dix francs.|ne ... que = seulement. It is not a negation.|
+adv|me too / me neither|moi aussi / moi non plus|After a negative sentence: moi non plus.|
+adv|often / sometimes / usually|souvent / parfois / d'habitude|D'habitude, je prends le bus.|
+adv|early / late / soon|tôt / tard / bientôt|en retard = late for an appointment; tard = late in the day.|
+adv|right away / quickly / slowly|tout de suite / vite / lentement||
+adv|really / easily (-ment)|vraiment / facilement|Feminine adjective + -ment: facile → facilement, lente → lentement.|
+adv|obviously / fluently / constantly|évidemment / couramment / constamment|-ent → -emment, -ant → -amment.|
+adv|I ate well. / I have already finished.|J'ai bien mangé. / J'ai déjà fini.|Passé composé: short adverbs go between avoir / être and the participle.|
+adv|here / there / everywhere|ici / là / partout|là with an accent; la without = the.|
+adv|maybe / together|peut-être / ensemble|peut-être: hyphen and ê.|
+adv|at last / in the end|enfin / finalement|enfin = at last, or the last step; finalement = in the end.|
+adv|anyway / all the same|quand même|Merci quand même !|
+adv|little by little / as things come|petit à petit / au fur et à mesure|au fur et à mesure: one after the other, as it happens. Teacher chat 09.11.26.|
+adv|more and more / less and less|de plus en plus / de moins en moins||
+adv|how much? / how? / why?|combien ? / comment ? / pourquoi ?|Space before ?|
+adv|quite good / not bad|pas mal|pas mal = quite good, a compliment.|
+conj|and / or / but|et / ou / mais|ou (or) has no accent; où (where) has one.|
+conj|because (+ verb) / because of (+ noun)|parce que / à cause de|Parce que je suis malade. À cause de la neige.|
+conj|because (in letters)|car|Je ne peux pas venir, car je travaille. car never starts a sentence.|
+conj|why? / because|pourquoi ? / parce que|parce que is two words; before a vowel: parce qu'il.|
+conj|so, therefore|donc|alors is the spoken version.|
+conj|that (I think that he is coming)|Je pense qu'il vient.|que is never dropped like in English. Before a vowel: qu'.|
+conj|when (in the future)|quand / lorsque|Future after quand: Je t'appellerai quand j'arriverai.|
+conj|if + present|Si tu viens, je serai content.|si + présent, then futur. Never si + futur. si il → s'il.|
+conj|if + imparfait|Si j'avais le temps, je viendrais.|si + imparfait, then conditionnel.|
+conj|whether (I don't know if...)|Je ne sais pas s'il vient.|si also means whether. Vous savez s'il existe...?|vous savez si existe
+conj|while (at the same time)|pendant que|Pendant que je travaille, mon fils dort.|
+conj|either ... or|soit ... soit|Soit lundi, soit mardi. Teacher chat 03.12.26.|
+conj|neither ... nor|ne ... ni ... ni|Je ne bois ni café ni thé.|
+conj|since, as (reason)|comme / puisque|Comme il pleut, je reste à la maison. comme goes at the start.|
+conj|however / yet|cependant / pourtant|Il est malade; pourtant, il travaille.|
+conj|whereas|alors que / tandis que|Je travaille le soir, alors que mon mari travaille le matin.|
+conj|otherwise / or else|sinon / ou bien|Dépêche-toi, sinon on rate le train.|
+conj|since (time, + verb)|depuis que|Depuis que j'habite à Genève, je parle français.|
+conj|not only ... but also|non seulement ... mais aussi||
+conj|so that / in order to (same subject)|pour que / pour|Same subject: pour + infinitive (pour compléter mon dossier).|
+invite|Replying to an invitation: the four steps|Tu remercies, tu acceptes, tu dis ce que tu vas apporter et qui va venir avec toi.|Teacher chat 10.09.26. About 100 words.|
+invite|What should I bring to eat and drink?|Qu'est-ce que je dois apporter à boire et à manger ?|Teacher chat 10.09.26. boire ends in e; "and" is et; "what" is quoi.|boir e manger qua
+image|that she hurt herself|qu'elle s'est fait du mal|Teacher chat 01.10.26. se faire mal: passé composé with être; fait does not agree here.|
+image|a screen / in a speech bubble|un écran / dans une bulle|Teacher chat 01.10.26. écran with é.|
+image|a call / she makes a call / she gets a call|un appel / elle fait un appel / elle reçoit un appel|Teacher chat 01.10.26. reçoit: ç before o.|
+image|computer files / binders / a headset|des fichiers / des classeurs / un casque|Teacher chat 01.10.26. un casque = helmet or headset.|
+shop|to deliver / lamps / chandeliers|livrer / des lampes / des lustres|Teacher chat 09.11.26.|
+grammar|I couldn't (I wasn't able to)|je n'ai pas pu|Teacher chat 09.11.26. pouvoir in the passé composé: j'ai pu.|
+fhome|to cut off / to switch off|couper / éteindre|Teacher chat 09.11.26. éteindre: e-i-n before the d.|éteidre
+grammar|there is / there will be|il y a / il y aura|Teacher chat 09.11.26. Future of il y a: il y aura une coupure demain.|il y a (for a future event)
+fhome|a cut (from couper)|une coupure|Teacher chat 09.11.26. couper → une coupure (no e before the r).|une coupeure
+grammar|The saleswoman is going to help her.|La vendeuse va l'aider.|Teacher chat 09.11.26. aider takes a direct object (COD): l'aider, not lui aider.|La vendeuse va lui aider.
+grammar|The saleswoman is going to suggest a dress to her.|La vendeuse va lui proposer une robe.|Teacher chat 09.11.26. proposer quelque chose à quelqu'un → lui (COI).|
+grammar|Direct object pronouns (COD)|me, te, le, la, l', nous, vous, les|Teacher chat 09.11.26. Replace a noun without à: je vois Paul → je le vois.|
+grammar|She takes a dress and gives it to her.|Elle prend une robe et elle la lui donne.|Teacher chat 09.11.26. Order: la (COD) before lui (COI).|
+shop|this dress / she's going to ask / it costs|cette robe / elle va demander / ça coûte|Teacher chat 09.11.26. demander with a; coûte with û.|va demender / ça coute
+shop|It will fit your figure better.|Elle va mieux suivre vos formes. / Elle va mieux suivre votre silhouette.|Teacher chat 09.11.26. mieux = better (adverb).|
+shop|a sleeve / shoes|une manche / des chaussures|Teacher chat 09.11.26. une manche longue, une manche courte.|
+prep|made of wool / cotton / leather|en laine / en coton / en cuir|Teacher chat 09.11.26. en + material: un pull en laine.|
+fhealth|a physiotherapist|un physiothérapeute / un kinésithérapeute (un kiné)|Teacher chat 03.12.26. Switzerland says physiothérapeute, France kinésithérapeute.|
+fschool|a test in class / homework (school)|un DST (devoir sur table) / un DM (devoir maison)|Teacher chat 03.12.26.|
+work|exhausted|épuisé / épuisée|Teacher chat 03.12.26. é at the start and at the end.|
+fadmin|to fill in / to attach (a document)|remplir / joindre|Teacher chat 03.12.26. je joins, il joint; ci-joint = attached.|
+numbers|on 16 June|le 16 juin|Teacher chat 03.12.26. No capital for months; the article le before the date.|
+shop|gloves / a fitting (a try) / shoes|des gants / un essai / des chaussures|Teacher chat 03.12.26. essayer → un essai.|

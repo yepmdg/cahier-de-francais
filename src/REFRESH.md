@@ -49,3 +49,21 @@ Before every push: `git grep -n -E -f src/.private_patterns HEAD` must find noth
 Release with the APK: cp android/out/cahier.apk android/out/cahier-YYYY.MM.DD.apk, then
 gh release create vYYYY.MM.DD android/out/cahier-YYYY.MM.DD.apk --repo yepmdg/cahier-de-francais --title "Cahier YYYY.MM.DD" --notes "..."
 (if a release for today exists, use `gh release upload vYYYY.MM.DD <apk> --clobber`).
+
+## Teacher chat screenshots (~/Desktop/Screenshots)
+During the Zoom lessons the teacher (Paola Scuotto) writes words and corrections in the in-call chat and Andrea takes a screenshot.
+The folder holds thousands of unrelated screenshots, so never open them one by one:
+- OCR: `src/ocr <image>...` (compiled from src/ocr.swift; if missing, `swiftc -O src/ocr.swift -o src/ocr`). Prints `=== path` then the text.
+- Candidates: files named `Screenshot YYYY-MM-DD at HH.MM.SS.png` newer than state.json "screenshots"."checked_until" whose OCR text contains
+  "Scuotto", "Paola" or "In-call messages". Then Read (look at) each candidate to confirm it is the lesson chat and to read the text correctly.
+- Several screenshots of the same chat overlap: take each teacher message once.
+- What to add: each word or phrase she wrote becomes a card (English prompt, correct French, note "Teacher chat DD.MM.YY"); when she
+  corrects Andrea (two versions, or "il y a / il y aura", "une coupeure / une coupure"), put the wrong version in field 5. Grammar notes
+  (e.g. COD me, te, le, la) go to grammar, small words (par, soit ... soit, au fur et à mesure) to prep / adv / conj. Skip names, links and
+  YouTube channel tips. Never copy the image into the repo.
+- Record each processed file in "screenshots"."used" (file name: "added N cards" or "duplicate" or "not French"), then set "checked_until"
+  to the newest screenshot timestamp checked.
+
+## Small words (prep / adv / conj)
+Categories prep, adv, conj (group "Small words" with flink). Cards in cards.txt, fill-ins in exercises.txt with sets prep / adv / conj.
+Add Andrea's mistakes with à / en / chez / de / par / depuis / pendant, bien / bon, très / beaucoup, parce que / car, si, que here.

@@ -46,3 +46,5 @@ cond|pouvoir|Savez-vous s'il existe un espace de coworking où je ___ travailler
 pres|devoir|Que ___ faire les enfants le jour de la rentrée ?|doivent
 pres|pouvoir|Qui ___ acheter une carte journalière ?|peut
 pc|lire|Madame Tosic ___ une annonce pour un emploi.|a lu
+pc|pouvoir|Hier, je n'ai pas ___ venir au cours.|pu
+pres|recevoir|Elle ___ un appel de son assurance.|reçoit

@@ -3,3 +3,4 @@ __pycache__/
 src/_preview.html
 .claude/
 src/.private_patterns
+src/ocr

@@ -30,6 +30,9 @@ CATS = [
     {"id": "poss", "name": "Possessives", "desc": "mon, ton, son, notre, votre, leur: who owns it, and what agrees with what."},
     {"id": "tenses", "name": "Verb tenses", "desc": "Conjugation drills: présent, imparfait, passé composé, conditionnel."},
     {"id": "shop", "name": "Shopping", "desc": "At the market, the shop and the bank."},
+    {"id": "prep", "name": "Prepositions", "desc": "à, en, au, chez, de, par, depuis, pendant, dans: the small words Italian speakers swap most."},
+    {"id": "adv", "name": "Adverbs", "desc": "bien / bon, très / beaucoup, déjà, encore, jamais, plus, -ment, and where they go in the sentence."},
+    {"id": "conj", "name": "Conjunctions", "desc": "parce que / car / à cause de, que, si, quand, pendant que, soit ... soit, ni ... ni."},
 ]
 
 LETTERS = [
@@ -219,7 +222,8 @@ for st in ORAL["situations"]:
 ids = {k["id"] for k in CATS}
 assert all(c["c"] in ids for c in cards), [c for c in cards if c["c"] not in ids]
 SETMAP = {"poss": "poss", "accents": "spell", "verbs": "verbs", "formal": "formal", "invite": "invite",
-          "phone": "phone", "grammar": "grammar", "numbers": "numbers", "listen": "listen"}
+          "phone": "phone", "grammar": "grammar", "numbers": "numbers", "listen": "listen",
+          "prep": "prep", "adv": "adv", "conj": "conj"}
 ex = []
 for line in open(os.path.join(HERE, "exercises.txt"), encoding="utf-8"):
     line = line.rstrip("\n")
