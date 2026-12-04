@@ -206,88 +206,170 @@ listen|Mario doit ___ sa carte journalière avant le 20 avril.|retirer|collect
 listen|Giovanni achète un billet au ___ des CFF.|guichet|counter
 listen|Comment Madame Tosic peut-elle ___ ?|postuler|apply
 accents|Qui peut acheter une carte ___ ?|journalière|day pass, è
-prep|J'habite ___ Genève.|à|city
-prep|Je travaille ___ Suisse.|en|feminine country
-prep|Mes parents vivent ___ Portugal.|au|masculine country
-prep|Elle part ___ États-Unis.|aux|plural country
-prep|Demain, je vais ___ médecin.|chez le|a person
-prep|Toute la journée, je dois travailler ___ bureau.|au|a place, not a person
-prep|Je vais au travail ___ voiture.|en|inside the vehicle
-prep|Je vais à la gare ___ pied.|à|on foot
-prep|J'ai travaillé chez Expedia du 10 août ___ 1er septembre.|au|du ... au
-prep|Le magasin est ouvert ___ 9 h à 18 h.|de|from (hours)
-prep|J'apprends le français ___ un an.|depuis|still going on
-prep|J'ai habité à Rome ___ deux ans.|pendant|finished duration
-prep|Je suis arrivé en Suisse ___ trois ans.|il y a|ago
-prep|Le cours commence ___ deux semaines.|dans|in the future
-prep|Mon anniversaire est ___ décembre.|en|month
-prep|Je prends ce médicament deux fois ___ jour.|par|per
-prep|Je vous envoie le document ___ e-mail.|par|by (means)
-prep|La pharmacie est à côté ___ gare.|de la|à côté de + la
-prep|Je téléphone ___ ma mère tous les dimanches.|à|téléphoner à
-prep|J'ai besoin ___ certificat de travail.|d'un|avoir besoin de
-prep|J'ai oublié ___ payer la facture.|de|oublier de
-prep|Il commence ___ pleuvoir.|à|commencer à
-prep|Je suis très content ___ avoir reçu ton message.|d'|content de + infinitive
-prep|À propos ___ questions que tu as, je peux t'aider.|des|de + les
-prep|Est-ce qu'il est facile ___ se garer ?|de|il est facile de
-prep|Tu viens avec ___ ?|moi|with me
-prep|Je cherche un travail ___ mi-temps.|à|part-time
-prep|___ partir de lundi, le bureau est fermé.|À|starting from
-prep|Avant ___ partir, je ferme la fenêtre.|de|avant de + infinitive
-prep|Sur l'image, une femme marche ___ la rue.|dans|in the street
-prep|Le bureau est fermé jusqu'___ 15 juin.|au|until + le
-adv|C'est un très ___ restaurant.|bon|good (adjective)
-adv|Tu parles très ___ français !|bien|well (adverb)
-adv|Ce gâteau est ___ que l'autre.|meilleur|better (adjective)
-adv|Ma fille était malade, mais aujourd'hui elle va ___.|mieux|better (adverb)
-adv|J'ai ___ dormi cette nuit, je suis fatigué.|mal|badly
-adv|Il travaille ___.|beaucoup|a lot (with a verb)
-adv|J'ai ___ faim.|très|very (avoir faim)
-adv|Il y a ___ de monde ici, partons.|trop|too many
-adv|Tu as ___ fini ? Oui, c'est fait.|déjà|already
-adv|Non, je n'ai pas ___ fini.|encore|not yet
-adv|Je ne fume ___.|plus|no longer
-adv|Je ne suis ___ allé à Paris.|jamais|never
-adv|Je n'ai ___ dix francs.|que|only
-adv|Je n'aime pas le café. Moi non ___.|plus|me neither
-adv|J'aime le chocolat. Moi ___ !|aussi|me too
-adv|___, je prends le bus pour aller au travail.|D'habitude;Souvent|usually
-adv|Parlez plus ___, s'il vous plaît.|lentement|slowly
-adv|Il parle ___ l'italien et le français.|couramment|fluently
-adv|J'ai ___ compris, merci.|bien|well (between avoir and participle)
-adv|Venez ___, c'est urgent !|tout de suite;vite|right away
-adv|Il pleut, mais je sors quand ___.|même|anyway
-adv|Je vous envoie les documents au fur et à ___.|mesure|as they come
-adv|___ ! Le bus est arrivé.|Enfin|at last
-adv|Il fait de plus en ___ froid.|plus|more and more
-adv|Je vais ___ venir, je ne suis pas sûr.|peut-être|maybe
-conj|Je reste à la maison ___ je suis malade.|parce que;car|because + verb
-conj|Le train est en retard ___ la neige.|à cause de|because of + noun
-conj|Je ne peux pas venir samedi, ___ je travaille.|car;parce que|because (letter)
-conj|Il est malade, ___ il ne vient pas.|donc;alors|so
-conj|Je pense ___ il a raison.|qu'|that (never dropped)
-conj|Tu veux du thé ___ du café ?|ou|or
-conj|___ tu viens, je serai content.|Si|if + present
-conj|Si j'avais le temps, je ___ avec vous.|viendrais|si + imparfait, then conditionnel
-conj|Je ne sais pas ___ il vient ce soir.|s'|whether: si + il
-conj|Vous savez ___ existe un horaire pour les travaux ?|s'il|whether there is
-conj|___ je travaille, mon fils fait ses devoirs.|Pendant que|while
-conj|Je vous réponds ___ que possible.|dès|as soon as
-conj|Je peux venir soit lundi, ___ mardi.|soit|either ... or
-conj|Je ne bois ___ café ni thé.|ni|neither ... nor
-conj|___ il pleut, on reste à la maison.|Comme;Puisque|since (reason)
-conj|Il est fatigué; ___, il continue à travailler.|pourtant;cependant|however
-conj|Je t'appelle ___ j'arrive à la gare.|quand;dès que|when
-conj|Dépêche-toi, ___ on va rater le train.|sinon|otherwise
-conj|___ j'habite à Genève, je parle français tous les jours.|Depuis que|since (time)
-conj|Pourquoi tu ne viens pas ? ___ je suis fatigué.|Parce que|because (answer)
-conj|Je travaille le soir, ___ mon mari travaille le matin.|alors que;tandis que|whereas
+small|J'habite ___ Genève.|à|city
+small|Je travaille ___ Suisse.|en|feminine country
+small|Mes parents vivent ___ Portugal.|au|masculine country
+small|Elle part ___ États-Unis.|aux|plural country
+small|Demain, je vais ___ médecin.|chez le|a person
+small|Toute la journée, je dois travailler ___ bureau.|au|a place, not a person
+small|Je vais au travail ___ voiture.|en|inside the vehicle
+small|Je vais à la gare ___ pied.|à|on foot
+small|J'ai travaillé chez Expedia du 10 août ___ 1er septembre.|au|du ... au
+small|Le magasin est ouvert ___ 9 h à 18 h.|de|from (hours)
+small|J'apprends le français ___ un an.|depuis|still going on
+small|J'ai habité à Rome ___ deux ans.|pendant|finished duration
+small|Je suis arrivé en Suisse ___ trois ans.|il y a|ago
+small|Le cours commence ___ deux semaines.|dans|in the future
+small|Mon anniversaire est ___ décembre.|en|month
+small|Je prends ce médicament deux fois ___ jour.|par|per
+small|Je vous envoie le document ___ e-mail.|par|by (means)
+small|La pharmacie est à côté ___ gare.|de la|à côté de + la
+small|Je téléphone ___ ma mère tous les dimanches.|à|téléphoner à
+small|J'ai besoin ___ certificat de travail.|d'un|avoir besoin de
+small|J'ai oublié ___ payer la facture.|de|oublier de
+small|Il commence ___ pleuvoir.|à|commencer à
+small|Je suis très content ___ avoir reçu ton message.|d'|content de + infinitive
+small|À propos ___ questions que tu as, je peux t'aider.|des|de + les
+small|Est-ce qu'il est facile ___ se garer ?|de|il est facile de
+small|Tu viens avec ___ ?|moi|with me
+small|Je cherche un travail ___ mi-temps.|à|part-time
+small|___ partir de lundi, le bureau est fermé.|À|starting from
+small|Avant ___ partir, je ferme la fenêtre.|de|avant de + infinitive
+small|Sur l'image, une femme marche ___ la rue.|dans|in the street
+small|Le bureau est fermé jusqu'___ 15 juin.|au|until + le
+small|C'est un très ___ restaurant.|bon|good (adjective)
+small|Tu parles très ___ français !|bien|well (adverb)
+small|Ce gâteau est ___ que l'autre.|meilleur|better (adjective)
+small|Ma fille était malade, mais aujourd'hui elle va ___.|mieux|better (adverb)
+small|J'ai ___ dormi cette nuit, je suis fatigué.|mal|badly
+small|Il travaille ___.|beaucoup|a lot (with a verb)
+small|J'ai ___ faim.|très|very (avoir faim)
+small|Il y a ___ de monde ici, partons.|trop|too many
+small|Tu as ___ fini ? Oui, c'est fait.|déjà|already
+small|Non, je n'ai pas ___ fini.|encore|not yet
+small|Je ne fume ___.|plus|no longer
+small|Je ne suis ___ allé à Paris.|jamais|never
+small|Je n'ai ___ dix francs.|que|only
+small|Je n'aime pas le café. Moi non ___.|plus|me neither
+small|J'aime le chocolat. Moi ___ !|aussi|me too
+small|___, je prends le bus pour aller au travail.|D'habitude;Souvent|usually
+small|Parlez plus ___, s'il vous plaît.|lentement|slowly
+small|Il parle ___ l'italien et le français.|couramment|fluently
+small|J'ai ___ compris, merci.|bien|well (between avoir and participle)
+small|Venez ___, c'est urgent !|tout de suite;vite|right away
+small|Il pleut, mais je sors quand ___.|même|anyway
+small|Je vous envoie les documents au fur et à ___.|mesure|as they come
+small|___ ! Le bus est arrivé.|Enfin|at last
+small|Il fait de plus en ___ froid.|plus|more and more
+small|Je vais ___ venir, je ne suis pas sûr.|peut-être|maybe
+small|Je reste à la maison ___ je suis malade.|parce que;car|because + verb
+small|Le train est en retard ___ la neige.|à cause de|because of + noun
+small|Je ne peux pas venir samedi, ___ je travaille.|car;parce que|because (letter)
+small|Il est malade, ___ il ne vient pas.|donc;alors|so
+small|Je pense ___ il a raison.|qu'|that (never dropped)
+small|Tu veux du thé ___ du café ?|ou|or
+small|___ tu viens, je serai content.|Si|if + present
+small|Si j'avais le temps, je ___ avec vous.|viendrais|si + imparfait, then conditionnel
+small|Je ne sais pas ___ il vient ce soir.|s'|whether: si + il
+small|Vous savez ___ existe un horaire pour les travaux ?|s'il|whether there is
+small|___ je travaille, mon fils fait ses devoirs.|Pendant que|while
+small|Je vous réponds ___ que possible.|dès|as soon as
+small|Je peux venir soit lundi, ___ mardi.|soit|either ... or
+small|Je ne bois ___ café ni thé.|ni|neither ... nor
+small|___ il pleut, on reste à la maison.|Comme;Puisque|since (reason)
+small|Il est fatigué; ___, il continue à travailler.|pourtant;cependant|however
+small|Je t'appelle ___ j'arrive à la gare.|quand;dès que|when
+small|Dépêche-toi, ___ on va rater le train.|sinon|otherwise
+small|___ j'habite à Genève, je parle français tous les jours.|Depuis que|since (time)
+small|Pourquoi tu ne viens pas ? ___ je suis fatigué.|Parce que|because (answer)
+small|Je travaille le soir, ___ mon mari travaille le matin.|alors que;tandis que|whereas
 invite|Qu'est-ce que je dois apporter à ___ et à manger ?|boire|to drink (Teacher chat 10.09.26)
 grammar|La vendeuse va ___ aider.|l'|aider + direct object
 grammar|Elle prend une robe et elle la ___ donne.|lui|to her (COI)
 grammar|Demain, il y ___ une coupure d'électricité.|aura|future of il y a
 accents|Après le travail, je suis ___. (exhausted)|épuisé|é twice
 accents|Il faut ___ la lumière avant de partir. (switch off)|éteindre|e-i-n before d
-prep|J'ai acheté un pull ___ laine.|en|material
-prep|Je prends le train deux fois ___ semaine.|par|per week (Teacher chat 03.12.26)
+small|J'ai acheté un pull ___ laine.|en|material
+small|Je prends le train deux fois ___ semaine.|par|per week (Teacher chat 03.12.26)
+small|Je pense souvent ___ mes parents.|à|penser à
+small|Qu'est-ce que tu penses ___ ce film ?|de|opinion
+small|Je me souviens ___ notre premier cours.|de|se souvenir de
+small|Je m'intéresse ___ l'histoire suisse.|à|s'intéresser à
+small|Il joue ___ foot le samedi.|au|sport
+small|Elle joue ___ piano.|du|instrument
+small|J'ai demandé ___ mon voisin de fermer la porte.|à|demander à quelqu'un
+small|Le médecin m'a conseillé ___ me reposer.|de|conseiller de
+small|J'ai envie ___ une glace.|d'|avoir envie de
+small|Profitez ___ votre séjour !|de|profiter de
+small|Ça dépend ___ temps.|du|dépendre de + le
+small|Je m'habitue ___ la vie à Genève.|à|s'habituer à
+small|J'ai réussi ___ trouver un appartement.|à|réussir à
+small|J'ai arrêté ___ fumer.|de|arrêter de
+small|Je me suis inscrit ___ un cours de français.|à|s'inscrire à
+small|Il se plaint ___ bruit.|du|se plaindre de + le
+small|À Lausanne, je dois changer ___ train.|de|changer de
+small|Elle s'est mariée ___ un Suisse.|avec|se marier avec
+small|J'entre ___ le magasin.|dans|entrer dans
+small|Je descends ___ bus à la gare.|du|descendre de + le
+small|Il ressemble ___ son père.|à|ressembler à
+small|Tu ___ manques beaucoup.|me|manquer à
+small|J'attends ___ bus depuis dix minutes.|le|no preposition
+small|Commençons ___ les présentations.|par|commencer par
+common|Prends ___ quelle chaise, elles sont toutes libres.|n'importe|whatever (qualunque)
+common|Je n'ai ___ idée.|aucune|no idea (nessuna)
+common|Je ne vois ___ dans la salle.|personne|nobody
+common|Je ne comprends ___.|rien|nothing
+common|Je ne trouve mes clés nulle ___.|part|nowhere
+common|Il y a ___ à la porte.|quelqu'un|someone
+common|Je prends le bus ___ jour.|chaque|every
+common|___ le monde est là ?|Tout|everybody
+common|J'ai appelé ___ fois, mais personne ne répond.|plusieurs|several
+common|Vous voulez autre ___ ?|chose|something else
+common|C'est la ___ chose.|même|the same
+common|Ça coûte ___ vingt francs.|environ;à peu près|about
+common|J'ai ___ fini, encore cinq minutes.|presque|almost
+common|Il faut ___ deux photos.|au moins|at least
+common|De toute ___, je ne peux pas venir.|façon|anyway (comunque)
+common|Merci ! De ___.|rien|you're welcome
+common|Ce n'est pas ___, ça arrive.|grave|it doesn't matter
+common|Il vaut ___ partir tôt.|mieux|it's better to
+common|Au ___ de prendre la voiture, je marche.|lieu|instead of
+common|Tout le monde est venu, ___ Marc.|sauf|except
+common|Je l'ai rencontré par ___.|hasard|by chance
+common|Un café ? ___ !|Volontiers|gladly
+common|J'ai ___ de te voir !|hâte|can't wait
+common|Tu as l'___ fatigué.|air|to seem
+common|Fais ___ à la marche !|attention|be careful
+common|Il ___ d'un problème d'électricité.|s'agit|it's about
+common|C'est loin, n'est-ce ___ ?|pas|isn't it?
+common|___ le cours, je prends des notes.|Pendant|during
+common|Je ne suis ___ en retard.|jamais|never
+common|Je prends ___ le train, presque tous les jours.|souvent|often
+pron|Tu vois Paul ? Oui, je ___ vois.|le|COD masculine
+pron|Tu connais Marie ? Oui, je ___ connais.|la|COD feminine
+pron|Tu as les clés ? Oui, je ___ ai.|les|COD plural
+pron|Tu aimes ce film ? Oui, je ___ aime beaucoup.|l'|COD before a vowel
+pron|Tu téléphones à ta mère ? Oui, je ___ téléphone.|lui|COI: to her
+pron|Tu écris à tes amis ? Oui, je ___ écris.|leur|COI: to them
+pron|Tu parles au directeur ? Oui, je ___ parle demain.|lui|COI: to him
+pron|La vendeuse va ___ aider. (the customer)|l'|aider + COD
+pron|J'attends le bus. Je ___ attends depuis dix minutes.|l'|attendre + COD
+pron|Je vais ___ appeler ce soir. (Paul)|l'|before the infinitive
+pron|Tu as vu Marie ? Oui, je l'ai ___.|vue|agreement with COD before avoir
+pron|Tu as fini les exercices ? Non, je ne ___ ai pas finis.|les|negation
+pron|Ne ___ appelle pas après 22 h !|m'|negative imperative
+pron|Appelle-___ demain !|moi|positive imperative
+pron|Le livre ? Donne-___-moi.|le|imperative: verb-COD-COI
+pron|Le livre ? Il me ___ donne demain.|le|me before le
+pron|La robe ? La vendeuse la ___ donne. (to the customer)|lui|la before lui
+pron|Les documents ? Je vous ___ envoie aujourd'hui.|les|vous before les
+pron|Tu vas à Lausanne ? Oui, j'___ vais demain.|y|à + place
+pron|Tu penses à ton examen ? Oui, j'___ pense tous les jours.|y|penser à + thing
+pron|Tu as des enfants ? Oui, j'___ ai deux.|en|quantity
+pron|Tu as besoin de la voiture ? Oui, j'___ ai besoin.|en|avoir besoin de
+pron|Il y a du pain ? Non, il n'y ___ a plus.|en|y before en
+pron|J'ai bien reçu votre e-mail et je vous ___ remercie.|en|remercier de
+pron|Tu viens avec ___ ? (me)|moi|after a preposition
+pron|C'est ___ qui a appelé. (him)|lui|after c'est
+pron|Pourriez-vous ___ donner un autre rendez-vous ?|me|before the infinitive
+pron|Je dîne chez ___ ce soir. (them, masc.)|eux|stressed pronoun

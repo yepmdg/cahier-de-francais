@@ -64,6 +64,10 @@ The folder holds thousands of unrelated screenshots, so never open them one by o
 - Record each processed file in "screenshots"."used" (file name: "added N cards" or "duplicate" or "not French"), then set "checked_until"
   to the newest screenshot timestamp checked.
 
-## Small words (prep / adv / conj)
-Categories prep, adv, conj (group "Small words" with flink). Cards in cards.txt, fill-ins in exercises.txt with sets prep / adv / conj.
-Add Andrea's mistakes with à / en / chez / de / par / depuis / pendant, bien / bon, très / beaucoup, parce que / car, si, que here.
+## Small words group (small / pron / common)
+Group "Small words" in the app = categories small, pron, common plus flink. Cards in cards.txt, fill-ins in exercises.txt with the same set names.
+- small: prepositions, adverbs, conjunctions and verbs with a fixed preposition (penser à, avoir besoin de, s'occuper de, entrer dans).
+- pron: object pronouns: COD le / la / les, COI lui / leur, y, en, stressed moi / toi / eux, double-pronoun order, position, past participle agreement.
+- common: everyday words and phrases (n'importe quel, personne, aucun, chaque, environ, de toute façon, volontiers, tant pis).
+Andrea's mistakes and teacher-chat notes on any of these go here too (field 5 = what he wrote), each with at least one fill-in.
+Never write a whole table as a comma list in field 3: build.py splits comma lists into one card per item. Write a table as a sentence ending with a period.
