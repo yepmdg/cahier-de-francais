@@ -373,3 +373,25 @@ pron|Tu viens avec ___ ? (me)|moi|after a preposition
 pron|C'est ___ qui a appelé. (him)|lui|after c'est
 pron|Pourriez-vous ___ donner un autre rendez-vous ?|me|before the infinitive
 pron|Je dîne chez ___ ce soir. (them, masc.)|eux|stressed pronoun
+formal|Je vous écris pour vous demander ___ est possible de changer de chambre.|s'il|never si est
+formal|Merci d'examiner notre demande dans les meilleurs ___.|délais|formal ASAP
+formal|___ ma réclamation immédiate, il a été impossible de changer de logement.|Malgré|despite
+formal|Ce désagrément ayant ___ une partie de mes vacances, je souhaite un dédommagement.|gâché|spoiled
+formal|Je souhaite obtenir un ___ financier.|dédommagement|compensation
+accents|J'étais très ___ par la chambre. (disappointed)|déçu|ç before u
+accents|On m'a attribué une chambre de catégorie ___.|inférieure|lower
+accents|Les voisins de l'étage ___ font du bruit.|supérieur|upper
+accents|Elle est ___ contre l'hôtel. (angry)|fâchée|â
+accents|J'ai ___ de temps. (enough)|assez|-ez
+small|___ je lisais, mon mari dormait.|Tandis que;Pendant que|while + verb
+small|___ le voyage, j'ai lu trois livres.|Pendant|during + noun
+small|Nous voulons ___ de notre séjour.|profiter|to enjoy
+small|Je voudrais changer ___ chambre.|de|no article
+pron|La chambre bleue ou ___ avec vue sur la mer ?|celle|the one (f)
+pron|Ces hôtels sont chers, mais ___ près de la gare sont moins chers.|ceux|the ones (m pl)
+pron|On ___ a donné une chambre standard.|m'|before avoir
+common|Ça fait longtemps ___ je n'ai pas vu Paul.|que|ça fait ... que
+common|Il me ___ que la chambre est trop petite.|semble;paraît|it seems
+grammar|C'est un ___ hôtel. (old)|vieil|before a vowel
+grammar|Nous avons un ___ appartement. (new)|nouvel|before a vowel
+grammar|Les chambres sont ___ de deux lits. (équiper)|équipées|f pl agreement

@@ -35,6 +35,11 @@ KEY_FORMULAS = [
     "ce qui m'oblige à", "Par conséquent, je me permets de vous contacter pour savoir s'il serait possible de", "mettre à disposition",
     "ou si vous avez une autre alternative à me proposer", "En vous remerciant par avance pour votre compréhension", "je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées",
     "Est-ce qu'il existe une solution", "Merci beaucoup pour votre aide", "J'ai bien lu votre avis", "ou savez-vous s'il existe", "Dans l'attente de votre réponse",
+    "Je vous écris après mon voyage", "Je vous demande un remboursement de la différence de prix", "De retour de mon séjour",
+    "je me permets de vous écrire pour vous exprimer ma profonde déception", "En effet, j'avais réservé", "Or, à mon arrivée",
+    "Malgré ma réclamation immédiate", "Ce désagrément ayant gâché une partie de mes vacances", "je souhaite obtenir un dédommagement financier",
+    "je séjourne actuellement dans", "s'il est possible de", "on m'a attribué", "De plus,", "plus petite que ce qui est indiqué",
+    "Merci d'examiner notre demande dans les meilleurs délais", "afin de pouvoir profiter de notre séjour",
 ]
 
 def mark_keys(text):
@@ -79,6 +84,8 @@ BANK = [
         ["Je vous contacte concernant...", "I'm contacting you about...", "formal"],
         ["Suite à notre conversation téléphonique, ...", "following our phone call", "formal"],
         ["Je vous écris à propos de la coupure d'électricité du...", "I'm writing about the power cut of...", "formal"],
+        ["Je me permets de vous écrire pour vous exprimer ma profonde déception.", "I'm writing to express my deep disappointment (complaint)", "formal"],
+        ["De retour de mon séjour à..., je me permets de vous écrire.", "back from my stay in..., I'm writing to you", "formal"],
         ["Je t'écris parce que...", "I'm writing because...", "informal"],
         ["Je t'écris suite à ton message pour...", "I'm writing following your message to...", "informal"],
         ["Je t'écris pour te donner quelques conseils sur...", "I'm writing to give you some advice about...", "informal"],
@@ -102,6 +109,9 @@ BANK = [
         ["Je me permets de vous contacter pour savoir s'il serait possible de...", "I'm contacting you to ask whether it would be possible to...", "formal"],
         ["Avez-vous une autre alternative à me proposer ?", "do you have another option to offer me?", "formal"],
         ["Est-ce qu'il existe une solution ?", "is there a solution?", "formal"],
+        ["Je souhaite obtenir un dédommagement financier.", "I'd like financial compensation (complaint)", "formal"],
+        ["Je vous demande un remboursement de la différence de prix.", "I ask for a refund of the price difference", "formal"],
+        ["Merci d'examiner notre demande dans les meilleurs délais.", "please look at our request as soon as possible", "formal"],
         ["Qu'est-ce que je peux apporter ?", "what can I bring?", "informal"],
         ["Est-ce que ça pose un problème si... ?", "is it a problem if...?", "informal"],
         ["Sais-tu s'il y a... ?", "do you know if there is...?", "informal"],

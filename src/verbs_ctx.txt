@@ -48,3 +48,6 @@ pres|pouvoir|Qui ___ acheter une carte journalière ?|peut
 pc|lire|Madame Tosic ___ une annonce pour un emploi.|a lu
 pc|pouvoir|Hier, je n'ai pas ___ venir au cours.|pu
 pres|recevoir|Elle ___ un appel de son assurance.|reçoit
+imp|être|À mon arrivée, j'___ très déçu.|étais
+pres|écrire|Je vous ___ pour vous demander un changement de chambre.|écris
+pc|rester|Nous ___ dix jours à Bora Bora.|sommes restés
