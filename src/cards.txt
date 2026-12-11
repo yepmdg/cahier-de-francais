@@ -885,3 +885,23 @@ common|It seems to me that...|Il me semble que... / Il me paraît que...|Teacher
 common|That's kind. / That would be nice.|C'est gentil. / Ça serait bien.|Teacher chat 08.12.26.|
 common|It was very kind (of you).|Cela a été très aimable.|aimable = kind, polite. Teacher chat 08.12.26.|
 common|It's been a long time since... / For 4 years now...|Ça fait longtemps que... / Ça fait 4 ans que...|ça fait + time + que. Teacher chat 08.12.26.|
+image|an overwater bungalow / on stilts|un bungalow sur l'eau / sur pilotis|Oral task 08.12.26 (resort).|
+image|a thatched roof|un toit de paille / de chaume|Oral task 08.12.26 (resort).|
+image|On the left... On the right...|À gauche, il y a... À droite, on voit...|À with a grave accent. Oral task 08.12.26 (resort).|
+image|a standard room with two single beds|une chambre standard avec deux lits séparés|séparés: two é. Opposite: un grand lit. Oral task 08.12.26 (resort).|
+image|the view of the sea / of the pool|la vue sur la mer / sur la piscine|la vue sur = the view of. Oral task 08.12.26 (resort).|
+image|She looks sad and disappointed.|Elle a l'air triste et déçue.|avoir l'air + adjective; déçue with ç and e (she). Oral task 08.12.26 (resort).|
+image|She is resting in the sun.|Elle se repose au soleil.|se reposer, au soleil. Oral task 08.12.26 (resort).|
+image|delighted|ravi(e)|Être ravi(e) = very happy. Oral task 08.12.26 (resort).|
+speak|I booked... / I paid for...|J'ai réservé... / J'ai payé pour...|réservé: two é. Oral task 08.12.26 (resort).|
+speak|There is a mistake.|Il y a une erreur.|une erreur (feminine). Oral task 08.12.26 (resort).|
+speak|This is not what I asked for.|Ce n'est pas ce que j'ai demandé.|ce que = what. Oral task 08.12.26 (resort).|
+speak|I would like to change rooms.|Je voudrais changer de chambre.|changer de + noun without article. Oral task 08.12.26 (resort).|
+speak|It's not normal. / What a pity!|Ce n'est pas normal. / C'est dommage !|Space before ! in French. Oral task 08.12.26 (resort).|
+speak|When is it possible?|Quand est-ce que c'est possible ?|Oral task 08.12.26 (resort).|
+speak|All the bungalows are full tonight.|Ce soir, tous les bungalows sont complets.|complet / complète = full (hotel, train). Oral task 08.12.26 (resort).|
+speak|Is that OK for you?|Ça vous va ?|The receptionist's question. Answer: Oui, ça me va. Oral task 08.12.26 (resort).|
+speak|as compensation|en compensation|On vous offre le dîner ce soir en compensation. Oral task 08.12.26 (resort).|
+speak|What type of accommodation do you prefer on holiday?|Quel type d'hébergement préférez-vous en vacances ?|hébergement with é; préférez: two é. Oral task 08.12.26 (resort).|
+small|starting today, from today|dès aujourd'hui|dès = from (a time), with è. Je voudrais changer de chambre dès aujourd'hui. Oral task 08.12.26 (resort).|
+small|the next day|le lendemain|Le changement est confirmé pour le lendemain à 10h. Oral task 08.12.26 (resort).|

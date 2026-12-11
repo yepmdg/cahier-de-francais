@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-09",
+ "last_run": "2026-12-11",
  "artifact_url": "https://claude.ai/artifact/J77jNZKadJFU8JLonWwMBz",
  "classroom_url": "https://classroom.google.com/u/2/w/NjcxMTQzNjE5NTI3/t/all",
  "classroom": {
@@ -197,6 +197,14 @@
   "11/ecrire exercise.docx": {
    "mtime": 1796751663,
    "size": 16054
+  },
+  "11/arrivée décevante au resort_production orale.docx": {
+   "mtime": 1796747179,
+   "size": 19087
+  },
+  "11/arrivée décevante au resort_production orale.jpeg": {
+   "mtime": 1796751715,
+   "size": 850003
   }
  },
  "notes": [
@@ -225,11 +233,13 @@
   "04.12.26 (second run): fr folder and Classroom (classwork + Stream) unchanged. Teacher chat backfill 01.08 to 03.12.26: 19 screenshots read (8 duplicate or skipped), added 25 cards, 8 fill-ins, 2 tense sentences; Andrea's chat mistakes: boir e manger qua, éteidre, une coupeure, va lui aider, va demender, ça coute. Published, APK and release v2026.12.04. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
   "04.12.26 (third change, manual): merged prep / adv / conj into one category 'small' (Small words) and added verbs with a fixed preposition; new categories 'pron' (Object pronouns: COD, COI, y, en, stressed, order) and 'common' (Everyday words). Now 193 + 30 + 78 cards; 374 handmade fill-ins. Published, APK rebuilt, pushed.",
   "08.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; no new screenshots since 03.12 19.03.28. No rebuild. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
-  "09.12.26: fr folder 11 = Andrea's hotel room complaint e-mail (08.12) with class corrections; mistakes: ecrirer, si est possible, en-ligne / en-linge, vous avez moi donné, website, air condittionée, Moi et ma copine, aussí, mercí, domande, superieur. Teacher chat 08.12 (11 screenshots, 2 duplicates): complaint models (simple + formal, Bora Bora) and words. Added 3 LETTERS models, 45 cards (52 after splits), 22 fill-ins, 3 tense sentences. Classroom classwork and Stream unchanged. Published, APK and release v2026.12.09. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet."
+  "09.12.26: fr folder 11 = Andrea's hotel room complaint e-mail (08.12) with class corrections; mistakes: ecrirer, si est possible, en-ligne / en-linge, vous avez moi donné, website, air condittionée, Moi et ma copine, aussí, mercí, domande, superieur. Teacher chat 08.12 (11 screenshots, 2 duplicates): complaint models (simple + formal, Bora Bora) and words. Added 3 LETTERS models, 45 cards (52 after splits), 22 fill-ins, 3 tense sentences. Classroom classwork and Stream unchanged. Published, APK and release v2026.12.09. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
+  "10.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; 1 new screenshot (09.12 16.19.37) is not the teacher chat. No rebuild. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
+  "11.12.26: fr folder 11 got the teacher's oral sheet 'Arrivée décevante au resort' (docx + two-part picture: overwater bungalow vs standard room; describe, reception role play, discussion). No text by Andrea. Added 20 cards (image, speak, small), 7 fill-ins, 2 tense sentences. Classroom classwork and Stream unchanged. 6 new screenshots (10.12) are not the teacher chat. Published, APK and release v2026.12.11. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet."
  ],
  "screenshots": {
   "folder": "~/Desktop/Screenshots",
-  "checked_until": "2026-12-08 19.17.08",
+  "checked_until": "2026-12-10 16.02.42",
   "used": {
    "Screenshot 2026-09-10 at 10.03.41.png": "added 2 cards (invitation reply steps, boir e manger qua)",
    "Screenshot 2026-09-10 at 10.06.22.png": "duplicate",

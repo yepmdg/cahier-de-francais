@@ -51,3 +51,5 @@ pres|recevoir|Elle ___ un appel de son assurance.|reçoit
 imp|être|À mon arrivée, j'___ très déçu.|étais
 pres|écrire|Je vous ___ pour vous demander un changement de chambre.|écris
 pc|rester|Nous ___ dix jours à Bora Bora.|sommes restés
+pc|choisir|J'___ un bungalow sur pilotis, pas une chambre standard.|ai choisi
+pc|arriver|Nous ___ hier soir au resort.|sommes arrivés

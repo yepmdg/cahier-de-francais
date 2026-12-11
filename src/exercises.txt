@@ -395,3 +395,10 @@ common|Il me ___ que la chambre est trop petite.|semble;paraît|it seems
 grammar|C'est un ___ hôtel. (old)|vieil|before a vowel
 grammar|Nous avons un ___ appartement. (new)|nouvel|before a vowel
 grammar|Les chambres sont ___ de deux lits. (équiper)|équipées|f pl agreement
+accents|___ gauche, il y a un bungalow sur l'eau.|À|grave accent
+accents|J'ai ___ un bungalow sur la plage. (réserver)|réservé|two é
+grammar|Elle a l'air triste et ___. (disappointed)|déçue|ç, feminine
+grammar|Ce n'est pas ___ j'ai demandé.|ce que|what
+small|Je voudrais changer de chambre ___ aujourd'hui.|dès|from (today)
+small|Je voudrais changer ___ chambre.|de|changer de + noun
+common|Nous pouvons vous donner le bungalow demain matin. Ça vous ___ ?|va|is that OK
