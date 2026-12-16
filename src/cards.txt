@@ -905,3 +905,29 @@ speak|as compensation|en compensation|On vous offre le dîner ce soir en compens
 speak|What type of accommodation do you prefer on holiday?|Quel type d'hébergement préférez-vous en vacances ?|hébergement with é; préférez: two é. Oral task 08.12.26 (resort).|
 small|starting today, from today|dès aujourd'hui|dès = from (a time), with è. Je voudrais changer de chambre dès aujourd'hui. Oral task 08.12.26 (resort).|
 small|the next day|le lendemain|Le changement est confirmé pour le lendemain à 10h. Oral task 08.12.26 (resort).|
+formal|Unfortunately I have to move our family party because my brother, who lives abroad, has a flight problem.|Malheureusement, je dois déplacer notre fête de famille, car mon frère, qui habite à l'étranger, a un problème de vol.|famille (-ille), étranger (é), problème (è). Rewrite 14.12.26 (Mrs Chen).|fête de familie car mon frère, qui habite à l'etranger, a un probleme de vol
+formal|Do you have availability on the following Saturdays, 28 August or 4 September, also at 12:00?|Avez-vous de la disponibilité pour les samedis suivants, le 28 août ou le 4 septembre, également à 12h00 ?|disponibilité: two é. à 12h00: à with accent. Rewrite 14.12.26 (Mrs Chen).|de la disponibilite pour les samedis suivants ... également a 12h00
+formal|He won't be able to be there on Saturday 21 August.|Il ne pourra pas être présent le samedi 21 août.|pourra = future of pouvoir. être: ê. présent: é. Rewrite 14.12.26 (Mrs Chen).|
+formal|a problem with his return flight|un problème avec son vol de retour|un vol = a flight. problème: è. Rewrite 14.12.26 (Mrs Chen).|un probleme avec son vol de retour
+formal|I'm very sorry for the inconvenience.|Je suis vraiment désolé pour ce contretemps. / Veuillez excuser ce désagrément.|l'inconvénient = the disadvantage, not an apology word. Rewrite 14.12.26 (Mrs Chen).|Je suis très désolé pour l'inconvénient
+formal|You can contact me directly by phone at ... or by e-mail at this address.|Vous pouvez me contacter directement par téléphone au 079 123 45 67 ou par e-mail à cette adresse.|par téléphone (two é). au + number. adresse: one d. Rewrite 14.12.26 (Mrs Chen).|par telephone
+formal|Looking forward to your reply, I send you my kind regards.|Dans l'attente de votre réponse, je vous adresse mes cordiales salutations.|adresse: one d. salutations. Rewrite 14.12.26 (Mrs Chen).|je vous addresse mes cordiales ssalutiations
+spell|family / a family party|la famille / une fête de famille|-ille, like fille. Italian famiglia. Rewrite 14.12.26 (Mrs Chen).|familie
+spell|abroad|à l'étranger|à: grave accent. étranger: é. Rewrite 14.12.26 (Mrs Chen).|à l'etranger
+spell|the following week|la semaine suivante|suivante: s-u-i, no o (Italian seguente). Rewrite 14.12.26 (Mrs Chen).|la semaine souivante
+spell|availability|la disponibilité|Two é: dis-po-ni-bi-li-té. Rewrite 14.12.26 (Mrs Chen).|disponibilite
+small|also at 12:00|également à 12h00|At + time = à, always with the accent. a without accent = has (il a). Rewrite 14.12.26 (Mrs Chen).|également a 12h00
+small|by phone / by e-mail|par téléphone / par e-mail|par = by (a means). Rewrite 14.12.26 (Mrs Chen).|
+spell|hyphen (-) in an e-mail address|tiret|Spelling an address: anna-rossi = anna tiret rossi. Teacher chat 15.12.26.|
+spell|underscore (_) in an e-mail address|tiret bas|anna_rossi = anna tiret bas rossi. Teacher chat 15.12.26.|
+spell|at (@) in an e-mail address|arobase|anna arobase exemple point ch. Teacher chat 15.12.26.|
+spell|dot (.) in an e-mail address|point|exemple point ch. Teacher chat 15.12.26.|
+work|I am on a business trip this week.|Je suis en déplacement professionnel cette semaine.|en déplacement = away, travelling. Teacher chat 15.12.26.|
+small|at work|au travail|à + le travail = au travail. Same as au bureau. Teacher chat 15.12.26.|
+formal|the date chosen for the delivery|la date choisie pour la livraison|choisie with -e: it agrees with la date. Teacher chat 15.12.26.|
+shop|a discount|une remise|Pouvez-vous me faire une remise ? Also la remise des clés = handing over the keys. Teacher chat 15.12.26.|
+work|a conference (professional)|un congrès|è with a grave accent, final s silent. Teacher chat 15.12.26.|
+small|the following day (not often)|le jour suivant|suivant = following, souvent = often. Two different words. Teacher chat 15.12.26.|
+verbs|The price includes the assembly of the furniture.|Le prix inclut le montage des meubles.|inclure: il inclut (verb, ends in t). inclus = included (Le montage est inclus). Teacher chat 15.12.26.|Le prix inclus le montage des meubles.
+close|Looking forward to your confirmation, I thank you and send my kind regards.|Dans l'attente de votre confirmation, je vous remercie et je vous prie d'agréer mes cordiales salutations.|One formal closing sentence. Teacher chat 15.12.26.|
+close|Thank you for your attention and your reply.|Merci pour votre attention et votre réponse.|réponse with é. Teacher chat 15.12.26.|

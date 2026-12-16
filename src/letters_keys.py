@@ -5,6 +5,8 @@ KEY_FORMULAS = [
     "Merci pour ton invitation", "Merci beaucoup pour ton invitation", "c'est très gentil", "Je confirme ma participation",
     "Au sujet de votre demande de rendez-vous", "Malheureusement", "malheureusement", "je ne peux pas venir",
     "je dois déplacer", "Je vous écris car", "Je t'écris parce que",
+    "qui habite à l'étranger", "ne pourra pas être présent", "pour les samedis suivants",
+    "Vous pouvez me contacter directement par téléphone au", "je vous adresse mes cordiales salutations",
     "Pourriez-vous me proposer", "Avez-vous de la disponibilité", "Est-ce qu'il serait possible de reporter le rendez-vous",
     "Avez-vous une autre disponibilité", "vous conviendrait", "c'est noté",
     "Je reste à votre disposition pour toute information complémentaire", "Vous pouvez me joindre au",
@@ -124,6 +126,7 @@ BANK = [
     ]],
     ["Contact and availability", [
         ["Vous pouvez me joindre au 079 123 45 67.", "you can reach me on...", "formal"],
+        ["Vous pouvez me contacter directement par téléphone au 079 123 45 67 ou par e-mail à cette adresse.", "you can contact me by phone or e-mail", "formal"],
         ["Je reste à votre disposition pour toute information complémentaire.", "I remain available for any further information", "formal"],
         ["Je reste à votre disposition pour toute précision complémentaire.", "I remain available for any further details", "formal"],
         ["Veuillez trouver ci-joint mon CV.", "please find my CV attached", "formal"],

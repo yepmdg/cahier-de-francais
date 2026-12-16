@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-11",
+ "last_run": "2026-12-16",
  "artifact_url": "https://claude.ai/artifact/J77jNZKadJFU8JLonWwMBz",
  "classroom_url": "https://classroom.google.com/u/2/w/NjcxMTQzNjE5NTI3/t/all",
  "classroom": {
@@ -83,8 +83,8 @@
    "size": 18551
   },
   "7/fideFR_VB_LireEcrire_A2_B1.pdf": {
-   "mtime": 1793263203,
-   "size": 6236618
+   "mtime": 1797259020,
+   "size": 3424527
   },
   "6/fideFR_VB_LireEcrire_A1-A2.pdf": {
    "mtime": 1792052655,
@@ -235,11 +235,16 @@
   "08.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; no new screenshots since 03.12 19.03.28. No rebuild. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
   "09.12.26: fr folder 11 = Andrea's hotel room complaint e-mail (08.12) with class corrections; mistakes: ecrirer, si est possible, en-ligne / en-linge, vous avez moi donné, website, air condittionée, Moi et ma copine, aussí, mercí, domande, superieur. Teacher chat 08.12 (11 screenshots, 2 duplicates): complaint models (simple + formal, Bora Bora) and words. Added 3 LETTERS models, 45 cards (52 after splits), 22 fill-ins, 3 tense sentences. Classroom classwork and Stream unchanged. Published, APK and release v2026.12.09. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
   "10.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; 1 new screenshot (09.12 16.19.37) is not the teacher chat. No rebuild. Still pending: shopping role play (Faire des achats, 09.11), no text by Andrea yet.",
-  "11.12.26: fr folder 11 got the teacher's oral sheet 'Arrivée décevante au resort' (docx + two-part picture: overwater bungalow vs standard room; describe, reception role play, discussion). No text by Andrea. Added 20 cards (image, speak, small), 7 fill-ins, 2 tense sentences. Classroom classwork and Stream unchanged. 6 new screenshots (10.12) are not the teacher chat. Published, APK and release v2026.12.11. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet."
+  "11.12.26: fr folder 11 got the teacher's oral sheet 'Arrivée décevante au resort' (docx + two-part picture: overwater bungalow vs standard room; describe, reception role play, discussion). No text by Andrea. Added 20 cards (image, speak, small), 7 fill-ins, 2 tense sentences. Classroom classwork and Stream unchanged. 6 new screenshots (10.12) are not the teacher chat. Published, APK and release v2026.12.11. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
+  "12.12.26: fr folder unchanged; no new screenshots since 10.12 16.02.42. Classroom not checked (Claude in Chrome timed out twice); check classwork and Stream on the next run. No rebuild. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
+  "13.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; no new screenshots since 10.12 16.02.42. No rebuild. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
+  "14.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; no new screenshots since 10.12 16.02.42. No rebuild. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
+  "15.12.26: fr folder 7 PDF page 7 has Andrea's rewrite of the Mrs Chen e-mail (14.12, two versions; mistakes familie, etranger, probleme, disponibilite, a 12h00, souivante, pout-être, telephone, addresse, ssalutiations, 'désolé pour l'inconvénient'). Chen model in LETTERS updated, 13 cards, 9 fill-ins, 2 tense sentences added and built locally. DONE 16.12.26: published, APK and release v2026.12.16 (was: run stopped and the daily task paused at Andrea's request (no artifact publish, APK, push or release). Classroom and screenshots not checked (no new screenshots since 10.12 16.02.42).)",
+  "16.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts. Teacher chat 15.12 (4 screenshots, 1 overlap; formal letter about a furniture delivery): e-mail spelling (tiret, tiret bas, arobase, point), en déplacement professionnel, au travail, la date choisie pour la livraison, remise, congrès, suivant / souvent, inclut (Andrea wrote inclus), closing formulas. Added 13 cards, 7 fill-ins, 1 tense sentence. Also published the 15.12 Chen rewrite. Published, APK and release v2026.12.16. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet."
  ],
  "screenshots": {
   "folder": "~/Desktop/Screenshots",
-  "checked_until": "2026-12-10 16.02.42",
+  "checked_until": "2026-12-15 19.03.00",
   "used": {
    "Screenshot 2026-09-10 at 10.03.41.png": "added 2 cards (invitation reply steps, boir e manger qua)",
    "Screenshot 2026-09-10 at 10.06.22.png": "duplicate",
@@ -270,7 +275,11 @@
    "Screenshot 2026-12-08 at 19.13.16.png": "added 2 cards (cela / ça, aimable)",
    "Screenshot 2026-12-08 at 19.13.57.png": "added 1 card (celui, ceux, celles)",
    "Screenshot 2026-12-08 at 19.14.34.png": "added 2 cards (ça fait longtemps que, assé / assez)",
-   "Screenshot 2026-12-08 at 19.17.08.png": "duplicate (ça fait 4 ans que, in the ça fait card)"
+   "Screenshot 2026-12-08 at 19.17.08.png": "duplicate (ça fait 4 ans que, in the ça fait card)",
+   "Screenshot 2026-12-15 at 18.56.52.png": "added 6 cards (déplacement professionnel, au travail, livraison, remise, congrès, suivant / souvent)",
+   "Screenshot 2026-12-15 at 18.57.00.png": "added 4 cards (tiret, tiret bas, arobase, point); rest duplicate",
+   "Screenshot 2026-12-15 at 19.02.11.png": "added 2 cards (inclut / inclus, closing formula)",
+   "Screenshot 2026-12-15 at 19.03.00.png": "added 1 card (merci pour votre attention)"
   }
  }
 }

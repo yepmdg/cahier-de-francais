@@ -53,3 +53,6 @@ pres|écrire|Je vous ___ pour vous demander un changement de chambre.|écris
 pc|rester|Nous ___ dix jours à Bora Bora.|sommes restés
 pc|choisir|J'___ un bungalow sur pilotis, pas une chambre standard.|ai choisi
 pc|arriver|Nous ___ hier soir au resort.|sommes arrivés
+pres|devoir|Malheureusement, je ___ déplacer notre fête de famille.|dois
+pc|avoir|Mon frère ___ un problème avec son vol de retour.|a eu
+pc|choisir|Nous avons ___ la date du 20 décembre pour la livraison.|choisi

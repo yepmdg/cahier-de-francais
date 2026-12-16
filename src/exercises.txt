@@ -402,3 +402,19 @@ grammar|Ce n'est pas ___ j'ai demandé.|ce que|what
 small|Je voudrais changer de chambre ___ aujourd'hui.|dès|from (today)
 small|Je voudrais changer ___ chambre.|de|changer de + noun
 common|Nous pouvons vous donner le bungalow demain matin. Ça vous ___ ?|va|is that OK
+accents|Avez-vous de la ___ pour les samedis suivants ?|disponibilité|two é
+accents|Mon frère habite à l'___.|étranger|abroad, é
+accents|Il a un ___ avec son vol de retour.|problème|è
+accents|Je suis libre la semaine ___.|suivante|following
+formal|Dans l'attente de votre réponse, je vous ___ mes cordiales salutations.|adresse|one d
+formal|Je suis vraiment désolé pour ce ___.|contretemps;désagrément|not l'inconvénient
+formal|Malheureusement, je dois déplacer notre fête de ___.|famille|-ille
+small|Avez-vous de la disponibilité le 28 août, également ___ 12h00 ?|à|at + time, with accent
+small|Vous pouvez me contacter ___ téléphone au 079 123 45 67.|par|by (a means)
+small|Je ne peux pas venir à la réunion, je suis ___ déplacement professionnel.|en|on a business trip
+small|Le matin, je suis ___ travail jusqu'à midi.|au|à + le travail
+small|Je serai disponible le jour ___.|suivant|following (not souvent)
+small|Je prends ___ le bus, presque tous les jours.|souvent|often (not suivant)
+formal|Le prix ___ le montage des meubles.|inclut|inclure, il ... (verb with t)
+formal|Dans l'attente de votre ___, je vous remercie.|confirmation|waiting for you to confirm
+phone|Mon adresse est anna ___ exemple point ch.|arobase|the @ sign
