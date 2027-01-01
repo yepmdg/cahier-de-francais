@@ -418,3 +418,29 @@ small|Je prends ___ le bus, presque tous les jours.|souvent|often (not suivant)
 formal|Le prix ___ le montage des meubles.|inclut|inclure, il ... (verb with t)
 formal|Dans l'attente de votre ___, je vous remercie.|confirmation|waiting for you to confirm
 phone|Mon adresse est anna ___ exemple point ch.|arobase|the @ sign
+formal|Malheureusement, je ne ___ pas à mon domicile mercredi.|serai|future of être, je ...
+formal|J'ai un ___ professionnel à Berne ce jour-là.|congrès|a conference
+formal|Le chauffage ne fonctionne plus ___ une semaine.|depuis|since / for
+formal|J'ai appelé la régie, mais ___ n'est venu.|personne|nobody
+formal|Je suis disponible ___ les matins entre 8h00 et 12h00.|tous|every (plural)
+formal|Vous trouverez ___ une copie du ticket de caisse.|ci-joint|attached
+formal|Serait-il possible de ___ ce cours un autre jour ?|rattraper|to make up
+formal|Le cours aura lieu à l'___ habituelle.|heure|time (h ... e)
+formal|Je vous remercie de votre ___ et je vous prie d'agréer mes cordiales salutations.|attention|not attente
+formal|Bon courage et tiens-moi au ___ !|courant|keep me posted
+invite|Je ___ tout à fait ta situation.|comprends|comprendre, present, je ...
+formal|___ Léa,|Chère|dear, to a woman
+small|___ mon avis, le plus important est d'avoir un dossier complet.|À|in my opinion
+small|Je t'ai écrit il y ___ une semaine.|a|ago
+small|Ton message fait ___ de 50 mots.|plus|more than
+small|Je viendrai, ___ du temps qu'il fera.|indépendamment|regardless of
+small|Pense ___ temps de trajet entre ton domicile et ton travail.|au|penser à + le
+small|Essaie ___ regarder les annonces sur internet.|de|essayer ... + infinitive
+small|Je te souhaite bonne chance ___ trouver un appartement.|pour|bonne chance ... + infinitive
+common|Tu peux venir n'importe ___ jour.|quel|any (masculine)
+common|Tu es fatigué ? Pas ___.|vraiment|not really
+grammar|J'ai peur de ___ pas avoir le temps.|ne|negative infinitive
+grammar|Je ne sais pas ___ que tu veux.|ce|what (object)
+accents|C'est mon ___ dans la pièce de théâtre.|rôle|role (ô)
+accents|Mon ___ est d'habiter à Lausanne.|rêve|dream (ê)
+accents|Le train pour ___ part à 8h00.|Bâle|Basel

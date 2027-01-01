@@ -229,6 +229,29 @@ LETTERS = [
          ["Closing", "Dans l'attente de votre réponse, je vous adresse mes meilleures salutations."],
          ["Signature", "Andrea Madrigali"],
      ]},
+    {"title": "Your heating letter, corrected",
+     "ctx": "Exam simulation of 21.12.26 (folder 12), Tâche 10: the heating has not worked for a week and nobody came. Your text with the mistakes fixed (example address).",
+     "parts": [
+         ["Place and date", "Genève, le 21 décembre 2026"],
+         ["Subject", "Objet : Problème de chauffage"],
+         ["Opening", "Madame, Monsieur,"],
+         ["Reason", "Je vous écris au sujet du chauffage de mon appartement situé à la rue de la Paix 5, au 4e étage, appartement numéro 6."],
+         ["Problem", "Le chauffage ne fonctionne plus depuis une semaine. J'ai contacté votre bureau il y a six jours, mais malheureusement personne n'est venu."],
+         ["Request", "Je vous prie d'envoyer un technicien dans les prochains jours. Je suis disponible tous les matins entre 8h00 et 12h00."],
+         ["Closing", "Je vous remercie de votre attention et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."],
+         ["Signature", "Andrea Madrigali"],
+     ]},
+    {"title": "Your e-mail to Léa, corrected",
+     "ctx": "Exam simulation of 21.12.26 (folder 12), Tâche 12: your friend Léa looks for a flat in Switzerland. Your text with the mistakes fixed.",
+     "parts": [
+         ["Opening", "Chère Léa,"],
+         ["Thanks", "Ça m'a fait tellement plaisir de recevoir ton message ! Je comprends tout à fait ta situation : chercher un appartement en Suisse, ce n'est pas facile."],
+         ["Advice 1", "À mon avis, le plus important est d'avoir un dossier de candidature complet : n'oublie pas d'ajouter tes trois dernières fiches de salaire et une attestation de non-poursuite. Pense aussi à l'emplacement de l'appartement et au temps de trajet entre ton domicile et ton travail."],
+         ["Advice 2", "En ce qui concerne un logement moins cher, essaie de regarder les annonces sur les réseaux sociaux ou sur des sites spécialisés. Tu peux aussi chercher un peu en dehors du centre-ville, où les loyers sont plus bas."],
+         ["Wishes", "Je te souhaite bonne chance pour trouver ton nouvel appartement. Bon courage et tiens-moi au courant !"],
+         ["Closing", "À bientôt,"],
+         ["Signature", "Andrea"],
+     ]},
 ]
 
 exec(open(os.path.join(HERE, "letters_keys.py"), encoding="utf-8").read())

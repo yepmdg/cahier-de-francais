@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16",
+ "last_run": "2027-01-01",
  "artifact_url": "https://claude.ai/artifact/J77jNZKadJFU8JLonWwMBz",
  "classroom_url": "https://classroom.google.com/u/2/w/NjcxMTQzNjE5NTI3/t/all",
  "classroom": {
@@ -205,6 +205,10 @@
   "11/arrivée décevante au resort_production orale.jpeg": {
    "mtime": 1796751715,
    "size": 850003
+  },
+  "12/simulazione_fide_a2_b1_écrire.docx": {
+   "mtime": 1798026049,
+   "size": 28809
   }
  },
  "notes": [
@@ -240,11 +244,14 @@
   "13.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; no new screenshots since 10.12 16.02.42. No rebuild. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
   "14.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; no new screenshots since 10.12 16.02.42. No rebuild. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
   "15.12.26: fr folder 7 PDF page 7 has Andrea's rewrite of the Mrs Chen e-mail (14.12, two versions; mistakes familie, etranger, probleme, disponibilite, a 12h00, souivante, pout-être, telephone, addresse, ssalutiations, 'désolé pour l'inconvénient'). Chen model in LETTERS updated, 13 cards, 9 fill-ins, 2 tense sentences added and built locally. DONE 16.12.26: published, APK and release v2026.12.16 (was: run stopped and the daily task paused at Andrea's request (no artifact publish, APK, push or release). Classroom and screenshots not checked (no new screenshots since 10.12 16.02.42).)",
-  "16.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts. Teacher chat 15.12 (4 screenshots, 1 overlap; formal letter about a furniture delivery): e-mail spelling (tiret, tiret bas, arobase, point), en déplacement professionnel, au travail, la date choisie pour la livraison, remise, congrès, suivant / souvent, inclut (Andrea wrote inclus), closing formulas. Added 13 cards, 7 fill-ins, 1 tense sentence. Also published the 15.12 Chen rewrite. Published, APK and release v2026.12.16. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet."
+  "16.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts. Teacher chat 15.12 (4 screenshots, 1 overlap; formal letter about a furniture delivery): e-mail spelling (tiret, tiret bas, arobase, point), en déplacement professionnel, au travail, la date choisie pour la livraison, remise, congrès, suivant / souvent, inclut (Andrea wrote inclus), closing formulas. Added 13 cards, 7 fill-ins, 1 tense sentence. Also published the 15.12 Chen rewrite. Published, APK and release v2026.12.16. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
+  "19.12.26: fr folder unchanged; Classroom classwork unchanged (COMPRENDRE 3 dic, PARLER 5 nov, LIRE ET ÉCRIRE 9 nov) and Stream has no new posts; 3 new screenshots (16.12, 17.12 x2) are not the teacher chat. No rebuild. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
+  "22.12.26: fr folder unchanged; no new screenshots since 17.12 11.57.24. Classroom not checked (Claude in Chrome not connected, failed twice); check classwork and Stream on the next run. No rebuild. Still pending: shopping role play (Faire des achats, 09.11) and Andrea's own answer to the resort oral task, no text by him yet.",
+  "01.01.27: fr folder 12 = FIDE Écrire exam simulation (saved 21.12.26) with Andrea's answers to 4 of 6 tasks (furniture delivery, heating letter, e-mail to Léa, gym timetable); still blank: Simulation 2 Tâche 10 (faulty coffee machine) and Tâche 12 (Thomas job offer). Mistakes: n. 4589, congre de travail, demander un déplacement de date, 4eme, personne est venu, je veux demandé, le prochain jours, pendant toujours le matins, attente considération, 21/12/2026, Cher Lea, M'ai fait tan plaisir recuivre, comprît, la chose plus important à souvenir, complétasse, n'oblier, le trois dernière, non poursuit, a lieu, quand temp, en revanche de, essaye à visite, bonne chance à, courrielle, je serais (future), cette horaire, Est-ce que serais possible, Pouvez me, l'heur, je vous don. His real address in the heating letter was replaced by an example. Teacher chat 23.12 (2 screenshots, overlap): 14 words. Added 2 LETTERS models (heating, Léa), 46 cards (52 after splits), 26 fill-ins, 3 tense sentences. Classroom not checked (Claude in Chrome not connected, failed twice); check classwork and Stream on the next run. Published, APK and release v2027.01.01. Still pending: shopping role play (Faire des achats, 09.11), Andrea's answer to the resort oral task, and the two blank simulation 2 tasks."
  ],
  "screenshots": {
   "folder": "~/Desktop/Screenshots",
-  "checked_until": "2026-12-15 19.03.00",
+  "checked_until": "2026-12-23 13.37.49",
   "used": {
    "Screenshot 2026-09-10 at 10.03.41.png": "added 2 cards (invitation reply steps, boir e manger qua)",
    "Screenshot 2026-09-10 at 10.06.22.png": "duplicate",
@@ -279,7 +286,9 @@
    "Screenshot 2026-12-15 at 18.56.52.png": "added 6 cards (déplacement professionnel, au travail, livraison, remise, congrès, suivant / souvent)",
    "Screenshot 2026-12-15 at 18.57.00.png": "added 4 cards (tiret, tiret bas, arobase, point); rest duplicate",
    "Screenshot 2026-12-15 at 19.02.11.png": "added 2 cards (inclut / inclus, closing formula)",
-   "Screenshot 2026-12-15 at 19.03.00.png": "added 1 card (merci pour votre attention)"
+   "Screenshot 2026-12-15 at 19.03.00.png": "added 1 card (merci pour votre attention)",
+   "Screenshot 2026-12-23 at 13.21.55.png": "added 5 cards (mon rôle, ce que, il serait / ça serait, n'importe quel, indépendamment de)",
+   "Screenshot 2026-12-23 at 13.37.49.png": "added 9 cards (ne pas avoir, il y a une semaine, qui a passé l'examen, prends, pas vraiment, requis, plus de, rêve, Bâle); top overlaps 13.21.55"
   }
  }
 }

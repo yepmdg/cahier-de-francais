@@ -56,3 +56,6 @@ pc|arriver|Nous ___ hier soir au resort.|sommes arrivés
 pres|devoir|Malheureusement, je ___ déplacer notre fête de famille.|dois
 pc|avoir|Mon frère ___ un problème avec son vol de retour.|a eu
 pc|choisir|Nous avons ___ la date du 20 décembre pour la livraison.|choisi
+cond|être|Il ___ possible de livrer les meubles vendredi ?|serait
+pres|prendre|Tu ___ le train tous les jours ?|prends
+pc|venir|J'ai appelé trois fois, mais personne n'est ___.|venu

@@ -931,3 +931,51 @@ small|the following day (not often)|le jour suivant|suivant = following, souvent
 verbs|The price includes the assembly of the furniture.|Le prix inclut le montage des meubles.|inclure: il inclut (verb, ends in t). inclus = included (Le montage est inclus). Teacher chat 15.12.26.|Le prix inclus le montage des meubles.
 close|Looking forward to your confirmation, I thank you and send my kind regards.|Dans l'attente de votre confirmation, je vous remercie et je vous prie d'agréer mes cordiales salutations.|One formal closing sentence. Teacher chat 15.12.26.|
 close|Thank you for your attention and your reply.|Merci pour votre attention et votre réponse.|réponse with é. Teacher chat 15.12.26.|
+formal|I received your e-mail about the delivery of order no. 4589.|J'ai bien reçu votre e-mail concernant la livraison de la commande n° 4589.|n° (not n.). Exam simulation 21.12.26.|la livraison de la commande n. 4589
+formal|Unfortunately I won't be at home on that date: I have a work conference.|Malheureusement, je ne serai pas à mon domicile à cette date : j'ai un congrès professionnel.|je serai (future, no s). congrès with è and final s. Exam simulation 21.12.26.|j'ai un congre de travail
+formal|Would it be possible to deliver the furniture on Friday 16 May in the morning?|Est-il possible de livrer les meubles le vendredi 16 mai le matin ?|Ask for the new date directly: livrer, not "demander un déplacement de date". le vendredi 16 mai. Exam simulation 21.12.26.|Est-ce qu'il est possible de demander un déplacement de date à vendredi 16 mai
+formal|I would also like to know if your delivery men carry the furniture up to my flat.|De plus, j'aimerais savoir si vos livreurs montent les meubles dans mon appartement.|Answer the exact question of the task (monter = carry up). Exam simulation 21.12.26.|
+formal|I'm writing about the heating in my flat.|Je vous écris au sujet du chauffage de mon appartement.|Exam simulation 21.12.26 (Tâche 10).|
+formal|My flat is on the 4th floor.|Mon appartement est situé au 4e étage.|4e or 4ème (not 4eme). situé au ... étage. Exam simulation 21.12.26.|4eme étage
+formal|The heating in my flat hasn't worked for a week.|Le chauffage de mon appartement ne fonctionne plus depuis une semaine.|ne fonctionne plus depuis = present + depuis. Exam simulation 21.12.26.|
+formal|I called your office six days ago, but unfortunately nobody came.|J'ai contacté votre bureau il y a six jours, mais malheureusement personne n'est venu.|personne needs ne: personne n'est venu. Exam simulation 21.12.26.|personne est venu pour la réparation
+formal|I ask for a technician to come quickly in the next few days.|Je vous prie d'envoyer un technicien dans les prochains jours.|prochains jours (plural). After je veux: infinitive demander (not demandé). Exam simulation 21.12.26.|Je veux demandé formellement l'intervention rapide d'un technicien dans le prochain jours
+formal|I am available every morning between 8 am and 12 noon.|Je suis disponible tous les matins entre 8h00 et 12h00.|tous les matins (plural). Exam simulation 21.12.26.|je serais disponible pendant toujours le matins
+close|Thank you for your attention, I send you my kind regards.|Je vous remercie de votre attention et je vous prie d'agréer mes cordiales salutations.|attention (not attente). Exam simulation 21.12.26.|Merci pour votre attente considération concernant mon problème
+close|Looking forward to your quick reply, yours faithfully.|Dans l'attente de votre réponse rapide, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.|Model answer, exam simulation 21.12.26.|
+open|Place and date at the top of a letter|Genève, le 21 décembre 2026|Lieu, le + date in words. Exam simulation 21.12.26.|Genève, 21/12/2026
+close|I thank you again for your e-mail and send my best regards.|Je vous remercie encore pour votre e-mail et je vous adresse mes meilleures salutations.|je vous adresse (not je vous don). Exam simulation 21.12.26.|je vous don mes meilleures salutations
+formal|I received your e-mail about the change of timetable.|J'ai bien reçu votre e-mail concernant le changement d'horaire.|un courriel (not courrielle). Exam simulation 21.12.26.|J'ai reçu votre courrielle
+formal|Unfortunately I won't be available at that time.|Malheureusement, je ne serai pas disponible à cet horaire.|je serai = will be (future). je serais = would be. un horaire is masculine: cet horaire. Exam simulation 21.12.26.|je ne serais pas disponible à cette horaire
+formal|Would it be possible to make up this lesson on another day?|Serait-il possible de rattraper ce cours un autre jour ?|Inversion Serait-il, or Est-ce que ce serait possible de... Exam simulation 21.12.26.|Est-ce que serais possible rattraper ce cours
+formal|Can you confirm that next week's lesson will be at the usual time?|Pouvez-vous me confirmer que le cours de la semaine prochaine aura lieu à l'heure habituelle ?|Pouvez-vous (with vous). l'heure (h and e). Exam simulation 21.12.26.|Pouvez me confirmer ... à l'heur habituelle
+formal|I'd like to replace it or get a refund.|Je souhaite obtenir un échange ou un remboursement.|Model answer, exam simulation 21.12.26 (faulty coffee machine).|
+formal|Please find attached a copy of the receipt.|Vous trouverez ci-joint une copie du ticket de caisse.|ci-joint with a hyphen. Model answer, exam simulation 21.12.26.|
+formal|The machine no longer switches on.|L'appareil ne s'allume plus du tout.|s'allumer = to switch on. Model answer, exam simulation 21.12.26.|
+open|Dear Léa, (informal e-mail)|Chère Léa,|Chère for a woman, Cher for a man. Léa with é. Exam simulation 21.12.26.|Cher Lea,
+invite|I was so happy to receive your message.|Ça m'a fait tellement plaisir de recevoir ton message.|Ça m'a fait plaisir. recevoir (reçu). Exam simulation 21.12.26.|M'ai fait tan plaisir recuivre votre message
+invite|I fully understand your situation.|Je comprends tout à fait ta situation.|Present je comprends. compris = understood (no î). With a friend: ta, not votre. Exam simulation 21.12.26.|j'ai absolument comprît ta situation
+work|In my opinion the most important thing is to have a complete application file.|À mon avis, le plus important est d'avoir un dossier de candidature complet.|le plus important (not la chose plus important). Exam simulation 21.12.26.|la chose plus important à souvenir est la complétasse de votre dossier
+work|Don't forget to add your last three payslips.|N'oublie pas d'ajouter tes trois dernières fiches de salaire.|Tu form: N'oublie pas (no s). les trois dernières. Exam simulation 21.12.26.|n'oblier pas de télécharger le trois dernière fiches de salaire
+fhome|a certificate of no debt enforcement (Swiss)|une attestation de non-poursuite|Asked by every régie. Exam simulation 21.12.26.|l'extrait de non poursuit
+fhome|a flat share|une colocation|un colocataire = flatmate. Model answer, exam simulation 21.12.26.|
+fhome|Think about where the flat is and how long your commute will be.|Pense à l'emplacement de l'appartement et au temps de trajet entre ton domicile et ton travail.|penser à + le = au. Exam simulation 21.12.26.|donne importance a lieu de l'appartement et quand temp de trajet
+work|Try looking at ads on social networks or on specialised sites.|Essaie de regarder les annonces sur les réseaux sociaux ou sur des sites spécialisés.|essayer de + infinitive. les réseaux sociaux. Exam simulation 21.12.26.|essaye à visite annonces sur social-network
+close|Good luck and keep me posted!|Bon courage et tiens-moi au courant !|Informal closing. Model answer, exam simulation 21.12.26.|
+close|I wish you good luck finding your new flat.|Je te souhaite bonne chance pour trouver ton nouvel appartement.|bonne chance pour + infinitive. Exam simulation 21.12.26.|bonne chance à trouver
+small|Regarding a cheaper flat, ...|En ce qui concerne un logement moins cher, ...|En ce qui concerne / Concernant + noun, no "en revanche de". Exam simulation 21.12.26.|Concernant en revanche de logement moins cher
+small|the main thing to remember|la chose la plus importante à retenir|Superlative: la plus + adjective, with the article twice. se souvenir de = to remember (someone did it). Exam simulation 21.12.26.|la chose plus important à souvenir
+common|any, whatever (adjective)|n'importe quel / n'importe quelle|Tu peux choisir n'importe quel jour. Teacher chat 23.12.26.|
+small|regardless of, independently of|indépendamment de|Indépendamment du prix, c'est une bonne idée. Teacher chat 23.12.26.|
+small|more than (with a number or noun)|plus de|plus de 50 mots, plus de temps. plus que to compare: plus grand que. Teacher chat 23.12.26.|
+small|not really|pas vraiment|Tu es fatigué ? Pas vraiment. Teacher chat 23.12.26.|
+small|a week ago|il y a une semaine|il y a + time = ago (past). dans une semaine = in a week. Teacher chat 23.12.26.|
+grammar|not to have (negative infinitive)|ne pas avoir|Both parts before the infinitive: J'ai peur de ne pas avoir le temps. Teacher chat 23.12.26.|
+grammar|what (in the middle of a sentence, object)|ce que|Je ne sais pas ce que je veux. Ce que j'aime, c'est... Teacher chat 23.12.26.|
+verbs|it would be / that would be|il serait / ça serait|conditional of être: je serais, il serait. Il serait possible de... Ça serait bien. Teacher chat 23.12.26.|
+verbs|(you) take|tu prends|prendre: je prends, tu prends, il prend. Teacher chat 23.12.26.|
+talk|my role|mon rôle|rôle with ô. Teacher chat 23.12.26.|mon role
+talk|someone who passed the exam a week ago|quelqu'un qui a passé l'examen il y a une semaine|passer un examen = to take an exam; réussir un examen = to pass it. Teacher chat 23.12.26.|
+work|required|requis / requise|Le niveau B1 est requis. Teacher chat 23.12.26.|
+talk|a dream|un rêve|rêve with ê. rêver de = to dream of. Teacher chat 23.12.26.|reve
+fswiss|Basel|Bâle|â with a circumflex. Teacher chat 23.12.26.|Bale
